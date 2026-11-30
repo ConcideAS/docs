@@ -35,27 +35,44 @@ Bir iş akışının çalıştırılabilmesi için kaydedilmiş olması gerekir.
 
 İlk kayıttan sonra düzenlemeleriniz çalışırken otomatik olarak korunur — ayrı bir "değişiklikleri kaydet" düğmesi yoktur.
 
-## İş akışını çalıştırma
+## Sohbette iş akışı çalıştırma
 
-Yürütmeyi başlatmak için oluşturucuda **Çalıştır**'a tıklayın. Kenar çubuğu çalıştırma moduna geçer ve ilerledikçe her adımın durumunu gösterir:
+Kaydedilmiş iş akışları bir sohbetin içinde çalışır. Her adımın sonucu konuşmada görünür. Böylece sonucu inceleyebilir ve aynı sohbette onunla çalışmaya devam edebilirsiniz.
 
-- **Beklemede** — başlamayı bekliyor
-- **Devam ediyor** — şu anda çalışıyor
-- **Giriş bekleniyor** — adım sizden bir şey istiyor (metin veya dosya)
-- **Tamamlandı** — bitti, sonuçlar gösteriliyor
-- **Başarısız** — bir şeyler ters gitti, hata mesajıyla birlikte
+Bir iş akışını üç şekilde başlatabilirsiniz:
 
-Bir adım giriş gerektirdiğinde — istem girişi veya dosya yükleme gibi — iş akışı duraklar ve devam etmeden önce sağlamanızı bekler. Gerekeni doldurun ve iş akışı kaldığı yerden devam eder.
+- **Kütüphaneden.** Bir iş akışı seçin ve **İş Akışını Kullan** düğmesine tıklayın. Kütüphaneyi bir sohbetten açarsanız çalıştırma o sohbette başlar. **İş Akışları** sayfasından başlatırsanız Saga çalıştırma için yeni bir sohbet açar.
+- **Mesaj alanından.** `/` yazın ve bir iş akışı seçin. Çalıştırma mevcut sohbette başlar.
+- **Sohbetteki bir istekten.** Yapay zekadan çok adımlı bir görev isteyin. Yapay zeka kütüphanenizden eşleşen bir iş akışı seçer veya yeni bir taslak oluşturur ve bunu adımlarını listeleyen bir kart olarak gösterir. Çalıştırmak için **Çalıştırmaya başla** düğmesine tıklayın.
 
-Her adım yürütme süresini gösterir ve nihai sonuçlar alt kısımdaki **Son varlıklar** bölümünde görünür — indirilecek belgeler, kopyalanacak metin, açılacak tablo incelemeleri veya göz atılacak araştırma sonuçları.
+### Her adımı yanıtlama
 
-Bir adım kaynaklara atıf yaptığında — özellikle Hukuki araştırma — adım çıktısı, sohbette olduğu gibi numaralı atıf çipleri gösterir. Kaynağı yan panelde açmak ve ilgili bölümü kontrol etmek için bir çipe tıklayın. Atıf içermeyen adımlar düz metin olarak kalır.
+Bir adımın sizden bir şeye ihtiyacı olduğunda konuşmanın altında bir panel açılır. Panel her seferinde bir adımı ve çalıştırmada nerede olduğunuzu gösterir, örneğin Adım 2 / 5.
 
-## Sohbetten çalıştırma
+Adıma göre yanıtınızı yazın, dosya ekleyin veya ikisini birden yapın. Bilgisayarınızdan dosya eklemek için **Yükle** düğmesine tıklayın. **Belgelerden** dosya seçmek için **Seç** düğmesine tıklayın. Bir proje sohbetinde **Proje dosyalarından** seçeneğini de kullanabilir veya **Tüm proje dosyaları** ekleyebilirsiniz. Kuruluş kaynakları varsa **Dahili kaynaklardan** seçeneğini de kullanabilirsiniz. Bir adım en fazla 50 dosya kabul eder. Yanıtınızı göndermek için **İleri** düğmesine tıklayın.
 
-Bir iş akışını doğrudan bir sohbet konuşmasından da başlatabilirsiniz. İş akışı satır içi çalışır — sohbet akışında adım adım — böylece konuşmayı terk etmeden sonuçları geldikçe görebilirsiniz.
+### Çalıştırmayı takip etme
 
-Saga sohbette yeni bir iş akışı taslağı oluşturduğunda, çalıştırmayı başlatmak için bir düğme içeren bir kart görünür. Çalıştırma devam ederken kart bu düğmeyi gizler.
+Her adımın sonucu, adım bittiğinde sohbette görünür. Bir adım kaynaklara atıf yaptığında, özellikle Hukuki araştırmada, sonuç sohbette olduğu gibi numaralı atıf çipleri gösterir. Kaynağı yan panelde açmak ve ilgili bölümü kontrol etmek için bir çipe tıklayın.
+
+Sonraki adım sizden giriş beklemeden çalışacaksa sohbet önce 10 saniye geri sayar. Sonraki adımı hemen başlatmak için **Devam et**, çalıştırmayı bekletmek için **Duraklat** düğmesine tıklayın. Bir adım çalışırken paneldeki **Duraklat** düğmesine de tıklayabilirsiniz. Çalıştırma bu adımdan sonra duraklar.
+
+Duraklatıldığında panel sonraki adımın talimatını gösterir. Talimatı değiştirmek için **Düzenle** düğmesine, ardından **Devam et** düğmesine tıklayın. Değişiklik yalnızca bu çalıştırma için geçerlidir. Kaydedilmiş iş akışı özgün talimatını korur ve sohbet adımı **Bu çalıştırma için düzenlendi** olarak işaretler.
+
+Örneğin kütüphaneden bir fesih incelemesi iş akışı çalıştırıyorsunuz. İlk adımda iş sözleşmesini ve fesih bildirimini yüklüyorsunuz. Taslak hazırlama adımından önceki duraklamada, müvekkile yazılacak mektubun sade bir dille hazırlanması için adımın talimatını düzenliyorsunuz. Bir dahaki sefere biri iş akışını çalıştırdığında yine özgün talimat kullanılır.
+
+Bir çalıştırmayı sonlandırmak için paneldeki **İş akışını durdur** düğmesine tıklayın. Çalıştırma onay istenmeden hemen durur ve sohbet iş akışının durdurulduğunu gösterir.
+
+### Adımları yeniden çalıştırma
+
+Sohbette daha önce çalışmış bir adımın üzerine gelin ve **Yeniden çalıştır** düğmesine tıklayın. Saga onay ister. Bu adım ve sonraki tüm adımlar yeniden çalışır ve bu adımların soruları yeniden sorulur.
+
+Çalıştırma bittiğinde sohbet, tüm adımları listeleyen bir **İş akışı** kartı gösterir. Bir adımın sonucuna gitmek için o adıma tıklayın. Bir adımı ve sonraki adımları yeniden çalıştırmak için adımın yanındaki menüyü açın ve **Bu adımdan itibaren çalıştır** seçeneğine tıklayın. Tamamlanmış bir çalıştırmada bu, yanıtın yeni bir sürümünü oluşturur ve önceki sürüm erişilebilir kalır.
+
+Kartın kendi menüsünde iki işlem daha vardır:
+
+- **Tekrar çalıştır** tüm iş akışını yeniden çalıştırır. Saga, bu çalıştırmadaki dosyaları ve yanıtları yeniden kullanmak mı (**Tekrar çalıştır**) yoksa bunları yeniden soran **Temiz bir çalıştırma başlat** seçeneğini mi istediğinizi sorar.
+- **İş Akışını Düzenle** iş akışını oluşturucuda açar. Bu işlem, iş akışını düzenleyebildiğinizde görünür.
 
 ## Taslaklar
 
@@ -71,4 +88,4 @@ Taslaklar on adımla sınırlıdır ve sadeleştirilmiş bir düğüm türü kü
 
 ## Bir şeyler ters gittiğinde
 
-Bir adım başarısız olursa, iş akışı durur ve o adım için bir hata mesajı gösterir. Sonraki adımlar çalışmaz. Başarısız adımın yapılandırmasını ayarlayabilir ve iş akışını baştan çalıştırabilirsiniz.
+Bir adım başarısız olursa, iş akışı durur ve o adım için bir hata mesajı gösterir. Sonraki adımlar çalışmaz. Yeniden denemek için başarısız adımda **Yeniden çalıştır** düğmesine tıklayın. Bu adım ve sonraki adımlar yeniden çalışır.

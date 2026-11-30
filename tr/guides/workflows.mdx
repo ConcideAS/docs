@@ -43,7 +43,7 @@ Adımlar iki kategoriye ayrılır: sizden bilgi toplayan **girdiler** ve bu bilg
 | **Deep Web Research** | Çok kaynaklı kapsamlı bir web araştırma turu çalıştırır ve atıflarla birlikte bir rapor döndürür ([Deep web research](/tr/guides/chat/deep-research) bölümüne bakın) |
 | **Kod yorumlayıcı** | Veri işleme, hesaplama veya analiz için Python kodu çalıştırır |
 
-Bir **Kod yorumlayıcı** adımı Excel ve CSV dosyaları, grafikler ve HTML sayfaları gibi dosyalar döndürebilir. Dosyalar çalıştırmadan sonra **Son varlıklar** bölümünde görünür. Önizleme ve indirme için [sohbete genel bakış](/tr/guides/chat) sayfasındaki "Dosyalar, grafikler ve HTML sayfaları" bölümüne bakın.
+Bir **Kod yorumlayıcı** adımı Excel ve CSV dosyaları, grafikler ve HTML sayfaları gibi dosyalar döndürebilir. Dosyalar sohbette, adımın sonucunun altında görünür. Önizleme ve indirme için [sohbete genel bakış](/tr/guides/chat) sayfasındaki "Dosyalar, grafikler ve HTML sayfaları" bölümüne bakın.
 
 ## Adımlar arasında veri akışı
 
@@ -53,8 +53,10 @@ Her adım, kendisinden önce gelen herhangi bir adımın çıktısına referans 
 
 ## Sohbette iş akışları
 
-Oluşturucuyu açmadan iş akışlarını doğrudan bir sohbetten çalıştırabilirsiniz. Yapay zekadan çok adımlı bir görevi üstlenmesini isteyin; kütüphanenizde eşleşen bir iş akışı arar ve sohbette çalıştırır — oluşturucudaki gibi giriş için duraklar ve ilerledikçe her adımı sohbet akışında gösterir.
+İş akışları bir sohbetin içinde çalışır. Kütüphaneden **İş Akışını Kullan** ile bir iş akışı başlatın veya mesaj alanına `/` yazıp iş akışını seçin. Konuşmanın altındaki bir panel her girişi sorar ve her adımın sonucu sohbette görünür. Çalıştırmayı duraklatabilir, sonraki adımı yalnızca bu çalıştırma için değiştirebilir, çalıştırmayı durdurabilir veya bir adımı yeniden çalıştırabilirsiniz. [Sohbette iş akışı çalıştırma](/tr/guides/workflows/building-and-running#sohbette-iş-akışı-çalıştırma) bölümüne bakın.
 
-Kütüphanenizde uygun bir şey yoksa, yapay zeka anında yeni bir iş akışı taslağı oluşturabilir. İsteğinize uygun adımlardan oluşan bir taslak hazırlar ve bunu çalıştırır. Çalıştırma tamamlandıktan sonra taslak, **Kişisel** bölümündeki kitaplığınıza eklenir. Buradan iş akışını saklayabilir, oluşturucuda düzenleyebilir veya silebilirsiniz.
+Yapay zekadan çok adımlı bir görevi üstlenmesini de isteyebilirsiniz. Yapay zeka kütüphanenizde eşleşen bir iş akışı arar ve bunu sohbette bir kart olarak gösterir. Çalıştırmak için **Çalıştırmaya başla** düğmesine tıklayın.
+
+Kütüphanenizde uygun bir şey yoksa, yapay zeka anında yeni bir iş akışı taslağı oluşturabilir. İsteğinize uygun adımlardan oluşan bir taslak hazırlar ve bunu aynı şekilde gösterir. Çalıştırma tamamlandıktan sonra taslak, **Kişisel** bölümündeki kitaplığınıza eklenir. Buradan iş akışını saklayabilir, oluşturucuda düzenleyebilir veya silebilirsiniz.
 
 Bu, "bu sözleşmeleri İngilizceye çevir, her birini özetle ve olağandışı maddeleri işaretle" gibi bir şey isteyip Saga'nın doğru akışı kendiniz tuvali oluşturmadan kurup çalıştırmasına izin verebileceğiniz anlamına gelir.

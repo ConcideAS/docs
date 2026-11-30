@@ -43,7 +43,7 @@ Los pasos se dividen en dos categorías: **entradas** que recopilan información
 | **Deep Web Research** | Ejecuta un pase exhaustivo de investigación web multi-fuente y devuelve un informe con citas (consulte [Deep web research](/es/guides/chat/deep-research)) |
 | **Intérprete de código** | Ejecuta código Python para procesamiento de datos, cálculos o análisis |
 
-Un paso de **Intérprete de código** puede devolver archivos, como archivos de Excel y CSV, gráficos y páginas HTML. Los archivos aparecen en **Activos finales** después de la ejecución. Para las vistas previas y las descargas, consulte "Archivos, gráficos y páginas HTML" en la [descripción general del chat](/es/guides/chat).
+Un paso de **Intérprete de código** puede devolver archivos, como archivos de Excel y CSV, gráficos y páginas HTML. Los archivos aparecen en el chat, debajo del resultado del paso. Para las vistas previas y las descargas, consulte "Archivos, gráficos y páginas HTML" en la [descripción general del chat](/es/guides/chat).
 
 ## Cómo fluyen los datos entre pasos
 
@@ -53,8 +53,10 @@ Por ejemplo, un paso de "Ejecutar prompt" puede usar `@` para referirse a un pas
 
 ## Flujos de trabajo en el chat
 
-Puede ejecutar flujos de trabajo directamente desde un chat sin abrir el constructor. Pídale a la IA que se encargue de una tarea de varios pasos y revisará su biblioteca en busca de un flujo de trabajo coincidente y lo ejecutará en línea — pausando para recibir entrada de la misma manera que lo haría en el constructor y mostrando cada paso en el hilo del chat a medida que avanza.
+Los flujos de trabajo se ejecutan dentro de un chat. Inicie uno desde la biblioteca con **Usar workflow**, o escriba `/` en el campo de mensaje y elíjalo. Un panel debajo de la conversación le pide cada dato, y el resultado de cada paso aparece en el chat. Puede pausar la ejecución, cambiar el siguiente paso solo para esta ejecución, detenerla o volver a ejecutar un paso. Consulte [Ejecutar un flujo de trabajo en el chat](/es/guides/workflows/building-and-running#ejecutar-un-flujo-de-trabajo-en-el-chat).
 
-Si nada en su biblioteca encaja, la IA puede esbozar un nuevo flujo de trabajo sobre la marcha. Propone un borrador — una secuencia de pasos diseñada para lo que pidió — y lo ejecuta. Tras la ejecución, el borrador queda en su biblioteca en **Personal**, donde puede conservarlo, editarlo en el constructor o descartarlo.
+También puede pedir a la IA que se encargue de una tarea de varios pasos. La IA revisa su biblioteca en busca de un flujo de trabajo coincidente y lo muestra como una tarjeta en el chat. Haga clic en **Comenzar ejecución** para ejecutarlo.
+
+Si nada en su biblioteca encaja, la IA puede esbozar un nuevo flujo de trabajo sobre la marcha. Propone un borrador, una secuencia de pasos diseñada para lo que pidió, y lo muestra de la misma manera. Tras la ejecución, el borrador queda en su biblioteca en **Personal**, donde puede conservarlo, editarlo en el constructor o descartarlo.
 
 Esto significa que puede pedir algo como "traduce estos contratos al inglés, resume cada uno y señala cláusulas inusuales" y dejar que Saga construya y ejecute el flujo correcto sin que usted disponga el lienzo por su cuenta.

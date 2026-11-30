@@ -35,27 +35,44 @@ Un flujo de trabajo debe guardarse antes de poder ejecutarse.
 
 Después del primer guardado, sus ediciones se guardan automáticamente mientras trabaja — no hay un botón separado de "guardar cambios".
 
-## Ejecutar un flujo de trabajo
+## Ejecutar un flujo de trabajo en el chat
 
-Haga clic en **Ejecutar** en el constructor para iniciar la ejecución. La barra lateral cambia al modo de ejecución, mostrando el estado de cada paso a medida que avanza:
+Los flujos de trabajo guardados se ejecutan dentro de un chat. El resultado de cada paso aparece en la conversación, para que pueda revisarlo y seguir trabajando con él en el mismo chat.
 
-- **Pendiente** — esperando para comenzar
-- **En progreso** — ejecutándose actualmente
-- **Esperando entrada** — el paso necesita algo de usted (texto o archivos)
-- **Completado** — terminado, con resultados mostrados
-- **Fallido** — algo salió mal, con un mensaje de error
+Puede iniciar un flujo de trabajo de tres maneras:
 
-Cuando un paso necesita entrada — como una entrada de prompt o carga de archivos — el flujo de trabajo se pausa y espera a que usted la proporcione antes de continuar. Complete lo necesario y el flujo de trabajo retoma donde se quedó.
+- **Desde la biblioteca.** Seleccione un flujo de trabajo y haga clic en **Usar workflow**. Si abre la biblioteca desde un chat, la ejecución comienza en ese chat. Desde la página **Flujos de trabajo**, Saga abre un chat nuevo para la ejecución.
+- **Desde el campo de mensaje.** Escriba `/` y elija un flujo de trabajo. La ejecución comienza en el chat actual.
+- **Desde una solicitud en el chat.** Pida a la IA una tarea de varios pasos. La IA elige un flujo de trabajo coincidente de su biblioteca, o redacta uno nuevo, y lo muestra como una tarjeta con sus pasos. Haga clic en **Comenzar ejecución** para ejecutarlo.
 
-Cada paso muestra su tiempo de ejecución, y los resultados finales aparecen en una sección de **Activos finales** en la parte inferior — documentos para descargar, texto para copiar, revisiones en cuadrícula para abrir o resultados de investigación para explorar.
+### Responder a cada paso
 
-Cuando un paso cita fuentes — especialmente Investigación jurídica — la salida del paso muestra chips de cita numerados, igual que en el chat. Haga clic en un chip para abrir la fuente en el panel lateral y comprobar el pasaje. Los pasos sin citas permanecen como texto sin formato.
+Cuando un paso necesita algo de usted, se abre un panel debajo de la conversación. El panel muestra un paso a la vez y en qué punto de la ejecución se encuentra, por ejemplo Paso 2 de 5.
 
-## Ejecutar desde el chat
+Escriba su respuesta, añada archivos o ambas cosas, según el paso. Haga clic en **Subir** para añadir archivos desde su ordenador. Haga clic en **Seleccionar** para elegir archivos **Desde la base de conocimientos**. En un chat de proyecto, también puede elegir **Desde los archivos del proyecto** o añadir **Todos los archivos del proyecto**. Si hay fuentes organizacionales disponibles, también puede elegir **Desde fuentes internas**. Un paso acepta hasta 50 archivos. Haga clic en **Siguiente** para enviar su respuesta.
 
-También puede iniciar un flujo de trabajo directamente desde una conversación de chat. El flujo de trabajo se ejecuta en línea — paso a paso en el hilo del chat — para que pueda ver los resultados a medida que llegan sin abandonar la conversación.
+### Seguir la ejecución
 
-Cuando Saga redacta un nuevo flujo de trabajo en el chat, aparece una tarjeta con un botón para iniciar la ejecución. Mientras la ejecución está en curso, la tarjeta oculta ese botón.
+El resultado de cada paso aparece en el chat cuando el paso termina. Cuando un paso cita fuentes, especialmente Investigación jurídica, el resultado muestra chips de cita numerados, igual que en el chat. Haga clic en un chip para abrir la fuente en el panel lateral y comprobar el pasaje.
+
+Cuando el siguiente paso se ejecuta sin su intervención, el chat hace primero una cuenta atrás de 10 segundos. Haga clic en **Continuar** para iniciar el siguiente paso ya, o en **Pausar** para detener la ejecución. También puede hacer clic en **Pausar** en el panel mientras se ejecuta un paso. La ejecución se pausa entonces al terminar ese paso.
+
+En una pausa, el panel muestra la instrucción del siguiente paso. Haga clic en **Editar** para cambiarla y luego en **Continuar**. El cambio solo se aplica a esta ejecución. El flujo de trabajo guardado conserva su instrucción original, y el chat marca el paso como **Editado para esta ejecución**.
+
+Por ejemplo, ejecuta desde la biblioteca un flujo de trabajo de revisión de un despido. En el primer paso sube el contrato de trabajo y la carta de despido. En la pausa antes del paso de redacción, edita su instrucción para pedir la carta al cliente en lenguaje sencillo. La próxima vez que alguien ejecute el flujo de trabajo, se usará de nuevo la instrucción original.
+
+Para terminar una ejecución, haga clic en **Detener el flujo de trabajo** en el panel. La ejecución se detiene de inmediato, sin confirmación, y el chat indica que el flujo de trabajo se detuvo.
+
+### Volver a ejecutar pasos
+
+Pase el cursor sobre un paso del chat que ya se haya ejecutado y haga clic en **Volver a ejecutar**. Saga le pide que confirme. Ese paso y todos los siguientes se ejecutan de nuevo, y sus preguntas se vuelven a hacer.
+
+Cuando termina la ejecución, el chat muestra una tarjeta **Workflow** con todos los pasos. Haga clic en un paso para ir a su resultado. Abra el menú junto a un paso y haga clic en **Ejecutar desde este paso** para volver a ejecutar ese paso y los siguientes. En una ejecución terminada, esto crea una nueva versión de la respuesta, y la versión anterior sigue disponible.
+
+El menú de la propia tarjeta tiene dos acciones más:
+
+- **Ejecutar de nuevo** vuelve a ejecutar todo el flujo de trabajo. Saga pregunta si quiere reutilizar los archivos y las respuestas de esta ejecución (**Ejecutar de nuevo**) o **Empezar desde cero**, que vuelve a pedirlos.
+- **Editar workflow** abre el flujo de trabajo en el constructor. Aparece cuando puede editar el flujo de trabajo.
 
 ## Borradores
 
@@ -71,4 +88,4 @@ Los borradores están limitados a diez pasos y usan un conjunto simplificado de 
 
 ## Cuando algo sale mal
 
-Si un paso falla, el flujo de trabajo se detiene y muestra un mensaje de error para ese paso. Los pasos posteriores no se ejecutarán. Puede ajustar la configuración del paso que falló y ejecutar el flujo de trabajo de nuevo desde el inicio.
+Si un paso falla, el flujo de trabajo se detiene y muestra un mensaje de error para ese paso. Los pasos posteriores no se ejecutarán. Para volver a intentarlo, haga clic en **Volver a ejecutar** en el paso que falló. Ese paso y los siguientes se ejecutan de nuevo.

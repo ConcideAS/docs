@@ -32,28 +32,45 @@ Ao escrever instruções para um passo, pode referenciar o resultado de qualquer
 Clique em **Guardar** quando o seu fluxo de trabalho estiver pronto. Dará um nome, uma descrição opcional e um idioma. Pode também etiquetá-lo com áreas de prática para facilitar a sua localização mais tarde. Se quiser disponibilizá-lo para toda a organização, marque **Solicitar tornar organizacional** — um administrador revê e aprova.
 
 Um fluxo de trabalho deve ser guardado antes de poder ser executado. Depois da primeira gravação, as suas edições são guardadas automaticamente enquanto trabalha — não existe um botão separado "guardar alterações".
-Quando um passo cita fontes — especialmente Pesquisa jurídica — a saída do passo mostra chips de citação numerados, da mesma forma que no chat. Clique num chip para abrir a fonte no painel lateral e verificar a passagem. Passos sem citações permanecem como texto simples.
 
+## Executar um fluxo de trabalho no chat
 
-## Executar um fluxo de trabalho
+Os fluxos de trabalho guardados são executados dentro de um chat. O resultado de cada passo aparece na conversa, para que o possa rever e continuar a trabalhar com ele no mesmo chat.
 
-Clique em **Executar** no construtor para iniciar a execução. A barra lateral muda para o modo de execução, mostrando o estado de cada passo à medida que progride:
+Pode iniciar um fluxo de trabalho de três formas:
 
-- **Pendente** — a aguardar início
-- **Em progresso** — em execução
-- **A aguardar entrada** — o passo precisa de algo seu (texto ou ficheiros)
-- **Concluído** — terminado, com resultados apresentados
-- **Falhado** — algo correu mal, com uma mensagem de erro
+- **A partir da biblioteca.** Selecione um fluxo de trabalho e clique em **Usar workflow**. Se abrir a biblioteca a partir de um chat, a execução começa nesse chat. A partir da página **Fluxos de trabalho**, o Saga abre um novo chat para a execução.
+- **A partir do campo de mensagem.** Escreva `/` e escolha um fluxo de trabalho. A execução começa no chat atual.
+- **A partir de um pedido no chat.** Peça à IA uma tarefa multietapa. A IA escolhe um fluxo de trabalho correspondente da sua biblioteca, ou cria um rascunho novo, e mostra-o como um cartão com os passos. Clique em **Iniciar execução** para o executar.
 
-Quando um passo precisa de entrada — como uma entrada de prompt ou carregamento de ficheiro — o fluxo de trabalho faz pausa e aguarda que forneça o necessário antes de continuar. Preencha o que é pedido e o fluxo retoma de onde parou.
+### Responder a cada passo
 
-Cada passo mostra o seu tempo de execução, e os resultados finais aparecem numa secção **Ativos finais** no fundo — documentos para transferir, texto para copiar, revisões em grelha para abrir ou resultados de pesquisa para consultar.
+Quando um passo precisa de algo seu, abre-se um painel por baixo da conversa. O painel mostra um passo de cada vez e em que ponto da execução está, por exemplo Etapa 2 de 5.
 
-## Executar a partir do chat
+Escreva a sua resposta, adicione ficheiros, ou ambos, consoante o passo. Clique em **Carregar** para adicionar ficheiros do seu computador. Clique em **Selecionar** para escolher ficheiros **Da base de conhecimento**. Num chat de projeto, também pode escolher **Dos arquivos do projeto** ou adicionar **Todos os arquivos do projeto**. Se houver fontes organizacionais disponíveis, também pode escolher **De fontes internas**. Um passo aceita até 50 ficheiros. Clique em **Seguinte** para enviar a sua resposta.
 
-Pode também iniciar um fluxo de trabalho diretamente a partir de uma conversa de chat. O fluxo de trabalho corre inline — passo a passo no fio da conversa — para que possa ver os resultados à medida que vão surgindo sem sair da conversa.
+### Acompanhar a execução
 
-Quando o Saga cria um rascunho de um novo fluxo de trabalho no chat, aparece um cartão com um botão para iniciar a execução. Enquanto a execução decorre, o cartão oculta esse botão.
+O resultado de cada passo aparece no chat quando o passo termina. Quando um passo cita fontes, especialmente Pesquisa jurídica, o resultado mostra chips de citação numerados, da mesma forma que no chat. Clique num chip para abrir a fonte no painel lateral e verificar a passagem.
+
+Quando o passo seguinte é executado sem a sua intervenção, o chat faz primeiro uma contagem decrescente de 10 segundos. Clique em **Continuar** para iniciar já o passo seguinte, ou em **Pausar** para suspender a execução. Também pode clicar em **Pausar** no painel enquanto um passo está a ser executado. A execução fica então em pausa depois desse passo.
+
+Numa pausa, o painel mostra a instrução do passo seguinte. Clique em **Editar** para a alterar e depois em **Continuar**. A alteração aplica-se apenas a esta execução. O fluxo de trabalho guardado mantém a instrução original, e o chat assinala o passo como **Editado para esta execução**.
+
+Por exemplo, executa a partir da biblioteca um fluxo de trabalho de análise de um despedimento. No primeiro passo, carrega o contrato de trabalho e a carta de despedimento. Na pausa antes do passo de redação, altera a instrução para pedir a carta ao cliente em linguagem simples. Da próxima vez que alguém executar o fluxo de trabalho, aplica-se de novo a instrução original.
+
+Para terminar uma execução, clique em **Interromper o fluxo de trabalho** no painel. A execução para de imediato, sem confirmação, e o chat indica que o fluxo de trabalho foi interrompido.
+
+### Voltar a executar passos
+
+Passe o cursor sobre um passo do chat que já foi executado e clique em **Executar novamente**. O Saga pede-lhe que confirme. Esse passo e todos os seguintes são executados de novo, e as respetivas perguntas são feitas de novo.
+
+Quando a execução termina, o chat mostra um cartão **Workflow** com todos os passos. Clique num passo para ir para o resultado. Abra o menu junto a um passo e clique em **Executar a partir desta etapa** para executar de novo esse passo e os seguintes. Numa execução terminada, isto cria uma nova versão da resposta, e a versão anterior continua disponível.
+
+O menu do próprio cartão tem mais duas ações:
+
+- **Executar novamente** executa de novo todo o fluxo de trabalho. O Saga pergunta se quer reutilizar os ficheiros e as respostas desta execução (**Executar novamente**) ou **Começar do zero**, que volta a pedi-los.
+- **Editar workflow** abre o fluxo de trabalho no construtor. Aparece quando pode editar o fluxo de trabalho.
 
 ## Rascunhos
 
@@ -69,4 +86,4 @@ Os rascunhos estão limitados a dez passos e usam um conjunto simplificado de ti
 
 ## Quando algo corre mal
 
-Se um passo falhar, o fluxo de trabalho para e mostra uma mensagem de erro para esse passo. Os passos seguintes não são executados. Pode ajustar a configuração do passo que falhou e executar o fluxo de trabalho novamente desde o início.
+Se um passo falhar, o fluxo de trabalho para e mostra uma mensagem de erro para esse passo. Os passos seguintes não são executados. Para tentar de novo, clique em **Executar novamente** no passo que falhou. Esse passo e os seguintes são executados de novo.

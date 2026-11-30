@@ -43,7 +43,7 @@ I passaggi si dividono in due categorie: **input** che raccolgono informazioni d
 | **Deep Web Research** | Esegue un'analisi approfondita multi-fonte sul web e restituisce un report con citazioni (vedi [Deep web research](/it/guides/chat/deep-research)) |
 | **Interprete di codice** | Esegue codice Python per elaborazione dati, calcoli o analisi |
 
-Un passaggio **Interprete di codice** può restituire file, come file Excel e CSV, grafici e pagine HTML. I file appaiono in **Risorse finali** dopo l'esecuzione. Per anteprime e download, consulta "File, grafici e pagine HTML" nella [panoramica della chat](/it/guides/chat).
+Un passaggio **Interprete di codice** può restituire file, come file Excel e CSV, grafici e pagine HTML. I file appaiono nella chat, sotto il risultato del passaggio. Per anteprime e download, consulta "File, grafici e pagine HTML" nella [panoramica della chat](/it/guides/chat).
 
 ## Come fluiscono i dati tra i passaggi
 
@@ -53,8 +53,10 @@ Ad esempio, un passaggio "Esegui prompt" può usare `@` su un passaggio "Caricam
 
 ## Flussi di lavoro in chat
 
-Puoi eseguire i flussi di lavoro direttamente da una chat senza aprire il costruttore. Chiedi all'IA di gestire un'attività multi-step e cercherà nella tua libreria un flusso di lavoro corrispondente, eseguendolo inline — mettendosi in pausa per gli input nello stesso modo in cui farebbe nel costruttore e mostrando ogni passaggio nel thread della chat man mano che procede.
+I flussi di lavoro vengono eseguiti all'interno di una chat. Avviane uno dalla libreria con **Usa workflow**, oppure digita `/` nel campo del messaggio e sceglilo. Un pannello sotto la conversazione chiede ogni input, e il risultato di ogni passaggio appare nella chat. Puoi mettere in pausa l'esecuzione, modificare il passaggio successivo solo per questa esecuzione, interromperla o rieseguire un passaggio. Vedi [Esecuzione di un flusso di lavoro in chat](/it/guides/workflows/building-and-running#esecuzione-di-un-flusso-di-lavoro-in-chat).
 
-Se nulla nella tua libreria è adatto, l'IA può abbozzare al volo un nuovo flusso di lavoro. Propone una bozza — una sequenza di passaggi pensata per ciò che hai chiesto — e la esegue. Dopo l'esecuzione, la bozza atterra nella tua libreria sotto **Personale**, dove puoi conservarla, modificarla nel costruttore o scartarla.
+Puoi anche chiedere all'IA di gestire un'attività in più passaggi. L'IA cerca nella tua libreria un flusso di lavoro corrispondente e lo mostra come una scheda nella chat. Fai clic su **Avvia esecuzione** per eseguirlo.
+
+Se nulla nella tua libreria è adatto, l'IA può abbozzare al volo un nuovo flusso di lavoro. Propone una bozza, una sequenza di passaggi pensata per ciò che hai chiesto, e la mostra allo stesso modo. Dopo l'esecuzione, la bozza atterra nella tua libreria sotto **Personale**, dove puoi conservarla, modificarla nel costruttore o scartarla.
 
 Questo significa che puoi chiedere qualcosa come "traduci questi contratti in inglese, riassumi ciascuno e segnala le clausole insolite" e lasciare che Saga costruisca ed esegua il flusso giusto senza che tu disponga il canvas autonomamente.

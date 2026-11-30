@@ -43,7 +43,7 @@ Steg faller i to kategorier: **inndata** som samler informasjon fra deg, og **ha
 | **Deep Web Research** | Kjører en grundig flerkilders nettsøkomgang og returnerer en rapport med referanser (se [Deep web research](/no/guides/chat/deep-research)) |
 | **Kodetolker** | Kjører Python-kode for databehandling, beregninger eller analyse |
 
-Et **Kodetolker**-steg kan returnere filer, for eksempel Excel- og CSV-filer, diagrammer og HTML-sider. Filene vises under **Endelige ressurser** etter kjøringen. Se «Filer, diagrammer og HTML-sider» i [chatoversikten](/no/guides/chat) for forhåndsvisning og nedlasting.
+Et **Kodetolker**-steg kan returnere filer, for eksempel Excel- og CSV-filer, diagrammer og HTML-sider. Filene vises i chatten under resultatet av steget. Se «Filer, diagrammer og HTML-sider» i [chatoversikten](/no/guides/chat) for forhåndsvisning og nedlasting.
 
 ## Hvordan data flyter mellom steg
 
@@ -53,8 +53,10 @@ For eksempel kan et «Kjør instruksjon»-steg `@`-referere et «Filopplasting»
 
 ## Arbeidsflyter i chat
 
-Du kan kjøre arbeidsflyter direkte fra en chat uten å åpne byggeren. Be AI-en om å håndtere en flerstegsoppgave, og den ser gjennom biblioteket ditt etter en passende arbeidsflyt og kjører den innebygd — pauser for inndata på samme måte som den ville gjort i byggeren, og viser hvert steg i chattråden mens den går.
+Arbeidsflyter kjører i en chat. Start en fra biblioteket med **Bruk workflow**, eller skriv `/` i meldingsfeltet og velg den. Et panel under samtalen ber om hver inndata, og resultatet av hvert steg vises i chatten. Du kan pause kjøringen, endre neste steg bare for denne kjøringen, stoppe den eller kjøre et steg på nytt. Se [Kjøre en arbeidsflyt i chat](/no/guides/workflows/building-and-running#kjøre-en-arbeidsflyt-i-chat).
 
-Hvis ingenting i biblioteket ditt passer, kan AI-en skissere en ny arbeidsflyt i farten. Den foreslår et utkast — en sekvens av steg utformet for det du spurte om — og kjører det. Etter kjøringen havner utkastet i biblioteket ditt under **Personlig**, der du kan beholde det, redigere det i byggeren eller forkaste det.
+Du kan også be AI-en om å håndtere en flerstegsoppgave. Den ser gjennom biblioteket ditt etter en passende arbeidsflyt og viser den som et kort i chatten. Klikk på **Start kjøring** for å kjøre den.
+
+Hvis ingenting i biblioteket ditt passer, kan AI-en skissere en ny arbeidsflyt i farten. Den foreslår et utkast, en sekvens av steg utformet for det du spurte om, og viser det på samme måte. Etter kjøringen havner utkastet i biblioteket ditt under **Personlig**, der du kan beholde det, redigere det i byggeren eller forkaste det.
 
 Dette betyr at du kan be om noe som «oversett disse kontraktene til engelsk, oppsummer hver av dem og marker uvanlige klausuler» og la Saga bygge og kjøre den riktige flyten uten at du legger ut lerretet selv.
