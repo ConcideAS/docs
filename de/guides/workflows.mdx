@@ -43,7 +43,7 @@ Schritte lassen sich in zwei Kategorien einteilen: **Eingaben**, die Information
 | **Deep Web Research** | Führt einen gründlichen Mehrquellen-Recherchedurchgang im Web durch und liefert einen Bericht mit Quellenverweisen (siehe [Deep web research](/de/guides/chat/deep-research)) |
 | **Code-Interpreter** | Führt Python-Code für Datenverarbeitung, Berechnungen oder Analysen aus |
 
-Ein **Code-Interpreter**-Schritt kann Dateien zurückgeben, zum Beispiel Excel- und CSV-Dateien, Diagramme und HTML-Seiten. Die Dateien erscheinen nach dem Lauf unter **Finale Ergebnisse**. Informationen zu Vorschau und Download finden Sie unter „Dateien, Diagramme und HTML-Seiten“ in der [Chat-Übersicht](/de/guides/chat).
+Ein **Code-Interpreter**-Schritt kann Dateien zurückgeben, zum Beispiel Excel- und CSV-Dateien, Diagramme und HTML-Seiten. Die Dateien erscheinen im Chat unter dem Ergebnis des Schritts. Informationen zu Vorschau und Download finden Sie unter „Dateien, Diagramme und HTML-Seiten“ in der [Chat-Übersicht](/de/guides/chat).
 
 ## Wie Daten zwischen Schritten fliessen
 
@@ -53,8 +53,10 @@ Beispielsweise kann ein Schritt „Prompt ausführen" per `@` einen Schritt „D
 
 ## Workflows im Chat
 
-Sie können Workflows direkt aus einem Chat ausführen, ohne den Builder zu öffnen. Bitten Sie die KI, eine mehrstufige Aufgabe zu übernehmen, und sie sucht in Ihrer Bibliothek nach einem passenden Workflow und führt ihn inline aus — sie pausiert für Eingaben auf die gleiche Weise wie im Builder und zeigt jeden Schritt im Chat-Thread, während er ausgeführt wird.
+Workflows laufen in einem Chat. Starten Sie einen aus der Bibliothek mit **Workflow verwenden**, oder geben Sie `/` in das Eingabefeld ein und wählen Sie ihn aus. Ein Bereich unter der Unterhaltung fragt jede Eingabe ab, und das Ergebnis jedes Schritts erscheint im Chat. Sie können die Ausführung pausieren, den nächsten Schritt nur für diese Ausführung ändern, sie stoppen oder einen Schritt erneut ausführen. Siehe [Workflow im Chat ausführen](/de/guides/workflows/building-and-running#workflow-im-chat-ausführen).
 
-Wenn nichts in Ihrer Bibliothek passt, kann die KI spontan einen neuen Workflow skizzieren. Sie schlägt einen Entwurf vor — eine Schrittfolge, die auf Ihre Anfrage zugeschnitten ist — und führt ihn aus. Nach der Ausführung landet der Entwurf in Ihrer Bibliothek unter **Persönlich**, wo Sie ihn behalten, im Builder bearbeiten oder verwerfen können.
+Sie können die KI auch bitten, eine mehrstufige Aufgabe zu übernehmen. Sie sucht in Ihrer Bibliothek nach einem passenden Workflow und zeigt ihn als Karte im Chat an. Klicken Sie auf **Ausführung starten**, um ihn auszuführen.
+
+Wenn nichts in Ihrer Bibliothek passt, kann die KI spontan einen neuen Workflow skizzieren. Sie schlägt einen Entwurf vor, eine Schrittfolge, die auf Ihre Anfrage zugeschnitten ist, und zeigt ihn auf die gleiche Weise an. Nach der Ausführung landet der Entwurf in Ihrer Bibliothek unter **Persönlich**, wo Sie ihn behalten, im Builder bearbeiten oder verwerfen können.
 
 So können Sie etwas wie „übersetze diese Verträge ins Englische, fasse jeden zusammen und kennzeichne ungewöhnliche Klauseln" anfragen und Saga den richtigen Ablauf erstellen und ausführen lassen, ohne dass Sie selbst die Arbeitsfläche aufbauen.

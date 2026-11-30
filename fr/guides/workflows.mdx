@@ -43,7 +43,7 @@ Les étapes se répartissent en deux catégories : les **entrées** qui collecte
 | **Deep Web Research** | Lance une recherche web multi-sources approfondie et renvoie un rapport sourcé (voir [Deep web research](/fr/guides/chat/deep-research)) |
 | **Interpréteur de code** | Exécute du code Python pour le traitement de données, les calculs ou l'analyse |
 
-Une étape **Interpréteur de code** peut renvoyer des fichiers, comme des fichiers Excel et CSV, des graphiques et des pages HTML. Les fichiers apparaissent dans **Livrables finaux** après l'exécution. Pour les aperçus et les téléchargements, consultez « Fichiers, graphiques et pages HTML » dans la [vue d'ensemble du chat](/fr/guides/chat).
+Une étape **Interpréteur de code** peut renvoyer des fichiers, comme des fichiers Excel et CSV, des graphiques et des pages HTML. Les fichiers apparaissent dans le chat, sous le résultat de l'étape. Pour les aperçus et les téléchargements, consultez « Fichiers, graphiques et pages HTML » dans la [vue d'ensemble du chat](/fr/guides/chat).
 
 ## Circulation des données entre les étapes
 
@@ -53,8 +53,10 @@ Par exemple, une étape « Exécuter un prompt » peut utiliser `@` pour faire r
 
 ## Workflows dans le chat
 
-Vous pouvez exécuter des workflows directement depuis un chat sans ouvrir le constructeur. Demandez à l'IA de gérer une tâche en plusieurs étapes : elle parcourt votre bibliothèque à la recherche d'un workflow correspondant et l'exécute en ligne — en mettant en pause pour les entrées de la même manière que dans le constructeur, et en affichant chaque étape dans le fil du chat à mesure de la progression.
+Les workflows s'exécutent dans un chat. Lancez-en un depuis la bibliothèque avec **Utiliser le workflow**, ou tapez `/` dans le champ de message et choisissez-le. Un panneau sous la conversation vous demande chaque information, et le résultat de chaque étape apparaît dans le chat. Vous pouvez mettre l'exécution en pause, modifier l'étape suivante pour cette exécution uniquement, l'arrêter ou relancer une étape. Voir [Exécuter un workflow dans le chat](/fr/guides/workflows/building-and-running#exécuter-un-workflow-dans-le-chat).
 
-Si rien dans votre bibliothèque ne convient, l'IA peut esquisser un nouveau workflow à la volée. Elle propose un brouillon — une séquence d'étapes conçue pour ce que vous avez demandé — et l'exécute. Après l'exécution, le brouillon arrive dans votre bibliothèque sous **Personnel**, où vous pouvez le conserver, le modifier dans le constructeur ou l'écarter.
+Vous pouvez aussi demander à l'IA de gérer une tâche en plusieurs étapes. Elle parcourt votre bibliothèque à la recherche d'un workflow correspondant et l'affiche sous forme de carte dans le chat. Cliquez sur **Démarrer l'exécution** pour l'exécuter.
+
+Si rien dans votre bibliothèque ne convient, l'IA peut esquisser un nouveau workflow à la volée. Elle propose un brouillon, une séquence d'étapes conçue pour ce que vous avez demandé, et l'affiche de la même façon. Après l'exécution, le brouillon arrive dans votre bibliothèque sous **Personnel**, où vous pouvez le conserver, le modifier dans le constructeur ou l'écarter.
 
 Cela signifie que vous pouvez demander quelque chose comme « traduis ces contrats en anglais, résume chacun et signale les clauses inhabituelles » et laisser Saga construire et exécuter le bon flux sans que vous disposiez vous-même le canevas.

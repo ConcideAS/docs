@@ -35,27 +35,44 @@ Un workflow doit être enregistré avant de pouvoir être exécuté.
 
 Après le premier enregistrement, vos modifications sont conservées automatiquement au fil de votre travail — il n'y a pas de bouton « enregistrer les modifications » distinct.
 
-## Exécuter un workflow
+## Exécuter un workflow dans le chat
 
-Cliquez sur **Exécuter** dans le constructeur pour lancer l'exécution. La barre latérale passe en mode exécution, affichant le statut de chaque étape au fur et à mesure de sa progression :
+Les workflows enregistrés s'exécutent dans un chat. Le résultat de chaque étape apparaît dans la conversation, ce qui vous permet de le vérifier et de continuer à l'utiliser dans le même chat.
 
-- **En attente** — en attente de démarrage
-- **En cours** — en cours d'exécution
-- **En attente d'entrée** — l'étape a besoin d'une information de votre part (texte ou fichiers)
-- **Terminé** — terminé, avec les résultats affichés
-- **Échoué** — un problème est survenu, avec un message d'erreur
+Vous pouvez lancer un workflow de trois façons :
 
-Lorsqu'une étape nécessite une entrée — comme une saisie de prompt ou un import de fichiers — le workflow se met en pause et attend que vous la fournissiez avant de continuer. Remplissez ce qui est demandé et le workflow reprend là où il s'était arrêté.
+- **Depuis la bibliothèque.** Sélectionnez un workflow et cliquez sur **Utiliser le workflow**. Si vous ouvrez la bibliothèque depuis un chat, l'exécution démarre dans ce chat. Depuis la page **Workflows**, Saga ouvre un nouveau chat pour l'exécution.
+- **Depuis le champ de message.** Tapez `/` et choisissez un workflow. L'exécution démarre dans le chat en cours.
+- **À partir d'une demande dans le chat.** Demandez à l'IA une tâche en plusieurs étapes. Elle choisit un workflow correspondant dans votre bibliothèque, ou en rédige un nouveau, et l'affiche sous forme de carte avec ses étapes. Cliquez sur **Démarrer l'exécution** pour l'exécuter.
 
-Chaque étape affiche son temps d'exécution, et les résultats finaux apparaissent dans une section **Livrables finaux** en bas — documents à télécharger, texte à copier, revues en grille à ouvrir ou résultats de recherche à parcourir.
+### Répondre à chaque étape
 
-Lorsqu’une étape cite des sources — en particulier Recherche juridique — la sortie de l’étape affiche des puces de citation numérotées, comme dans le chat. Cliquez sur une puce pour ouvrir la source dans le panneau latéral et vérifier le passage. Les étapes sans citation restent en texte simple.
+Lorsqu'une étape a besoin de quelque chose de votre part, un panneau s'ouvre sous la conversation. Le panneau affiche une étape à la fois et indique où vous en êtes, par exemple Étape 2 sur 5.
 
-## Exécuter depuis le chat
+Saisissez votre réponse, ajoutez des fichiers, ou les deux, selon l'étape. Cliquez sur **Téléverser** pour ajouter des fichiers depuis votre ordinateur. Cliquez sur **Sélectionner** pour choisir des fichiers **Depuis la base de connaissances**. Dans un chat de projet, vous pouvez aussi choisir **Depuis les fichiers du projet** ou ajouter **Tous les fichiers du projet**. Si des sources organisationnelles sont disponibles, vous pouvez aussi choisir **Depuis les sources internes**. Une étape accepte jusqu'à 50 fichiers. Cliquez sur **Suivant** pour envoyer votre réponse.
 
-Vous pouvez également lancer un workflow directement depuis une conversation de chat. Le workflow s'exécute en ligne — étape par étape dans le fil de discussion — afin que vous puissiez voir les résultats au fur et à mesure sans quitter la conversation.
+### Suivre l'exécution
 
-Lorsque Saga rédige un nouveau workflow dans le chat, une carte apparaît avec un bouton pour lancer l'exécution. Pendant l'exécution, la carte masque ce bouton.
+Le résultat de chaque étape apparaît dans le chat dès que l'étape se termine. Lorsqu'une étape cite des sources, en particulier Recherche juridique, le résultat affiche des puces de citation numérotées, comme dans le chat. Cliquez sur une puce pour ouvrir la source dans le panneau latéral et vérifier le passage.
+
+Lorsque l'étape suivante s'exécute sans votre intervention, le chat affiche d'abord un compte à rebours de 10 secondes. Cliquez sur **Continuer** pour lancer l'étape suivante tout de suite, ou sur **Pause** pour suspendre l'exécution. Vous pouvez aussi cliquer sur **Pause** dans le panneau pendant qu'une étape s'exécute. L'exécution se met alors en pause après cette étape.
+
+Pendant une pause, le panneau affiche l'instruction de l'étape suivante. Cliquez sur **Modifier** pour la changer, puis sur **Continuer**. La modification ne s'applique qu'à cette exécution. Le workflow enregistré garde son instruction d'origine, et le chat marque l'étape **Modifié pour cette exécution**.
+
+Par exemple, vous exécutez depuis la bibliothèque un workflow d'analyse de licenciement. À la première étape, vous téléversez le contrat de travail et la lettre de licenciement. Pendant la pause avant l'étape de rédaction, vous modifiez son instruction pour demander la lettre au client en langage simple. La prochaine fois que quelqu'un exécute le workflow, l'instruction d'origine s'applique à nouveau.
+
+Pour arrêter une exécution, cliquez sur **Arrêter le workflow** dans le panneau. L'exécution s'arrête immédiatement et le chat indique que le workflow a été arrêté.
+
+### Relancer des étapes
+
+Survolez une étape du chat qui a déjà été exécutée et cliquez sur **Relancer**. Saga vous demande de confirmer. Cette étape et toutes les suivantes s'exécutent à nouveau, et leurs questions sont reposées.
+
+À la fin de l'exécution, le chat affiche une carte **Workflow** qui liste toutes les étapes. Cliquez sur une étape pour accéder à son résultat. Ouvrez le menu à côté d'une étape et cliquez sur **Exécuter à partir de cette étape** pour exécuter à nouveau cette étape et les suivantes. Sur une exécution terminée, cela crée une nouvelle version de la réponse, et la version précédente reste disponible.
+
+Le menu de la carte propose deux autres actions :
+
+- **Réexécuter** exécute à nouveau tout le workflow. Saga vous demande si vous voulez réutiliser les fichiers et les réponses de cette exécution (**Réexécuter**) ou **Repartir de zéro**, ce qui vous les redemande.
+- **Modifier le workflow** ouvre le workflow dans le constructeur. Cette action apparaît lorsque vous pouvez modifier le workflow.
 
 ## Brouillons
 
@@ -71,4 +88,4 @@ Les brouillons sont limités à dix étapes et utilisent un ensemble simplifié 
 
 ## En cas de problème
 
-Si une étape échoue, le workflow s'arrête et affiche un message d'erreur pour cette étape. Les étapes en aval ne s'exécuteront pas. Vous pouvez ajuster la configuration de l'étape défaillante et relancer le workflow depuis le début.
+Si une étape échoue, le workflow s'arrête et affiche un message d'erreur pour cette étape. Les étapes en aval ne s'exécuteront pas. Pour réessayer, cliquez sur **Relancer** sur l'étape défaillante. Cette étape et les suivantes s'exécutent à nouveau.

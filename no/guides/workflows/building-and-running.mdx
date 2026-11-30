@@ -35,27 +35,44 @@ En arbeidsflyt må lagres før den kan kjøres.
 
 Etter første lagring lagres redigeringene dine automatisk mens du jobber — det er ingen separat «lagre endringer»-knapp.
 
-## Kjøre en arbeidsflyt
+## Kjøre en arbeidsflyt i chat
 
-Klikk **Kjør** i byggeren for å starte utførelsen. Sidemenyen bytter til kjøremodus og viser hvert stegs status etter hvert som det kjører:
+Lagrede arbeidsflyter kjører i en chat. Resultatet av hvert steg vises i samtalen, slik at du kan gå gjennom det og jobbe videre med det i samme chat.
 
-- **Venter** — venter på å starte
-- **Pågår** — kjører for øyeblikket
-- **Venter på inndata** — steget trenger noe fra deg (tekst eller filer)
-- **Fullført** — ferdig, med resultater vist
-- **Feilet** — noe gikk galt, med en feilmelding
+Du kan starte en arbeidsflyt på tre måter:
 
-Når et steg trenger inndata — som en instruksjonsinndata eller filopplasting — pauser arbeidsflyten og venter på at du gir det som trengs før den fortsetter. Fyll inn det som trengs, og arbeidsflyten fortsetter der den slapp.
+- **Fra biblioteket.** Velg en arbeidsflyt og klikk på **Bruk workflow**. Hvis du åpner biblioteket fra en chat, starter kjøringen i den chatten. Fra siden **Arbeidsflyter** åpner Saga en ny chat for kjøringen.
+- **Fra meldingsfeltet.** Skriv `/` og velg en arbeidsflyt. Kjøringen starter i den gjeldende chatten.
+- **Fra en forespørsel i chat.** Be AI-en om en flerstegsoppgave. Den velger en passende arbeidsflyt fra biblioteket ditt, eller lager et utkast til en ny, og viser den som et kort med stegene. Klikk på **Start kjøring** for å kjøre den.
 
-Hvert steg viser utførelsestiden, og de endelige resultatene vises i en **Endelige ressurser**-seksjon nederst — dokumenter å laste ned, tekst å kopiere, rutenettgjennomganger å åpne eller forskningsresultater å bla gjennom.
+### Svare på hvert steg
 
-Når et steg siterer kilder — særlig Juridisk forskning — viser stegresultatet nummererte sitatbrikker, på samme måte som i chat. Klikk på en brikke for å åpne kilden i sidepanelet og kontrollere passasjen. Steg uten sitater forblir ren tekst.
+Når et steg trenger noe fra deg, åpnes et panel under samtalen. Panelet viser ett steg om gangen og hvor du er i kjøringen, for eksempel Trinn 2 av 5.
 
-## Kjøre fra chat
+Skriv svaret ditt, legg til filer, eller begge deler, avhengig av steget. Klikk på **Last opp** for å legge til filer fra datamaskinen. Klikk på **Velg** for å velge filer **Fra kunnskapsbase**. I en prosjektchat kan du også velge **Fra prosjektfiler** eller legge til **Alle prosjektfiler**. Hvis organisasjonskilder er tilgjengelige, kan du også velge **Fra interne kilder**. Et steg tar imot opptil 50 filer. Klikk på **Neste** for å sende svaret.
 
-Du kan også starte en arbeidsflyt direkte fra en chatsamtale. Arbeidsflyten kjører innebygd — steg for steg i chattråden — slik at du kan se resultatene etter hvert som de kommer uten å forlate samtalen.
+### Følge kjøringen
 
-Når Saga lager et utkast til en ny arbeidsflyt i chatten, vises et kort med en knapp for å starte kjøringen. Mens kjøringen pågår, skjuler kortet denne knappen.
+Resultatet av hvert steg vises i chatten når steget er ferdig. Når et steg siterer kilder, særlig Juridisk forskning, viser resultatet nummererte sitatbrikker, på samme måte som i chat. Klikk på en brikke for å åpne kilden i sidepanelet og kontrollere passasjen.
+
+Når neste steg kjører uten inndata fra deg, teller chatten først ned 10 sekunder. Klikk på **Fortsett** for å starte neste steg med en gang, eller på **Pause** for å holde igjen kjøringen. Du kan også klikke på **Pause** i panelet mens et steg kjører. Kjøringen pauser da etter det steget.
+
+Under en pause viser panelet instruksjonen for neste steg. Klikk på **Rediger** for å endre den, og deretter på **Fortsett**. Endringen gjelder bare denne kjøringen. Den lagrede arbeidsflyten beholder den opprinnelige instruksjonen, og chatten merker steget med **Redigert for denne kjøringen**.
+
+La oss si at du kjører en arbeidsflyt for gjennomgang av en oppsigelse fra biblioteket. I første steg laster du opp arbeidsavtalen og oppsigelsesbrevet. Under pausen før utkaststeget endrer du instruksjonen slik at brevet til klienten skrives i et enkelt språk. Neste gang noen kjører arbeidsflyten, gjelder den opprinnelige instruksjonen igjen.
+
+For å avslutte en kjøring klikker du på **Stopp arbeidsflyten** i panelet. Kjøringen stopper med en gang og chatten viser at arbeidsflyten ble stoppet.
+
+### Kjøre steg på nytt
+
+Hold musepekeren over et steg i chatten som allerede har kjørt, og klikk på **Kjør på nytt**. Saga ber deg bekrefte. Det steget og alle stegene etter det kjører på nytt, og spørsmålene deres stilles på nytt.
+
+Når kjøringen er ferdig, viser chatten et **Workflow**-kort med alle stegene. Klikk på et steg for å gå til resultatet. Åpne menyen ved siden av et steg og klikk på **Kjør fra dette trinnet** for å kjøre det steget og de neste på nytt. På en ferdig kjøring lager dette en ny versjon av svaret, og den tidligere versjonen er fortsatt tilgjengelig.
+
+Kortets egen meny har to handlinger til:
+
+- **Kjør igjen** kjører hele arbeidsflyten på nytt. Saga spør om du vil bruke filene og svarene fra denne kjøringen på nytt (**Kjør igjen**) eller **Start helt på nytt**, som ber om dem igjen.
+- **Rediger workflow** åpner arbeidsflyten i byggeren. Den vises når du kan redigere arbeidsflyten.
 
 ## Utkast
 
@@ -71,4 +88,4 @@ Utkast er begrenset til ti steg og bruker et forenklet sett med nodetyper, så d
 
 ## Når noe går galt
 
-Hvis et steg feiler, stopper arbeidsflyten og viser en feilmelding for det steget. Nedstrøms steg kjøres ikke. Du kan justere det feilende stegets konfigurasjon og kjøre arbeidsflyten på nytt fra starten.
+Hvis et steg feiler, stopper arbeidsflyten og viser en feilmelding for det steget. Nedstrøms steg kjøres ikke. Klikk på **Kjør på nytt** på det feilende steget for å prøve igjen. Det steget og stegene etter det kjører på nytt.

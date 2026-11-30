@@ -35,27 +35,44 @@ Un flusso di lavoro deve essere salvato prima di poter essere eseguito.
 
 Dopo il primo salvataggio, le tue modifiche vengono mantenute automaticamente mentre lavori — non c'è un pulsante separato "salva modifiche".
 
-## Esecuzione di un flusso di lavoro
+## Esecuzione di un flusso di lavoro in chat
 
-Clicca su **Esegui** nel costruttore per avviare l'esecuzione. La barra laterale passa alla modalità di esecuzione, mostrando lo stato di ogni passaggio man mano che procede:
+I flussi di lavoro salvati vengono eseguiti all'interno di una chat. Il risultato di ogni passaggio appare nella conversazione, così puoi controllarlo e continuare a lavorarci nella stessa chat.
 
-- **In attesa** — in attesa di avvio
-- **In corso** — attualmente in esecuzione
-- **In attesa di input** — il passaggio ha bisogno di qualcosa da te (testo o file)
-- **Completato** — terminato, con risultati mostrati
-- **Fallito** — qualcosa è andato storto, con un messaggio di errore
+Puoi avviare un flusso di lavoro in tre modi:
 
-Quando un passaggio ha bisogno di input — come un input prompt o un caricamento file — il flusso di lavoro si mette in pausa e attende che tu lo fornisca prima di continuare. Compila ciò che serve e il flusso di lavoro riprende da dove si era fermato.
+- **Dalla libreria.** Seleziona un flusso di lavoro e fai clic su **Usa workflow**. Se apri la libreria da una chat, l'esecuzione parte in quella chat. Dalla pagina **Flussi di lavoro**, Saga apre una nuova chat per l'esecuzione.
+- **Dal campo del messaggio.** Digita `/` e scegli un flusso di lavoro. L'esecuzione parte nella chat corrente.
+- **Da una richiesta in chat.** Chiedi all'IA un'attività in più passaggi. L'IA sceglie un flusso di lavoro corrispondente dalla tua libreria, o ne crea uno nuovo in bozza, e lo mostra come una scheda con i suoi passaggi. Fai clic su **Avvia esecuzione** per eseguirlo.
 
-Ogni passaggio mostra il suo tempo di esecuzione, e i risultati finali appaiono in una sezione **Risorse finali** in fondo — documenti da scaricare, testo da copiare, revisioni a griglia da aprire o risultati di ricerca da consultare.
+### Rispondere a ogni passaggio
 
-Quando un passaggio cita fonti — in particolare la Ricerca giuridica — l'output del passaggio mostra chip di citazione numerati, come nella chat. Fai clic su un chip per aprire la fonte nel pannello laterale e controllare il passaggio. I passaggi senza citazioni restano testo semplice.
+Quando un passaggio ha bisogno di qualcosa da te, sotto la conversazione si apre un pannello. Il pannello mostra un passaggio alla volta e a che punto sei dell'esecuzione, ad esempio Passaggio 2 di 5.
 
-## Esecuzione dalla chat
+Scrivi la tua risposta, aggiungi file o entrambe le cose, a seconda del passaggio. Fai clic su **Carica** per aggiungere file dal tuo computer. Fai clic su **Seleziona** per scegliere file **Dalla base di conoscenza**. In una chat di progetto puoi anche scegliere **Dai file del progetto** o aggiungere **Tutti i file del progetto**. Se sono disponibili fonti organizzative, puoi anche scegliere **Da fonti interne**. Un passaggio accetta fino a 50 file. Fai clic su **Avanti** per inviare la risposta.
 
-Puoi anche avviare un flusso di lavoro direttamente da una conversazione in chat. Il flusso di lavoro viene eseguito inline — passaggio per passaggio nel thread della chat — così puoi vedere i risultati man mano che arrivano senza lasciare la conversazione.
+### Seguire l'esecuzione
 
-Quando Saga crea la bozza di un nuovo flusso di lavoro in chat, appare una scheda con un pulsante per avviare l'esecuzione. Mentre l'esecuzione è in corso, la scheda nasconde questo pulsante.
+Il risultato di ogni passaggio appare nella chat quando il passaggio termina. Quando un passaggio cita fonti, in particolare la Ricerca giuridica, il risultato mostra chip di citazione numerati, come nella chat. Fai clic su un chip per aprire la fonte nel pannello laterale e controllare il testo citato.
+
+Quando il passaggio successivo viene eseguito senza un tuo input, la chat fa prima un conto alla rovescia di 10 secondi. Fai clic su **Continua** per avviare subito il passaggio successivo, oppure su **Metti in pausa** per fermare l'esecuzione. Puoi anche fare clic su **Metti in pausa** nel pannello mentre un passaggio è in esecuzione. L'esecuzione si mette quindi in pausa dopo quel passaggio.
+
+Durante una pausa, il pannello mostra l'istruzione del passaggio successivo. Fai clic su **Modifica** per cambiarla, poi su **Continua**. La modifica vale solo per questa esecuzione. Il flusso di lavoro salvato mantiene l'istruzione originale, e la chat contrassegna il passaggio con **Modificato per questa esecuzione**.
+
+Ad esempio, esegui dalla libreria un flusso di lavoro di analisi di un licenziamento. Nel primo passaggio carichi il contratto di lavoro e la lettera di licenziamento. Durante la pausa prima del passaggio di redazione, modifichi la sua istruzione per chiedere la lettera al cliente in un linguaggio semplice. La prossima volta che qualcuno esegue il flusso di lavoro, si usa di nuovo l'istruzione originale.
+
+Per terminare un'esecuzione, fai clic su **Interrompi il workflow** nel pannello. L'esecuzione si ferma subito e la chat indica che il flusso di lavoro è stato interrotto.
+
+### Rieseguire i passaggi
+
+Passa il mouse su un passaggio della chat già eseguito e fai clic su **Riesegui**. Saga ti chiede di confermare. Quel passaggio e tutti quelli successivi vengono eseguiti di nuovo, e le loro domande vengono poste di nuovo.
+
+Al termine dell'esecuzione, la chat mostra una scheda **Workflow** con tutti i passaggi. Fai clic su un passaggio per andare al suo risultato. Apri il menu accanto a un passaggio e fai clic su **Esegui da questo passaggio** per eseguire di nuovo quel passaggio e i successivi. In un'esecuzione terminata, questo crea una nuova versione della risposta, e la versione precedente resta disponibile.
+
+Il menu della scheda offre altre due azioni:
+
+- **Esegui di nuovo** esegue di nuovo l'intero flusso di lavoro. Saga chiede se riutilizzare i file e le risposte di questa esecuzione (**Esegui di nuovo**) o **Ricomincia da zero**, che li richiede di nuovo.
+- **Modifica workflow** apre il flusso di lavoro nel costruttore. Appare quando puoi modificare il flusso di lavoro.
 
 ## Bozze
 
@@ -71,4 +88,4 @@ Le bozze sono limitate a dieci passaggi e usano un set semplificato di tipi di n
 
 ## Quando qualcosa va storto
 
-Se un passaggio fallisce, il flusso di lavoro si ferma e mostra un messaggio di errore per quel passaggio. I passaggi successivi non verranno eseguiti. Puoi modificare la configurazione del passaggio che ha fallito e eseguire nuovamente il flusso di lavoro dall'inizio.
+Se un passaggio fallisce, il flusso di lavoro si ferma e mostra un messaggio di errore per quel passaggio. I passaggi successivi non verranno eseguiti. Per riprovare, fai clic su **Riesegui** sul passaggio non riuscito. Quel passaggio e i successivi vengono eseguiti di nuovo.

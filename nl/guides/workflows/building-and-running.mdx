@@ -32,28 +32,45 @@ Zo bouwt u context op doorheen de flow. Een promptstap kan documenten analyseren
 Klik op **Opslaan** wanneer uw workflow gereed is. U geeft het een naam, een optionele beschrijving en een taal. U kunt het ook taggen met rechtsgebieden om het later makkelijker te vinden. Als u het beschikbaar wilt maken voor uw hele organisatie, vink **Verzoek om organisatiebreed te maken** aan — een beheerder beoordeelt en keurt het goed.
 
 Een workflow moet worden opgeslagen voordat deze kan worden uitgevoerd. Na de eerste keer opslaan worden uw wijzigingen automatisch behouden terwijl u werkt — er is geen aparte "wijzigingen opslaan"-knop.
-Wanneer een stap bronnen citeert — vooral Juridisch onderzoek — toont de stapuitvoer genummerde citaatchips, net als in chat. Klik op een chip om de bron in het zijpaneel te openen en de passage te controleren. Stappen zonder citaten blijven platte tekst.
 
+## Een workflow uitvoeren in chat
 
-## Een workflow uitvoeren
+Opgeslagen workflows worden in een chat uitgevoerd. Het resultaat van elke stap verschijnt in het gesprek, zodat u het kunt controleren en er in dezelfde chat mee verder kunt werken.
 
-Klik op **Uitvoeren** in de bouwer om de uitvoering te starten. De zijbalk schakelt over naar uitvoermodus en toont de status van elke stap naarmate deze vordert:
+U kunt een workflow op drie manieren starten:
 
-- **Wachtend** — wacht om te starten
-- **Bezig** — wordt momenteel uitgevoerd
-- **Wacht op invoer** — de stap heeft iets van u nodig (tekst of bestanden)
-- **Voltooid** — afgerond, met getoonde resultaten
-- **Mislukt** — er is iets misgegaan, met een foutmelding
+- **Vanuit de bibliotheek.** Selecteer een workflow en klik op **Workflow gebruiken**. Als u de bibliotheek vanuit een chat opent, start de uitvoering in die chat. Vanaf de pagina **Workflows** opent Saga een nieuwe chat voor de uitvoering.
+- **Vanuit het invoerveld.** Typ `/` en kies een workflow. De uitvoering start in de huidige chat.
+- **Via een verzoek in de chat.** Vraag de AI om een taak met meerdere stappen. Hij kiest een passende workflow uit uw bibliotheek, of stelt een nieuwe op, en toont deze als kaart met de stappen. Klik op **Start uitvoering** om de workflow uit te voeren.
 
-Wanneer een stap invoer nodig heeft — zoals een promptinvoer of bestandsupload — pauzeert de workflow en wacht tot u het levert voordat het verdergaat. Vul in wat nodig is en de workflow gaat verder waar het was gebleven.
+### Elke stap beantwoorden
 
-Elke stap toont de uitvoeringstijd, en de eindresultaten verschijnen in een sectie **Eindresultaten** onderaan — documenten om te downloaden, tekst om te kopiëren, rasterbeoordelingen om te openen of onderzoeksresultaten om te bekijken.
+Wanneer een stap iets van u nodig heeft, opent er een paneel onder het gesprek. Het paneel toont één stap tegelijk en waar u zich in de uitvoering bevindt, bijvoorbeeld Stap 2 van 5.
 
-## Uitvoeren vanuit chat
+Typ uw antwoord, voeg bestanden toe, of allebei, afhankelijk van de stap. Klik op **Uploaden** om bestanden van uw computer toe te voegen. Klik op **Selecteren** om bestanden **Uit kennisbank** te kiezen. In een projectchat kunt u ook **Uit projectbestanden** kiezen of **Alle projectbestanden** toevoegen. Als er organisatiebronnen beschikbaar zijn, kunt u ook **Uit interne bronnen** kiezen. Een stap accepteert maximaal 50 bestanden. Klik op **Volgende** om uw antwoord te versturen.
 
-U kunt een workflow ook direct starten vanuit een chatgesprek. De workflow wordt inline uitgevoerd — stap voor stap in de chatthread — zodat u de resultaten kunt zien zodra ze binnenkomen zonder het gesprek te verlaten.
+### De uitvoering volgen
 
-Wanneer Saga in de chat een nieuwe workflow opstelt, verschijnt er een kaart met een knop om de uitvoering te starten. Terwijl de uitvoering loopt, verbergt de kaart deze knop.
+Het resultaat van elke stap verschijnt in de chat zodra de stap klaar is. Wanneer een stap bronnen citeert, vooral Juridisch onderzoek, toont het resultaat genummerde citaatchips, net als in chat. Klik op een chip om de bron in het zijpaneel te openen en de passage te controleren.
+
+Wanneer de volgende stap zonder uw invoer draait, telt de chat eerst 10 seconden af. Klik op **Doorgaan** om de volgende stap meteen te starten, of op **Pauzeren** om de uitvoering stil te zetten. U kunt ook tijdens een stap op **Pauzeren** in het paneel klikken. De uitvoering pauzeert dan na die stap.
+
+Tijdens een pauze toont het paneel de instructie van de volgende stap. Klik op **Bewerken** om deze te wijzigen en daarna op **Doorgaan**. De wijziging geldt alleen voor deze uitvoering. De opgeslagen workflow behoudt de oorspronkelijke instructie, en de chat markeert de stap met **Aangepast voor deze uitvoering**.
+
+Stel dat u vanuit de bibliotheek een workflow voor de beoordeling van een ontslag uitvoert. In de eerste stap uploadt u de arbeidsovereenkomst en de ontslagbrief. Bij de pauze voor de opstelstap past u de instructie aan, zodat de brief aan de cliënt in eenvoudige taal wordt geschreven. De volgende keer dat iemand de workflow uitvoert, geldt weer de oorspronkelijke instructie.
+
+Klik op **Workflow stoppen** in het paneel om een uitvoering te beëindigen. De uitvoering stopt direct en de chat toont dat de workflow is gestopt.
+
+### Stappen opnieuw uitvoeren
+
+Beweeg de muis over een stap in de chat die al is uitgevoerd en klik op **Opnieuw uitvoeren**. Saga vraagt u om te bevestigen. Die stap en alle volgende stappen worden opnieuw uitgevoerd, en hun vragen worden opnieuw gesteld.
+
+Wanneer de uitvoering klaar is, toont de chat een kaart **Workflow** met alle stappen. Klik op een stap om naar het resultaat te gaan. Open het menu naast een stap en klik op **Vanaf deze stap uitvoeren** om die stap en de volgende opnieuw uit te voeren. Bij een afgeronde uitvoering ontstaat zo een nieuwe versie van het antwoord, en de eerdere versie blijft beschikbaar.
+
+Het menu van de kaart zelf heeft nog twee acties:
+
+- **Opnieuw uitvoeren** voert de hele workflow opnieuw uit. Saga vraagt of u de bestanden en antwoorden van deze uitvoering wilt hergebruiken (**Opnieuw uitvoeren**) of **Opnieuw beginnen**, waarbij ze opnieuw worden gevraagd.
+- **Workflow bewerken** opent de workflow in de bouwer. Deze actie verschijnt wanneer u de workflow kunt bewerken.
 
 ## Concepten
 
@@ -69,4 +86,4 @@ Concepten zijn beperkt tot tien stappen en gebruiken een gestroomlijnde set knoo
 
 ## Wanneer er iets misgaat
 
-Als een stap mislukt, stopt de workflow en toont een foutmelding voor die stap. Vervolgstappen worden niet uitgevoerd. U kunt de configuratie van de mislukte stap aanpassen en de workflow opnieuw uitvoeren vanaf het begin.
+Als een stap mislukt, stopt de workflow en toont een foutmelding voor die stap. Vervolgstappen worden niet uitgevoerd. Klik op **Opnieuw uitvoeren** bij de mislukte stap om het opnieuw te proberen. Die stap en de volgende stappen worden opnieuw uitgevoerd.

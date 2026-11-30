@@ -43,7 +43,7 @@ Os passos dividem-se em duas categorias: **entradas** que recolhem informação 
 | **Deep Web Research** | Executa uma análise web exaustiva de múltiplas fontes e devolve um relatório com citações (consulte [Deep web research](/pt/guides/chat/deep-research)) |
 | **Interpretador de código** | Executa código Python para processamento de dados, cálculos ou análise |
 
-Um passo de **Interpretador de código** pode devolver ficheiros, como ficheiros Excel e CSV, gráficos e páginas HTML. Os ficheiros aparecem em **Ativos finais** após a execução. Para pré-visualizações e transferências, consulte "Ficheiros, gráficos e páginas HTML" na [visão geral do chat](/pt/guides/chat).
+Um passo de **Interpretador de código** pode devolver ficheiros, como ficheiros Excel e CSV, gráficos e páginas HTML. Os ficheiros aparecem no chat, por baixo do resultado do passo. Para pré-visualizações e transferências, consulte "Ficheiros, gráficos e páginas HTML" na [visão geral do chat](/pt/guides/chat).
 
 ## Como os dados fluem entre passos
 
@@ -53,8 +53,10 @@ Por exemplo, um passo "Executar prompt" pode usar `@` num passo "Carregamento de
 
 ## Fluxos de trabalho no chat
 
-Pode executar fluxos de trabalho diretamente a partir de uma conversa sem abrir o construtor. Peça à IA para tratar uma tarefa multietapa e ela procurará na sua biblioteca um fluxo de trabalho correspondente, executando-o inline — fazendo pausa para entrada da mesma forma que faria no construtor e mostrando cada passo no fio da conversa à medida que avança.
+Os fluxos de trabalho são executados dentro de um chat. Inicie um a partir da biblioteca com **Usar workflow**, ou escreva `/` no campo de mensagem e escolha-o. Um painel por baixo da conversa pede cada entrada, e o resultado de cada passo aparece no chat. Pode pausar a execução, alterar o passo seguinte apenas para esta execução, pará-la ou voltar a executar um passo. Consulte [Executar um fluxo de trabalho no chat](/pt/guides/workflows/building-and-running#executar-um-fluxo-de-trabalho-no-chat).
 
-Se nada na sua biblioteca for adequado, a IA pode esboçar um novo fluxo de trabalho na hora. Propõe um rascunho — uma sequência de passos concebida para o que pediu — e executa-o. Depois da execução, o rascunho fica na sua biblioteca em **Pessoal**, onde pode mantê-lo, editá-lo no construtor ou descartá-lo.
+Também pode pedir à IA para tratar uma tarefa multietapa. A IA procura na sua biblioteca um fluxo de trabalho correspondente e mostra-o como um cartão no chat. Clique em **Iniciar execução** para o executar.
+
+Se nada na sua biblioteca for adequado, a IA pode esboçar um novo fluxo de trabalho na hora. Propõe um rascunho, uma sequência de passos concebida para o que pediu, e mostra-o da mesma forma. Depois da execução, o rascunho fica na sua biblioteca em **Pessoal**, onde pode mantê-lo, editá-lo no construtor ou descartá-lo.
 
 Isto significa que pode pedir algo como "traduz estes contratos para inglês, resume cada um e marca cláusulas invulgares" e deixar o Saga construir e executar o fluxo certo sem que disponha o canvas por conta própria.

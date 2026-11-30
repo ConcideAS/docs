@@ -43,7 +43,7 @@ Steg delas in i två kategorier: **inmatningar** som samlar information från di
 | **Deep Web Research** | Kör en grundlig flerkällig webbsökningsomgång och returnerar en rapport med källhänvisningar (se [Deep web research](/sv/guides/chat/deep-research)) |
 | **Kodtolk** | Kör Python-kod för databearbetning, beräkningar eller analys |
 
-Ett **Kodtolk**-steg kan returnera filer, till exempel Excel- och CSV-filer, diagram och HTML-sidor. Filerna visas under **Slutgiltiga tillgångar** efter körningen. Se "Filer, diagram och HTML-sidor" i [chattöversikten](/sv/guides/chat) för förhandsvisning och nedladdning.
+Ett **Kodtolk**-steg kan returnera filer, till exempel Excel- och CSV-filer, diagram och HTML-sidor. Filerna visas i chatten under stegets resultat. Se "Filer, diagram och HTML-sidor" i [chattöversikten](/sv/guides/chat) för förhandsvisning och nedladdning.
 
 ## Hur data flödar mellan steg
 
@@ -53,8 +53,10 @@ Till exempel kan ett "Kör prompt"-steg `@`-referera ett "Filuppladdning"-steg f
 
 ## Arbetsflöden i chatt
 
-Du kan köra arbetsflöden direkt från en chatt utan att öppna byggaren. Be AI:n att hantera en flerstegsuppgift, så söker den igenom ditt bibliotek efter ett matchande arbetsflöde och kör det inline — pausar för indata på samma sätt som i byggaren och visar varje steg i chatttråden allteftersom det körs.
+Arbetsflöden körs i en chatt. Starta ett från biblioteket med **Använd workflow**, eller skriv `/` i meddelandefältet och välj det. En panel under konversationen ber om varje indata, och resultatet av varje steg visas i chatten. Du kan pausa körningen, ändra nästa steg bara för den här körningen, stoppa den eller köra ett steg igen. Se [Köra ett arbetsflöde i chatt](/sv/guides/workflows/building-and-running#köra-ett-arbetsflöde-i-chatt).
 
-Om inget i ditt bibliotek passar kan AI:n skissa ett nytt arbetsflöde på plats. Den föreslår ett utkast — en sekvens av steg utformad för det du frågade om — och kör det. Efter körningen landar utkastet i ditt bibliotek under **Personligt**, där du kan behålla det, redigera det i byggaren eller kassera det.
+Du kan också be AI:n att hantera en flerstegsuppgift. Den söker igenom ditt bibliotek efter ett matchande arbetsflöde och visar det som ett kort i chatten. Klicka på **Börja springa** för att köra det.
+
+Om inget i ditt bibliotek passar kan AI:n skissa ett nytt arbetsflöde på plats. Den föreslår ett utkast, en sekvens av steg utformad för det du frågade om, och visar det på samma sätt. Efter körningen landar utkastet i ditt bibliotek under **Personligt**, där du kan behålla det, redigera det i byggaren eller kassera det.
 
 Det betyder att du kan be om något som "översätt dessa avtal till engelska, sammanfatta vart och ett och flagga ovanliga klausuler" och låta Saga bygga och köra rätt flöde utan att du lägger ut arbetsytan själv.

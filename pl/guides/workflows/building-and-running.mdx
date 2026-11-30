@@ -35,27 +35,44 @@ Przepływ pracy musi być zapisany, zanim będzie można go uruchomić.
 
 Po pierwszym zapisaniu Twoje zmiany są zapisywane automatycznie podczas pracy — nie ma osobnego przycisku „zapisz zmiany".
 
-## Uruchamianie przepływu pracy
+## Uruchamianie przepływu pracy w czacie
 
-Kliknij **Uruchom** w konstruktorze, aby rozpocząć wykonanie. Pasek boczny przełącza się w tryb uruchamiania, pokazując status każdego kroku w miarę postępu:
+Zapisane przepływy pracy działają w czacie. Wynik każdego kroku pojawia się w rozmowie, więc możesz go sprawdzić i dalej z nim pracować w tym samym czacie.
 
-- **Oczekuje** — czeka na uruchomienie
-- **W trakcie** — aktualnie wykonywany
-- **Oczekuje na dane wejściowe** — krok potrzebuje czegoś od Ciebie (tekstu lub plików)
-- **Zakończony** — zakończony, z wyświetlonymi wynikami
-- **Niepowodzenie** — coś poszło nie tak, z komunikatem o błędzie
+Przepływ pracy możesz uruchomić na trzy sposoby:
 
-Gdy krok potrzebuje danych wejściowych — jak wprowadzenie tekstu lub przesłanie pliku — przepływ pracy zatrzymuje się i czeka, aż je dostarczysz, zanim będzie kontynuować. Uzupełnij to, co potrzebne, a przepływ pracy wznowi się od miejsca, w którym się zatrzymał.
+- **Z biblioteki.** Wybierz przepływ pracy i kliknij **Użyj workflow**. Jeśli otworzysz bibliotekę z czatu, uruchomienie rozpocznie się w tym czacie. Ze strony **Przepływy pracy** Saga otwiera nowy czat dla uruchomienia.
+- **Z pola wiadomości.** Wpisz `/` i wybierz przepływ pracy. Uruchomienie rozpocznie się w bieżącym czacie.
+- **Z prośby w czacie.** Poproś AI o zadanie wieloetapowe. AI wybiera pasujący przepływ pracy z Twojej biblioteki albo przygotowuje nową wersję roboczą i pokazuje ją jako kartę z krokami. Kliknij **Rozpocznij uruchomienie**, aby uruchomić przepływ.
 
-Każdy krok pokazuje swój czas wykonania, a końcowe wyniki pojawiają się w sekcji **Zasoby końcowe** na dole — dokumenty do pobrania, tekst do skopiowania, przeglądy tabelaryczne do otwarcia lub wyniki badań do przeglądnięcia.
+### Odpowiadanie na kolejne kroki
 
-Gdy krok cytuje źródła — zwłaszcza Badania prawne — wynik kroku pokazuje numerowane chipy cytowań, tak jak w czacie. Kliknij chip, aby otworzyć źródło w panelu bocznym i sprawdzić fragment. Kroki bez cytowań pozostają zwykłym tekstem.
+Gdy krok czegoś od Ciebie potrzebuje, pod rozmową otwiera się panel. Panel pokazuje jeden krok naraz oraz miejsce w uruchomieniu, na przykład Krok 2 z 5.
 
-## Uruchamianie z czatu
+Wpisz odpowiedź, dodaj pliki albo jedno i drugie, zależnie od kroku. Kliknij **Prześlij**, aby dodać pliki z komputera. Kliknij **Wybierz**, aby wybrać pliki **Z bazy wiedzy**. W czacie projektu możesz też wybrać **Z plików projektu** lub dodać **Wszystkie pliki projektu**. Jeśli dostępne są źródła organizacyjne, możesz też wybrać **Ze źródeł wewnętrznych**. Krok przyjmuje do 50 plików. Kliknij **Dalej**, aby wysłać odpowiedź.
 
-Możesz też uruchomić przepływ pracy bezpośrednio z rozmowy czatowej. Przepływ pracy uruchamia się inline — krok po kroku w wątku czatu — więc widzisz wyniki w miarę ich pojawiania się, bez opuszczania rozmowy.
+### Śledzenie uruchomienia
 
-Gdy Saga tworzy w czacie wersję roboczą nowego przepływu pracy, pojawia się karta z przyciskiem do uruchomienia. W trakcie wykonywania karta ukrywa ten przycisk.
+Wynik każdego kroku pojawia się w czacie, gdy krok się zakończy. Gdy krok cytuje źródła, zwłaszcza Badania prawne, wynik pokazuje numerowane chipy cytowań, tak jak w czacie. Kliknij chip, aby otworzyć źródło w panelu bocznym i sprawdzić fragment.
+
+Gdy następny krok działa bez Twojego udziału, czat najpierw odlicza 10 sekund. Kliknij **Kontynuuj**, aby od razu uruchomić następny krok, lub **Wstrzymaj**, aby wstrzymać uruchomienie. Możesz też kliknąć **Wstrzymaj** w panelu, gdy krok jest wykonywany. Uruchomienie zatrzyma się wtedy po tym kroku.
+
+Podczas pauzy panel pokazuje instrukcję następnego kroku. Kliknij **Edytuj**, aby ją zmienić, a następnie **Kontynuuj**. Zmiana dotyczy tylko tego uruchomienia. Zapisany przepływ pracy zachowuje oryginalną instrukcję, a czat oznacza krok jako **Zmieniono na potrzeby tego uruchomienia**.
+
+Na przykład uruchamiasz z biblioteki przepływ pracy do analizy wypowiedzenia umowy o pracę. W pierwszym kroku przesyłasz umowę o pracę i pismo z wypowiedzeniem. Podczas pauzy przed krokiem redakcji zmieniasz jego instrukcję, aby pismo do klienta zostało napisane prostym językiem. Gdy ktoś następnym razem uruchomi ten przepływ pracy, znowu obowiązuje oryginalna instrukcja.
+
+Aby zakończyć uruchomienie, kliknij **Zatrzymaj przepływ pracy** w panelu. Uruchomienie zatrzymuje się od razu a czat pokazuje, że przepływ pracy został zatrzymany.
+
+### Ponowne uruchamianie kroków
+
+Najedź kursorem na krok w czacie, który został już wykonany, i kliknij **Uruchom ponownie**. Saga poprosi o potwierdzenie. Ten krok i wszystkie kolejne zostaną wykonane ponownie, a ich pytania zostaną zadane jeszcze raz.
+
+Po zakończeniu uruchomienia czat pokazuje kartę **Workflow** ze wszystkimi krokami. Kliknij krok, aby przejść do jego wyniku. Otwórz menu obok kroku i kliknij **Uruchom od tego kroku**, aby ponownie wykonać ten krok i kolejne. W zakończonym uruchomieniu tworzy to nową wersję odpowiedzi, a wcześniejsza wersja pozostaje dostępna.
+
+Menu samej karty ma jeszcze dwie akcje:
+
+- **Uruchom ponownie** uruchamia cały przepływ pracy jeszcze raz. Saga pyta, czy użyć ponownie plików i odpowiedzi z tego uruchomienia (**Uruchom ponownie**), czy wybrać **Zacznij od nowa**, aby podać je jeszcze raz.
+- **Edytuj workflow** otwiera przepływ pracy w konstruktorze. Ta akcja pojawia się, gdy możesz edytować przepływ pracy.
 
 ## Wersje robocze
 
@@ -71,4 +88,4 @@ Wersje robocze są ograniczone do dziesięciu kroków i używają uproszczonego 
 
 ## Gdy coś pójdzie nie tak
 
-Jeśli krok zawiedzie, przepływ pracy zatrzymuje się i wyświetla komunikat o błędzie dla tego kroku. Kolejne kroki nie zostaną uruchomione. Możesz dostosować konfigurację wadliwego kroku i uruchomić przepływ pracy ponownie od początku.
+Jeśli krok zawiedzie, przepływ pracy zatrzymuje się i wyświetla komunikat o błędzie dla tego kroku. Kolejne kroki nie zostaną uruchomione. Aby spróbować ponownie, kliknij **Uruchom ponownie** przy wadliwym kroku. Ten krok i kolejne zostaną wykonane ponownie.

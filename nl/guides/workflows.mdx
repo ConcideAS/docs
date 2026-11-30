@@ -43,7 +43,7 @@ Stappen vallen in twee categorieën: **invoer** die informatie van u verzamelt, 
 | **Deep Web Research** | Voert een grondige multi-source webonderzoeksessie uit en retourneert een rapport met bronvermeldingen (zie [Deep web research](/nl/guides/chat/deep-research)) |
 | **Code-interpreter** | Voert Python-code uit voor gegevensverwerking, berekeningen of analyses |
 
-Een **Code-interpreter**-stap kan bestanden teruggeven, zoals Excel- en CSV-bestanden, grafieken en HTML-pagina's. De bestanden verschijnen na de uitvoering in **Eindresultaten**. Zie "Bestanden, grafieken en HTML-pagina's" in het [chatoverzicht](/nl/guides/chat) voor voorbeelden en downloads.
+Een **Code-interpreter**-stap kan bestanden teruggeven, zoals Excel- en CSV-bestanden, grafieken en HTML-pagina's. De bestanden verschijnen in de chat onder het resultaat van de stap. Zie "Bestanden, grafieken en HTML-pagina's" in het [chatoverzicht](/nl/guides/chat) voor voorbeelden en downloads.
 
 ## Hoe gegevens tussen stappen stromen
 
@@ -53,8 +53,10 @@ Een "Prompt uitvoeren"-stap kan bijvoorbeeld `@` gebruiken bij een "Bestanden up
 
 ## Workflows in chat
 
-U kunt workflows direct vanuit een chat uitvoeren zonder de bouwer te openen. Vraag de AI om een meerstapstaak te behandelen en hij zoekt in uw bibliotheek naar een passende workflow en voert deze inline uit — hij pauzeert voor invoer op dezelfde manier als in de bouwer, en toont elke stap in de chatthread terwijl hij voortgaat.
+Workflows worden in een chat uitgevoerd. Start er een vanuit de bibliotheek met **Workflow gebruiken**, of typ `/` in het invoerveld en kies de workflow. Een paneel onder het gesprek vraagt om elke invoer, en het resultaat van elke stap verschijnt in de chat. U kunt de uitvoering pauzeren, de volgende stap alleen voor deze uitvoering aanpassen, de uitvoering stoppen of een stap opnieuw uitvoeren. Zie [Een workflow uitvoeren in chat](/nl/guides/workflows/building-and-running#een-workflow-uitvoeren-in-chat).
 
-Als niets in uw bibliotheek past, kan de AI ter plekke een nieuwe workflow schetsen. Hij stelt een concept voor — een reeks stappen ontworpen voor wat u vroeg — en voert dit uit. Na de uitvoering komt het concept in uw bibliotheek onder **Persoonlijk** terecht, waar u het kunt bewaren, in de bouwer bewerken of verwerpen.
+U kunt de AI ook vragen een taak met meerdere stappen te behandelen. Hij zoekt in uw bibliotheek naar een passende workflow en toont deze als kaart in de chat. Klik op **Start uitvoering** om de workflow uit te voeren.
+
+Als niets in uw bibliotheek past, kan de AI ter plekke een nieuwe workflow schetsen. Hij stelt een concept voor, een reeks stappen ontworpen voor wat u vroeg, en toont dit op dezelfde manier. Na de uitvoering komt het concept in uw bibliotheek onder **Persoonlijk** terecht, waar u het kunt bewaren, in de bouwer bewerken of verwerpen.
 
 Dit betekent dat u iets kunt vragen als "vertaal deze contracten naar het Engels, vat ze elk samen en markeer ongebruikelijke clausules" en Saga de juiste flow laat opbouwen en uitvoeren zonder dat u zelf het canvas uitlegt.

@@ -35,27 +35,44 @@ Ein Workflow muss gespeichert werden, bevor er ausgeführt werden kann.
 
 Nach dem ersten Speichern werden Ihre Bearbeitungen automatisch beim Arbeiten gespeichert — es gibt keine separate „Änderungen speichern"-Schaltfläche.
 
-## Workflow ausführen
+## Workflow im Chat ausführen
 
-Klicken Sie im Builder auf **Ausführen**, um die Ausführung zu starten. Die Seitenleiste wechselt in den Ausführungsmodus und zeigt den Status jedes Schritts im Verlauf an:
+Gespeicherte Workflows laufen in einem Chat. Das Ergebnis jedes Schritts erscheint in der Unterhaltung, sodass Sie es prüfen und im selben Chat damit weiterarbeiten können.
 
-- **Ausstehend** — wartet auf den Start
-- **In Bearbeitung** — wird gerade ausgeführt
-- **Wartet auf Eingabe** — der Schritt benötigt etwas von Ihnen (Text oder Dateien)
-- **Abgeschlossen** — fertig, mit angezeigten Ergebnissen
-- **Fehlgeschlagen** — etwas ist schiefgelaufen, mit einer Fehlermeldung
+Sie können einen Workflow auf drei Arten starten:
 
-Wenn ein Schritt eine Eingabe benötigt — wie eine Prompt-Eingabe oder ein Datei-Upload — pausiert der Workflow und wartet, bis Sie die Eingabe bereitgestellt haben, bevor er fortfährt. Füllen Sie das Benötigte aus und der Workflow setzt dort fort, wo er aufgehört hat.
+- **Aus der Bibliothek.** Wählen Sie einen Workflow aus und klicken Sie auf **Workflow verwenden**. Wenn Sie die Bibliothek aus einem Chat öffnen, startet die Ausführung in diesem Chat. Von der Seite **Workflows** aus öffnet Saga einen neuen Chat für die Ausführung.
+- **Aus dem Eingabefeld.** Geben Sie `/` ein und wählen Sie einen Workflow aus. Die Ausführung startet im aktuellen Chat.
+- **Über eine Anfrage im Chat.** Bitten Sie die KI um eine mehrstufige Aufgabe. Sie wählt einen passenden Workflow aus Ihrer Bibliothek oder entwirft einen neuen und zeigt ihn als Karte mit seinen Schritten an. Klicken Sie auf **Ausführung starten**, um ihn auszuführen.
 
-Jeder Schritt zeigt seine Ausführungszeit, und die Endergebnisse erscheinen in einem Abschnitt **Finale Ergebnisse** am unteren Rand — Dokumente zum Herunterladen, Text zum Kopieren, Rasterprüfungen zum Öffnen oder Recherche-Ergebnisse zum Durchsuchen.
+### Jeden Schritt beantworten
 
-Wenn ein Schritt Quellen zitiert — insbesondere die Juristische Recherche — zeigt die Schrittausgabe nummerierte Zitatchips, genau wie im Chat. Klicken Sie auf einen Chip, um die Quelle im Seitenbereich zu öffnen und die Passage zu prüfen. Schritte ohne Zitate bleiben einfacher Text.
+Wenn ein Schritt etwas von Ihnen benötigt, öffnet sich unter der Unterhaltung ein Bereich. Er zeigt jeweils einen Schritt und wo Sie sich in der Ausführung befinden, zum Beispiel Schritt 2 von 5.
 
-## Aus dem Chat ausführen
+Geben Sie Ihre Antwort ein, fügen Sie Dateien hinzu oder beides, je nach Schritt. Klicken Sie auf **Hochladen**, um Dateien von Ihrem Computer hinzuzufügen. Klicken Sie auf **Auswählen**, um Dateien **Aus der Wissensdatenbank** auszuwählen. In einem Projekt-Chat können Sie auch **Aus den Projektdateien** wählen oder **Alle Projektdateien** hinzufügen. Wenn Organisationsquellen verfügbar sind, können Sie auch **Aus internen Quellen** wählen. Ein Schritt nimmt bis zu 50 Dateien an. Klicken Sie auf **Weiter**, um Ihre Antwort zu senden.
 
-Sie können einen Workflow auch direkt aus einer Chat-Unterhaltung starten. Der Workflow läuft inline — Schritt für Schritt im Chat-Thread — sodass Sie die Ergebnisse sehen können, sobald sie eintreffen, ohne die Unterhaltung zu verlassen.
+### Ausführung verfolgen
 
-Wenn Saga im Chat einen neuen Workflow entwirft, erscheint eine Karte mit einer Schaltfläche zum Starten der Ausführung. Während die Ausführung läuft, blendet die Karte diese Schaltfläche aus.
+Das Ergebnis jedes Schritts erscheint im Chat, sobald der Schritt abgeschlossen ist. Wenn ein Schritt Quellen zitiert, insbesondere die Juristische Recherche, zeigt das Ergebnis nummerierte Zitatchips, genau wie im Chat. Klicken Sie auf einen Chip, um die Quelle im Seitenbereich zu öffnen und die Passage zu prüfen.
+
+Wenn der nächste Schritt ohne Ihre Eingabe läuft, zählt der Chat zuerst 10 Sekunden herunter. Klicken Sie auf **Fortfahren**, um den nächsten Schritt sofort zu starten, oder auf **Pausieren**, um die Ausführung anzuhalten. Sie können auch während eines Schritts im Bereich auf **Pausieren** klicken. Die Ausführung pausiert dann nach diesem Schritt.
+
+Bei einer Pause zeigt der Bereich die Anweisung des nächsten Schritts. Klicken Sie auf **Bearbeiten**, um sie zu ändern, und dann auf **Fortfahren**. Die Änderung gilt nur für diese Ausführung. Der gespeicherte Workflow behält seine ursprüngliche Anweisung, und der Chat kennzeichnet den Schritt mit **Für diese Ausführung bearbeitet**.
+
+Ein Beispiel: Sie führen aus der Bibliothek einen Workflow zur Prüfung einer Kündigung aus. Im ersten Schritt laden Sie den Arbeitsvertrag und das Kündigungsschreiben hoch. Bei der Pause vor dem Entwurfsschritt ändern Sie dessen Anweisung, damit der Brief an den Mandanten in einfacher Sprache verfasst wird. Wenn das nächste Mal jemand den Workflow ausführt, gilt wieder die ursprüngliche Anweisung.
+
+Um eine Ausführung zu beenden, klicken Sie im Bereich auf **Workflow stoppen**. Die Ausführung stoppt sofort und der Chat zeigt an, dass der Workflow gestoppt wurde.
+
+### Schritte erneut ausführen
+
+Fahren Sie im Chat mit der Maus über einen bereits ausgeführten Schritt und klicken Sie auf **Erneut ausführen**. Saga bittet Sie um Bestätigung. Dieser Schritt und alle folgenden Schritte laufen erneut, und ihre Fragen werden erneut gestellt.
+
+Wenn die Ausführung endet, zeigt der Chat eine Karte **Workflow** mit allen Schritten. Klicken Sie auf einen Schritt, um zu seinem Ergebnis zu springen. Öffnen Sie das Menü neben einem Schritt und klicken Sie auf **Ab diesem Schritt ausführen**, um diesen und die folgenden Schritte erneut auszuführen. Bei einer abgeschlossenen Ausführung entsteht dabei eine neue Version der Antwort, und die frühere Version bleibt verfügbar.
+
+Das Menü der Karte selbst bietet zwei weitere Aktionen:
+
+- **Erneut ausführen** führt den gesamten Workflow erneut aus. Saga fragt, ob die Dateien und Antworten dieser Ausführung wiederverwendet werden sollen (**Erneut ausführen**) oder ob Sie mit **Von vorn beginnen** eine neue Ausführung starten, die erneut danach fragt.
+- **Workflow bearbeiten** öffnet den Workflow im Builder. Diese Aktion erscheint, wenn Sie den Workflow bearbeiten können.
 
 ## Entwürfe
 
@@ -71,4 +88,4 @@ Entwürfe sind auf zehn Schritte begrenzt und verwenden eine vereinfachte Auswah
 
 ## Wenn etwas schiefgeht
 
-Wenn ein Schritt fehlschlägt, stoppt der Workflow und zeigt eine Fehlermeldung für diesen Schritt an. Nachfolgende Schritte werden nicht ausgeführt. Sie können die Konfiguration des fehlgeschlagenen Schritts anpassen und den Workflow von vorne neu starten.
+Wenn ein Schritt fehlschlägt, stoppt der Workflow und zeigt eine Fehlermeldung für diesen Schritt an. Nachfolgende Schritte werden nicht ausgeführt. Um es erneut zu versuchen, klicken Sie beim fehlgeschlagenen Schritt auf **Erneut ausführen**. Dieser Schritt und die folgenden Schritte laufen erneut.

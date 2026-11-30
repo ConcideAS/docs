@@ -160,15 +160,15 @@ If you don't see a **Delete** option, you may be reading a chat that another pro
 
 <AccordionGroup>
 
-<Accordion title="The workflow card doesn't appear, or isn't clickable, when I run a workflow from chat">
-When you run a workflow from chat, an inline card appears with a **Start running** button. If the card doesn't appear or doesn't respond to clicks:
+<Accordion title="The workflow card or panel doesn't appear when I run a workflow from chat">
+When the AI prepares a workflow, a card appears in the chat with a **Start Running** button. While the run is live, the card is hidden and a panel under the conversation asks for each input. The card comes back when the run ends. If the card or the panel doesn't appear, or doesn't respond to clicks:
 
 - **Refresh the page.** The card depends on the live chat connection, which can drop after a long idle period.
 - **Try Chrome or Edge** in their latest versions if you're on a less-tested browser.
 
-If the card is still missing, you can always open the workflow from the **Workflows** page directly. Workflows started from the library run immediately — no extra confirmation step — and the result is the same.
+If the card is still missing, start the workflow from the library with **Use Workflow** instead. The run starts in a chat right away, and the result is the same.
 
-We're aware of intermittent issues with the inline card on some browsers — if you can consistently reproduce a case where the card never appears, send the chat session ID and your browser/version to support.
+If you can consistently reproduce a case where the card never appears, send the chat session ID and your browser and version to support.
 </Accordion>
 
 <Accordion title="A workflow draft or template won't open from the Workflow library (blank screen, 401 in console)">
@@ -217,7 +217,7 @@ Common causes:
 - **Document processing not complete** — if a "Files upload" step finished but the documents aren't yet indexed, an immediately following "Run prompt" step might not find content. Wait a few seconds and re-run.
 - **Transient network or model error** — re-run the workflow. Many failures resolve on retry.
 
-You can edit the failing step's configuration without losing the rest of the workflow. Re-run starts from the top — there's no partial resume yet.
+You can edit the failing step's configuration without losing the rest of the workflow. For a temporary error, click **Rerun** on the failed step in the chat. That step and every step after it run again.
 </Accordion>
 
 </AccordionGroup>

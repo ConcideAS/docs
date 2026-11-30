@@ -32,28 +32,45 @@ Det är så du bygger upp kontext genom flödet. Ett promptsteg kan analysera do
 Klicka på **Spara** när ditt arbetsflöde är klart. Du ger det ett namn, en valfri beskrivning och ett språk. Du kan även tagga det med praktikområden för att göra det lättare att hitta senare. Om du vill göra det tillgängligt för hela din organisation, markera **Begär att göra organisationsövergripande** — en admin granskar och godkänner det.
 
 Ett arbetsflöde måste sparas innan det kan köras. Efter den första sparningen sparas dina redigeringar automatiskt medan du arbetar — det finns ingen separat "spara ändringar"-knapp.
-När ett steg citerar källor — särskilt Juridisk forskning — visar stegresultatet numrerade citeringschips, på samma sätt som i chatten. Klicka på ett chip för att öppna källan i sidopanelen och kontrollera avsnittet. Steg utan citat förblir vanlig text.
 
+## Köra ett arbetsflöde i chatt
 
-## Köra ett arbetsflöde
+Sparade arbetsflöden körs i en chatt. Resultatet av varje steg visas i konversationen, så att du kan granska det och fortsätta arbeta med det i samma chatt.
 
-Klicka på **Kör** i byggaren för att starta körningen. Sidofältet växlar till körningsläge och visar varje stegs status allt eftersom det fortskrider:
+Du kan starta ett arbetsflöde på tre sätt:
 
-- **Väntar** — väntar på att starta
-- **Pågår** — körs just nu
-- **Väntar på inmatning** — steget behöver något från dig (text eller filer)
-- **Slutfört** — klart, med resultat visade
-- **Misslyckat** — något gick fel, med ett felmeddelande
+- **Från biblioteket.** Välj ett arbetsflöde och klicka på **Använd workflow**. Om du öppnar biblioteket från en chatt startar körningen i den chatten. Från sidan **Arbetsflöden** öppnar Saga en ny chatt för körningen.
+- **Från meddelandefältet.** Skriv `/` och välj ett arbetsflöde. Körningen startar i den aktuella chatten.
+- **Från en förfrågan i chatten.** Be AI:n om en uppgift i flera steg. Den väljer ett matchande arbetsflöde från ditt bibliotek, eller skapar ett nytt utkast, och visar det som ett kort med stegen. Klicka på **Börja springa** för att köra det.
 
-När ett steg behöver inmatning — som en promptinmatning eller filuppladdning — pausar arbetsflödet och väntar på att du tillhandahåller det innan det fortsätter. Fyll i det som behövs och arbetsflödet fortsätter där det slutade.
+### Svara på varje steg
 
-Varje steg visar sin körningstid, och de slutgiltiga resultaten visas i en sektion med **Slutgiltiga tillgångar** längst ner — dokument att ladda ner, text att kopiera, tabellgranskningar att öppna eller sökresultat att bläddra i.
+När ett steg behöver något från dig öppnas en panel under konversationen. Panelen visar ett steg i taget och var du befinner dig i körningen, till exempel Steg 2 av 5.
 
-## Köra från chatt
+Skriv ditt svar, lägg till filer, eller båda, beroende på steget. Klicka på **Ladda upp** för att lägga till filer från datorn. Klicka på **Välj** för att välja filer **Från kunskapsbas**. I en projektchatt kan du också välja **Från projektfiler** eller lägga till **Alla projektfiler**. Om organisationskällor finns tillgängliga kan du också välja **Från interna källor**. Ett steg tar emot upp till 50 filer. Klicka på **Nästa** för att skicka ditt svar.
 
-Du kan även starta ett arbetsflöde direkt från en chattkonversation. Arbetsflödet körs inline — steg för steg i chatttråden — så att du kan se resultaten allt eftersom de kommer in utan att lämna konversationen.
+### Följa körningen
 
-När Saga skapar ett utkast till ett nytt arbetsflöde i chatten visas ett kort med en knapp för att starta körningen. Medan körningen pågår döljer kortet knappen.
+Resultatet av varje steg visas i chatten när steget är klart. När ett steg citerar källor, särskilt Juridisk forskning, visar resultatet numrerade citeringschips, på samma sätt som i chatten. Klicka på ett chip för att öppna källan i sidopanelen och kontrollera avsnittet.
+
+När nästa steg körs utan indata från dig räknar chatten först ned 10 sekunder. Klicka på **Fortsätt** för att starta nästa steg direkt, eller på **Pausa** för att hålla kvar körningen. Du kan också klicka på **Pausa** i panelen medan ett steg körs. Körningen pausas då efter det steget.
+
+Vid en paus visar panelen instruktionen för nästa steg. Klicka på **Redigera** för att ändra den och sedan på **Fortsätt**. Ändringen gäller bara den här körningen. Det sparade arbetsflödet behåller sin ursprungliga instruktion, och chatten markerar steget med **Redigerat för den här körningen**.
+
+Säg att du kör ett arbetsflöde för granskning av en uppsägning från biblioteket. I första steget laddar du upp anställningsavtalet och uppsägningsbrevet. Vid pausen före utkaststeget ändrar du dess instruktion så att brevet till klienten skrivs på ett enkelt språk. Nästa gång någon kör arbetsflödet gäller den ursprungliga instruktionen igen.
+
+Klicka på **Stoppa arbetsflödet** i panelen för att avsluta en körning. Körningen stoppas direkt och chatten visar att arbetsflödet har stoppats.
+
+### Köra steg igen
+
+Håll muspekaren över ett steg i chatten som redan har körts och klicka på **Kör igen**. Saga ber dig bekräfta. Det steget och alla steg efter det körs igen, och deras frågor ställs igen.
+
+När körningen är klar visar chatten ett **Workflow**-kort med alla steg. Klicka på ett steg för att gå till dess resultat. Öppna menyn bredvid ett steg och klicka på **Kör från det här steget** för att köra det steget och de följande igen. I en avslutad körning skapar detta en ny version av svaret, och den tidigare versionen finns kvar.
+
+Kortets egen meny har två åtgärder till:
+
+- **Kör igen** kör hela arbetsflödet igen. Saga frågar om du vill återanvända filerna och svaren från den här körningen (**Kör igen**) eller **Börja om från början**, som ber om dem igen.
+- **Redigera workflow** öppnar arbetsflödet i byggaren. Den visas när du kan redigera arbetsflödet.
 
 ## Utkast
 
@@ -69,4 +86,4 @@ Utkast är begränsade till tio steg och använder en förenklad uppsättning no
 
 ## När något går fel
 
-Om ett steg misslyckas stannar arbetsflödet och visar ett felmeddelande för det steget. Efterföljande steg körs inte. Du kan justera det felande stegets konfiguration och köra arbetsflödet igen från början.
+Om ett steg misslyckas stannar arbetsflödet och visar ett felmeddelande för det steget. Efterföljande steg körs inte. Klicka på **Kör igen** på det felande steget för att försöka igen. Det steget och stegen efter det körs igen.
