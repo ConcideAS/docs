@@ -43,7 +43,7 @@ Steps fall into two categories: **inputs** that collect information from you, an
 | **Deep Web Research** | Runs a thorough multi-source web research pass and returns a cited report (see [Deep web research](/guides/chat/deep-research)) |
 | **Code interpreter** | Executes Python code for data processing, calculations, or analysis |
 
-A **Code interpreter** step can return files, such as Excel and CSV files, charts, and HTML pages. The files appear in **Final assets** after the run. For previews and downloads, see "Files, charts and HTML pages" in the [Chat overview](/guides/chat).
+A **Code interpreter** step can return files, such as Excel and CSV files, charts, and HTML pages. The files appear under the step's result in the chat. For previews and downloads, see "Files, charts and HTML pages" in the [Chat overview](/guides/chat).
 
 ## How data flows between steps
 
@@ -53,8 +53,10 @@ For example, a "Run prompt" step can `@` a "Files upload" step to analyze the up
 
 ## Workflows in chat
 
-You can run workflows directly from a chat without opening the builder. Ask the AI to handle a multi-step task and it looks through your library for a matching workflow and runs it inline — pausing for input the same way it would in the builder, and showing each step in the chat thread as it goes.
+Workflows run inside a chat. Start one from the library with **Use Workflow**, or type `/` in the message input and pick it. A panel under the conversation asks for each input, and each step's result appears in the chat. You can pause the run, change the next step for this run only, stop it, or rerun a step. See [Running a workflow in chat](/guides/workflows/building-and-running#running-a-workflow-in-chat).
 
-If nothing in your library fits, the AI can sketch a new workflow on the fly. It proposes a draft — a sequence of steps designed for what you asked — and runs it. After the run, the draft lands in your library under **Personal**, where you can keep it, edit it in the builder, or discard it.
+You can also ask the AI to handle a multi-step task. It looks through your library for a matching workflow and shows it as a card in the chat. Click **Start Running** to run it.
+
+If nothing in your library fits, the AI can sketch a new workflow on the fly. It proposes a draft, a sequence of steps designed for what you asked, and shows it the same way. After the run, the draft lands in your library under **Personal**, where you can keep it, edit it in the builder, or discard it.
 
 This means you can ask for something like "translate these contracts to English, summarize each, and flag any unusual clauses" and let Saga build and run the right flow without you laying out the canvas yourself.
