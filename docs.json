@@ -61,6 +61,7 @@
                   "guides/chat/prompt-library"
                 ]
               },
+              "guides/contract-editor",
               {
                 "group": "Assistants",
                 "pages": [
@@ -191,6 +192,7 @@
                   "no/guides/chat/prompt-library"
                 ]
               },
+              "no/guides/contract-editor",
               {
                 "group": "Assistenter",
                 "pages": [
@@ -319,6 +321,7 @@
                   "nl/guides/chat/prompt-library"
                 ]
               },
+              "nl/guides/contract-editor",
               {
                 "group": "Assistenten",
                 "pages": [
@@ -447,6 +450,7 @@
                   "pl/guides/chat/prompt-library"
                 ]
               },
+              "pl/guides/contract-editor",
               {
                 "group": "Asystenci",
                 "pages": [
@@ -575,6 +579,7 @@
                   "es/guides/chat/prompt-library"
                 ]
               },
+              "es/guides/contract-editor",
               {
                 "group": "Asistentes",
                 "pages": [
@@ -703,6 +708,7 @@
                   "de/guides/chat/prompt-library"
                 ]
               },
+              "de/guides/contract-editor",
               {
                 "group": "Assistenten",
                 "pages": [
@@ -831,6 +837,7 @@
                   "it/guides/chat/prompt-library"
                 ]
               },
+              "it/guides/contract-editor",
               {
                 "group": "Assistenti",
                 "pages": [
@@ -959,6 +966,7 @@
                   "pt/guides/chat/prompt-library"
                 ]
               },
+              "pt/guides/contract-editor",
               {
                 "group": "Assistentes",
                 "pages": [
@@ -1087,6 +1095,7 @@
                   "tr/guides/chat/prompt-library"
                 ]
               },
+              "tr/guides/contract-editor",
               {
                 "group": "Asistanlar",
                 "pages": [
@@ -1215,6 +1224,7 @@
                   "fr/guides/chat/prompt-library"
                 ]
               },
+              "fr/guides/contract-editor",
               {
                 "group": "Assistants",
                 "pages": [
@@ -1343,6 +1353,7 @@
                   "sv/guides/chat/prompt-library"
                 ]
               },
+              "sv/guides/contract-editor",
               {
                 "group": "Assistenter",
                 "pages": [
