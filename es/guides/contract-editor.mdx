@@ -2,84 +2,19 @@
 title: Editor de documentos
 ---
 
-El editor de documentos abre un documento de Word junto al chat. Puede editar el documento usted mismo, pedir a Saga que lo revise o lo cambie, y hacer que Saga redacte documentos nuevos en él. Los cambios de Saga llegan como cambios con seguimiento, como comentarios o como una versión nueva, y las versiones anteriores quedan en el historial de versiones. El editor está disponible cuando está activado para su espacio de trabajo.
+El editor de documentos abre un documento de Word junto al chat. Puede editar el documento usted mismo y hacer preguntas a Saga sobre él en el chat. Las versiones anteriores quedan en el historial de versiones. El editor está disponible cuando está activado para su espacio de trabajo.
 
 ## Abrir un documento
 
-Puede abrir un documento en el editor de estas formas:
+Para abrir un documento de Word (`.docx`) en el editor, ábralo como vista previa en el panel lateral y haga clic en **Editar documento**. Por ejemplo, haga clic en un archivo de Word que adjuntó a un chat.
 
-- Haga clic en un archivo de Word (`.docx`) o un PDF que adjuntó a un chat.
-- En un chat, abra el menú de adjuntos y elija **Abrir un documento** para escoger un archivo de Word del chat o de su proyecto.
-- Cuando un documento se abre como vista previa en el panel lateral, haga clic en **Editar documento**.
-- Haga clic en la tarjeta de un documento que Saga redactó.
+## Preguntar a Saga sobre el documento
 
-Los PDF se abren en modo de solo lectura. Para cambiar el texto, trabaje con una versión en Word del documento.
+Cuando hay un documento abierto en el editor, Saga lee su versión actual, con los cambios hechos hasta ahora, cada vez que envía un mensaje en el chat. Por ejemplo, abra un contrato de arrendamiento y pregunte "¿Qué cláusulas permiten al arrendatario terminar el contrato antes de tiempo?"
 
-## Revisar un contrato
+Para preguntar por un pasaje, selecciónelo en el documento y haga clic en **Insertar en el chat**. El pasaje pasa al cuadro de mensaje, donde escribe su pregunta.
 
-Pida a Saga en el chat que revise el contrato abierto, por ejemplo "Revisa este contrato para el comprador". Antes de empezar, Saga puede hacer algunas preguntas, como qué ley se aplica, a qué parte representa usted, en qué centrarse y qué fuentes consultar. La última pregunta es **¿Cómo te doy los cambios?**
-
-| Opción | Qué ocurre |
-|---|---|
-| **Como sugerencias que decides una a una** | Nada cambia en el documento hasta que aplique un hallazgo. |
-| **En el documento, con control de cambios** | Saga incorpora los cambios recomendados a una versión nueva como cambios con seguimiento, para que usted los acepte o rechace. |
-| **En una versión nueva, sin control de cambios** | Saga aplica los cambios recomendados directamente en una versión nueva. La versión actual queda en el historial de versiones. |
-
-Haga clic en **Revisar completo** para empezar. Con la segunda o la tercera opción, Saga incorpora los cambios cuando termina la revisión, o cuando usted vuelve al chat en el plazo de un día. Los hallazgos que Saga no puede resolver por sí sola quedan abiertos para que usted decida, por ejemplo cuando la corrección necesita un dato que el documento no tiene.
-
-Si el documento no tiene texto, Saga lo indica y no empieza la revisión.
-
-### Revisar los cambios de la otra parte
-
-Cuando el contrato tiene cambios con seguimiento de la otra parte, Saga pregunta **¿Qué debo revisar?** Elija **Solo sus cambios con control** y haga clic en **Revisar sus cambios**. Saga recomienda una respuesta para cada cambio. Usted elige **Aceptar**, **Rechazar**, **Dejar como está** o **Comentario**, y también **Contraproponer** para un cambio en un solo lugar. Para decidir cada cambio abierto como recomienda Saga, elija **Seguir recomendaciones** en el menú **···** del panel.
-
-Por ejemplo, un proveedor le devuelve su acuerdo de confidencialidad con cambios con seguimiento en las cláusulas de confidencialidad y de duración. Abra el archivo, pida a Saga que revise sus cambios y acepte o rechace cada uno con la recomendación de Saga al lado.
-
-## Decidir los hallazgos
-
-La tarjeta de revisión del chat agrupa los hallazgos por riesgo: **Riesgo alto**, **Riesgo medio** y **Riesgo bajo**. Un panel encima del cuadro de mensaje muestra un hallazgo cada vez, con el cambio propuesto como redline. Haga clic en un hallazgo de la tarjeta para verlo en el panel y en el documento. Un cambio largo muestra solo las partes modificadas. Haga clic en el icono de ampliar para ver el cambio completo.
-
-Para cada hallazgo, elija una acción:
-
-| Acción | Qué hace |
-|---|---|
-| **Aplicar directamente** | Cambia el texto y guarda una versión nueva. |
-| **Aplicar como cambio con seguimiento** | Añade el cambio como cambio con seguimiento, que usted acepta o rechaza en el documento. |
-| **Aplicar como comentario** | Añade el hallazgo como comentario. El texto no cambia. |
-| **Descartar** | Cierra el hallazgo sin cambiar el documento. |
-
-El botón de aplicar muestra una de las tres acciones de aplicar. Use la flecha de al lado para elegir otra. Saga recuerda su elección durante el resto de la revisión. Si la protección de Word solo permite cambios con seguimiento, **Aplicar directamente** no está disponible.
-
-En una revisión en la que Saga incorporó los cambios por sí misma, cada hallazgo que queda para usted tiene **Responder**. Haga clic en **Responder**, escriba su respuesta en el cuadro de mensaje y envíela. Saga pone su respuesta en cada lugar al que se refiere el hallazgo y la guarda como una versión nueva. Por ejemplo, si un hallazgo indica que falta el domicilio de notificaciones del cliente, responda con el domicilio.
-
-El menú **···** del panel tiene estas acciones:
-
-- **Aplicar todo** aplica cada hallazgo abierto, con **Aplicar directamente**, **Como cambios con seguimiento** o **Como comentarios**.
-- **Descartar todo** descarta cada hallazgo abierto.
-- **Refinar con IA** le permite indicar a Saga cómo cambiar la redacción propuesta.
-- **Decidir más tarde** oculta el panel. Los hallazgos siguen en la tarjeta. Haga clic en **Continuar** en la tarjeta para volver a ellos.
-
-Después de **Aplicar todo** o **Descartar todo**, la tarjeta indica lo que hizo Saga y ofrece **Deshacer Todo**.
-
-Mientras Saga revisa o edita el documento abierto, usted no puede editarlo. El encabezado muestra **Edición en pausa mientras Saga revisa** o **Edición en pausa mientras Saga edita**. Puede seguir desplazándose. Puede volver a editar cuando Saga termina y sus cambios están en el documento.
-
-## Cambiar el documento con Saga
-
-Pida el cambio en el chat, por ejemplo "Fija el límite de responsabilidad en 12 meses de honorarios". Para cambiar un pasaje, selecciónelo en el documento y haga clic en **Editar selección**. El pasaje pasa al cuadro de mensaje, donde usted describe el cambio.
-
-Saga puede hacer algunas preguntas primero. Después, los cambios aparecen en una tarjeta del chat y en el panel, donde usted decide cada uno como en una revisión. Si su petición indica cómo quiere los cambios, por ejemplo como cambios con seguimiento o como una versión limpia, Saga los incorpora por sí misma. **Deshacer Todo** en la tarjeta revierte las decisiones de esa edición.
-
-## Redactar un documento
-
-Cuando la redacción está activada para su espacio de trabajo, pida a Saga que redacte un contrato, un memorándum, una carta u otro documento. Saga lo escribe como un archivo de Word que se abre en el editor. Saga puede partir de:
-
-- Solo su petición.
-- Una plantilla del despacho. Cuando encajan varias plantillas, Saga pregunta cuál seguir.
-- Un documento que usted adjunta. Saga pregunta cómo usarlo: **Copiar su formato**, **Seguirlo como plantilla** o **Usar solo sus términos**.
-
-Mientras Saga redacta, una fila encima del cuadro de mensaje muestra el nombre del documento y el paso en curso. Haga clic en la fila para ver todos los pasos. Haga clic en **Detener** para detener la redacción.
-
-Cuando el borrador está terminado, una tarjeta muestra el nombre del archivo, la versión, el número de partes y **Listo** o el número de secciones por completar. Haga clic en la tarjeta para abrir el documento. Amplíe la tarjeta para ver los detalles. **Requiere tu atención** enumera lo que debe revisar, como datos por completar y supuestos que hizo Saga. **Lista** enumera el resto.
+Saga no cambia el documento en el editor. Para cambiar el texto, edítelo usted mismo.
 
 ## Edición, Sugerencias y Lectura
 
@@ -108,7 +43,7 @@ Si la protección de Word mantiene activado el control de cambios en el document
 
 ## Versiones y comparación
 
-El menú de versiones del encabezado muestra la versión en pantalla, por ejemplo **Versión 3**. Cada versión muestra quién la creó y cuándo, por ejemplo **Cambiado por Saga** o **Tus cambios**. Saga guarda sus cambios mientras trabaja. Para conservar una versión a la que pueda volver, haga clic en **Guardar como nueva versión** en el menú de versiones.
+El menú de versiones del encabezado muestra la versión en pantalla, por ejemplo **Versión 3**. Cada versión muestra quién la creó y cuándo, por ejemplo **Tus cambios**. Saga guarda sus cambios mientras trabaja. Para conservar una versión a la que pueda volver, haga clic en **Guardar como nueva versión** en el menú de versiones.
 
 Haga clic en una versión anterior para abrirla en modo de solo lectura. La barra encima del documento ofrece estas acciones:
 
