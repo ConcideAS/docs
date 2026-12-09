@@ -2,84 +2,19 @@
 title: Document editor
 ---
 
-The document editor opens a Word document next to the chat. You can edit the document yourself, ask Saga to review or change it, and have Saga draft a new document in it. Saga's changes land as tracked changes, comments, or a new version, and earlier versions stay in the version history. The editor is available when it is turned on for your workspace.
+The document editor opens a Word document next to the chat. You can edit the document yourself and ask Saga about it in the chat. Earlier versions stay in the version history. The editor is available when it is turned on for your workspace.
 
 ## Open a document
 
-You can open a document in the editor in these ways:
+To open a Word (`.docx`) document in the editor, open it as a preview in the side panel, then click **Edit document**. For example, click a Word file that you attached to a chat.
 
-- Click a Word (`.docx`) file or a PDF that you attached to a chat.
-- In a chat, open the attach menu and choose **Open a Document** to pick a Word file from the chat or its project.
-- When a document opens as a preview in the side panel, click **Edit document**.
-- Click the card of a document that Saga drafted.
+## Ask Saga about the document
 
-PDFs open read-only. To change the text, work from a Word version of the document.
+When a document is open in the editor, Saga reads its current version, with the edits made so far, each time you send a message in the chat. For example, open a lease and ask "Which clauses let the tenant end the lease early?"
 
-## Review a contract
+To ask about one passage, select it in the document and click **Insert to Chat**. The passage goes to the message box, where you type your question.
 
-Ask Saga in the chat to review the open contract, for example "Review this contract for the buyer". Before it starts, Saga can ask a few questions, such as which law applies, which side you act for, what to focus on, and which sources to check. The last question is **How should I give you the changes?**
-
-| Choice | What happens |
-|---|---|
-| **As suggestions you decide one by one** | Nothing changes in the document until you apply a finding. |
-| **In the document, as tracked changes** | Saga puts the recommended changes into a new version as tracked changes, for you to accept or reject. |
-| **In a new version, without tracked changes** | Saga applies the recommended changes directly in a new version. The current version stays in the version history. |
-
-Click **Run Full Review** to start. With the second or third choice, Saga puts the changes in when the review is done, or when you come back to the chat within a day. Findings that Saga cannot settle alone stay open for you to decide, for example when the fix needs a detail that the document does not have.
-
-If the document has no text, Saga says so and does not start the review.
-
-### Review the other side's changes
-
-When the contract has tracked changes from the other side, Saga asks **What should I review?** Choose **Only their tracked changes**, then click **Review Their Changes**. Saga recommends a response to each change. You choose **Accept**, **Reject**, **Leave as Is**, or **Comment**, and **Counter** for a change in one place. To decide every open change as Saga recommends, choose **Follow Recommendations** in the **···** menu of the panel.
-
-For example, a supplier returns your NDA with tracked changes to the confidentiality and term clauses. Open the file, ask Saga to review their changes, and accept or reject each one with Saga's recommendation beside it.
-
-## Decide the findings
-
-The review card in the chat lists the findings by risk: **High risk**, **Medium risk**, and **Low risk**. A panel above the message box shows one finding at a time, with the proposed change as a redline. Click a finding on the card to show it in the panel and in the document. A long change shows only the changed parts. Click the expand icon to see the whole change.
-
-For each finding, choose an action:
-
-| Action | What it does |
-|---|---|
-| **Apply Directly** | Changes the text and saves a new version. |
-| **Apply as Tracked Change** | Adds the change as a tracked change that you accept or reject in the document. |
-| **Apply as Comment** | Adds the finding as a comment. The text does not change. |
-| **Dismiss** | Closes the finding without changing the document. |
-
-The Apply button shows one of the three Apply actions. Use the arrow next to it to choose another. Saga remembers your choice for the rest of the review. If Word protection allows tracked changes only, **Apply Directly** is not available.
-
-In a review where Saga put the changes in itself, each finding left for you has **Reply**. Click **Reply**, type your answer in the message box, and send it. Saga puts your answer in every place the finding is about and saves it as a new version. For example, if a finding says that the client's notice address is missing, reply with the address.
-
-The **···** menu of the panel has these actions:
-
-- **Apply All** applies every open finding, with **Apply Directly**, **As tracked changes**, or **As comments**.
-- **Dismiss All** dismisses every open finding.
-- **Refine with AI** lets you tell Saga how to change the proposed wording.
-- **Decide Later** hides the panel. The findings stay on the card. Click **Continue** on the card to come back to them.
-
-After **Apply All** or **Dismiss All**, the card says what Saga did and offers **Undo All**.
-
-While Saga reviews or edits the open document, you cannot edit it. The header shows **Editing paused while Saga reviews** or **Editing paused while Saga edits**. You can still scroll. You can edit again once Saga is done and its changes are in the document.
-
-## Change the document with Saga
-
-Ask in the chat for the change, for example "Make the liability cap 12 months of fees". To change one passage, select it in the document and click **Edit Selection**. The passage goes to the message box, where you describe the change.
-
-Saga can ask a few questions first. The changes then show on a card in the chat and in the panel, where you decide each one as for a review. If your request says how you want the changes, for example as tracked changes or as a clean version, Saga puts them in itself. **Undo All** on the card takes back the decisions on that edit.
-
-## Draft a document
-
-When drafting is on for your workspace, ask Saga to draft a contract, a memo, a letter, or another document. Saga writes it as a Word file that opens in the editor. Saga can start from:
-
-- Your request alone.
-- A firm template. When several templates fit, Saga asks which one to follow.
-- A document that you attach. Saga asks how to use it: **Copy its formatting**, **Follow it as a template**, or **Use its terms only**.
-
-While Saga drafts, a row above the message box shows the document name and the step under way. Click the row to see every step. Click **Stop** to stop the draft.
-
-When the draft is done, a card shows the file name, the version, the number of parts, and **Ready** or the number of sections to fill in. Click the card to open the document. Expand the card to see the details. **Needs your attention** lists what to check, such as details to fill in and assumptions that Saga made. **Done** lists the rest.
+Saga does not change the document in the editor. To change the text, edit it yourself.
 
 ## Editing, Suggesting, and Viewing
 
@@ -108,7 +43,7 @@ If Word protection keeps tracked changes on for the document, **Editing** is not
 
 ## Versions and compare
 
-The version menu in the header shows the version on screen, for example **Version 3**. Each version shows who made it and when, for example **Changed by Saga** or **Your edits**. Saga saves your edits as you work. To keep a version that you can come back to, click **Save as New Version** in the version menu.
+The version menu in the header shows the version on screen, for example **Version 3**. Each version shows who made it and when, for example **Your edits**. Saga saves your edits as you work. To keep a version that you can come back to, click **Save as New Version** in the version menu.
 
 Click an older version to open it read-only. The bar above the document offers these actions:
 

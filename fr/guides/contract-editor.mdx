@@ -2,84 +2,19 @@
 title: Éditeur de document
 ---
 
-L'éditeur de document ouvre un document Word à côté du chat. Vous pouvez modifier le document vous-même, demander à Saga de l'analyser ou de le modifier, et faire rédiger par Saga un nouveau document dans l'éditeur. Les modifications de Saga arrivent sous forme de modifications suivies, de commentaires ou d'une nouvelle version, et les versions précédentes restent dans l'historique des versions. L'éditeur est disponible lorsqu'il est activé pour votre espace de travail.
+L'éditeur de document ouvre un document Word à côté du chat. Vous pouvez modifier le document vous-même et poser des questions à Saga à son sujet dans le chat. Les versions précédentes restent dans l'historique des versions. L'éditeur est disponible lorsqu'il est activé pour votre espace de travail.
 
 ## Ouvrir un document
 
-Vous pouvez ouvrir un document dans l'éditeur de plusieurs façons :
+Pour ouvrir un document Word (`.docx`) dans l'éditeur, ouvrez-le en aperçu dans le panneau latéral, puis cliquez sur **Modifier le document**. Par exemple, cliquez sur un fichier Word que vous avez joint à un chat.
 
-- Cliquez sur un fichier Word (`.docx`) ou un PDF que vous avez joint à un chat.
-- Dans un chat, ouvrez le menu des pièces jointes et choisissez **Ouvrir un document** pour sélectionner un fichier Word du chat ou de son projet.
-- Lorsqu'un document s'ouvre en aperçu dans le panneau latéral, cliquez sur **Modifier le document**.
-- Cliquez sur la carte d'un document rédigé par Saga.
+## Interroger Saga sur le document
 
-Les PDF s'ouvrent en lecture seule. Pour modifier le texte, travaillez sur une version Word du document.
+Lorsqu'un document est ouvert dans l'éditeur, Saga lit sa version actuelle, avec les modifications faites jusqu'ici, chaque fois que vous envoyez un message dans le chat. Par exemple, ouvrez un bail et demandez : « Quelles clauses permettent au locataire de résilier le bail de manière anticipée ? »
 
-## Analyser un contrat
+Pour poser une question sur un passage, sélectionnez-le dans le document et cliquez sur **Insérer dans le chat**. Le passage arrive dans la zone de message, où vous écrivez votre question.
 
-Demandez à Saga dans le chat d'analyser le contrat ouvert, par exemple « Analyse ce contrat pour l'acheteur ». Avant de commencer, Saga peut poser quelques questions, par exemple quel droit s'applique, quelle partie vous représentez, sur quoi se concentrer et quelles sources consulter. La dernière question est **Comment dois-je vous donner les modifications ?**
-
-| Choix | Ce qui se passe |
-|---|---|
-| **Comme des suggestions que vous décidez une à une** | Rien ne change dans le document tant que vous n'appliquez pas un constat. |
-| **Dans le document, en modifications suivies** | Saga intègre les modifications recommandées dans une nouvelle version sous forme de modifications suivies, que vous acceptez ou refusez. |
-| **Dans une nouvelle version, sans modifications suivies** | Saga applique les modifications recommandées directement dans une nouvelle version. La version actuelle reste dans l'historique des versions. |
-
-Cliquez sur **Lancer la revue complète** pour commencer. Avec le deuxième ou le troisième choix, Saga intègre les modifications à la fin de l'analyse, ou lorsque vous revenez au chat dans la journée. Les constats que Saga ne peut pas régler seul restent ouverts pour que vous décidiez, par exemple lorsque la correction demande une information absente du document.
-
-Si le document ne contient aucun texte, Saga l'indique et ne lance pas l'analyse.
-
-### Analyser les modifications de l'autre partie
-
-Lorsque le contrat contient des modifications suivies de l'autre partie, Saga demande **Que dois-je examiner ?** Choisissez **Seulement leurs modifications suivies**, puis cliquez sur **Revoir leurs modifications**. Saga recommande une réponse à chaque modification. Vous choisissez **Accepter**, **Refuser**, **Laisser tel quel** ou **Commentaire**, et aussi **Contre-proposer** pour une modification à un seul endroit. Pour décider chaque modification ouverte comme Saga le recommande, choisissez **Suivre les recommandations** dans le menu **···** du panneau.
-
-Par exemple, un fournisseur vous renvoie votre accord de confidentialité avec des modifications suivies dans les clauses de confidentialité et de durée. Ouvrez le fichier, demandez à Saga d'analyser leurs modifications, puis acceptez ou refusez chacune avec la recommandation de Saga à côté.
-
-## Décider des constats
-
-La carte d'analyse dans le chat classe les constats par risque : **Risque élevé**, **Risque moyen** et **Risque faible**. Un panneau au-dessus du champ de saisie affiche un constat à la fois, avec la modification proposée en redline. Cliquez sur un constat de la carte pour l'afficher dans le panneau et dans le document. Une longue modification n'affiche que les parties modifiées. Cliquez sur l'icône d'agrandissement pour voir la modification entière.
-
-Pour chaque constat, choisissez une action :
-
-| Action | Ce qu'elle fait |
-|---|---|
-| **Appliquer directement** | Modifie le texte et enregistre une nouvelle version. |
-| **Appliquer en modification suivie** | Ajoute la modification en modification suivie, que vous acceptez ou refusez dans le document. |
-| **Appliquer en commentaire** | Ajoute le constat en commentaire. Le texte ne change pas. |
-| **Écarter** | Ferme le constat sans modifier le document. |
-
-Le bouton d'application affiche l'une des trois actions d'application. Utilisez la flèche à côté pour en choisir une autre. Saga retient votre choix pour le reste de l'analyse. Si la protection Word n'autorise que les modifications suivies, **Appliquer directement** n'est pas disponible.
-
-Dans une analyse où Saga a intégré les modifications lui-même, chaque constat qui reste pour vous propose **Répondre**. Cliquez sur **Répondre**, saisissez votre réponse dans le champ de saisie et envoyez-la. Saga insère votre réponse à chaque endroit concerné par le constat et l'enregistre comme nouvelle version. Par exemple, si un constat indique que l'adresse de notification du client manque, répondez avec l'adresse.
-
-Le menu **···** du panneau contient ces actions :
-
-- **Tout appliquer** applique chaque constat ouvert, avec **Appliquer directement**, **En modifications suivies** ou **En commentaires**.
-- **Tout écarter** écarte chaque constat ouvert.
-- **Affiner avec l’IA** vous permet d'indiquer à Saga comment modifier la formulation proposée.
-- **Décider plus tard** masque le panneau. Les constats restent sur la carte. Cliquez sur **Continuer** sur la carte pour y revenir.
-
-Après **Tout appliquer** ou **Tout écarter**, la carte indique ce que Saga a fait et propose **Tout Annuler**.
-
-Pendant que Saga analyse ou modifie le document ouvert, vous ne pouvez pas le modifier. L'en-tête affiche **Modification en pause pendant l'analyse de Saga** ou **Modification en pause pendant que Saga modifie le document**. Vous pouvez toujours faire défiler le document. Vous pouvez de nouveau modifier une fois que Saga a terminé et que ses modifications sont dans le document.
-
-## Modifier le document avec Saga
-
-Demandez la modification dans le chat, par exemple « Fixe le plafond de responsabilité à 12 mois d'honoraires ». Pour modifier un passage, sélectionnez-le dans le document et cliquez sur **Modifier la sélection**. Le passage arrive dans le champ de saisie, où vous décrivez la modification.
-
-Saga peut d'abord poser quelques questions. Les modifications apparaissent ensuite sur une carte dans le chat et dans le panneau, où vous décidez de chacune comme pour une analyse. Si votre demande précise comment vous voulez les modifications, par exemple en modifications suivies ou en version propre, Saga les intègre lui-même. **Tout Annuler** sur la carte annule les décisions de cette modification.
-
-## Rédiger un document
-
-Lorsque la rédaction est activée pour votre espace de travail, demandez à Saga de rédiger un contrat, une note, une lettre ou un autre document. Saga le rédige sous forme de fichier Word qui s'ouvre dans l'éditeur. Saga peut partir de :
-
-- Votre demande seule.
-- Un modèle du cabinet. Lorsque plusieurs modèles conviennent, Saga demande lequel suivre.
-- Un document que vous joignez. Saga demande comment l'utiliser : **Reprendre sa mise en forme**, **Le suivre comme modèle** ou **Utiliser seulement ses termes**.
-
-Pendant que Saga rédige, une ligne au-dessus du champ de saisie affiche le nom du document et l'étape en cours. Cliquez sur la ligne pour voir toutes les étapes. Cliquez sur **Arrêter** pour arrêter la rédaction.
-
-Lorsque le projet est terminé, une carte affiche le nom du fichier, la version, le nombre de parties et **Prêt** ou le nombre de sections à compléter. Cliquez sur la carte pour ouvrir le document. Développez la carte pour voir les détails. **Nécessite votre attention** liste ce qu'il faut vérifier, comme les informations à compléter et les hypothèses retenues par Saga. **Terminée** liste le reste.
+Saga ne modifie pas le document dans l'éditeur. Pour changer le texte, modifiez-le vous-même.
 
 ## Modification, Suggestion et Lecture
 
@@ -108,7 +43,7 @@ Si la protection Word impose le suivi des modifications pour le document, **Modi
 
 ## Versions et comparaison
 
-Le menu des versions dans l'en-tête affiche la version à l'écran, par exemple **Version 3**. Chaque version indique qui l'a créée et quand, par exemple **Modifié par Saga** ou **Vos modifications**. Saga enregistre vos modifications pendant que vous travaillez. Pour conserver une version à laquelle revenir, cliquez sur **Enregistrer comme nouvelle version** dans le menu des versions.
+Le menu des versions dans l'en-tête affiche la version à l'écran, par exemple **Version 3**. Chaque version indique qui l'a créée et quand, par exemple **Vos modifications**. Saga enregistre vos modifications pendant que vous travaillez. Pour conserver une version à laquelle revenir, cliquez sur **Enregistrer comme nouvelle version** dans le menu des versions.
 
 Cliquez sur une version antérieure pour l'ouvrir en lecture seule. La barre au-dessus du document propose ces actions :
 
