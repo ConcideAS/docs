@@ -2,84 +2,19 @@
 title: Editor de documentos
 ---
 
-O editor de documentos abre um documento Word ao lado do chat. Pode editar o documento, pedir à Saga que o reveja ou altere, e pedir à Saga que redija novos documentos no editor. As alterações da Saga chegam como alterações controladas, comentários ou uma nova versão, e as versões anteriores ficam no histórico de versões. O editor está disponível quando está ativado para o seu espaço de trabalho.
+O editor de documentos abre um documento Word ao lado do chat. Pode editar o documento e fazer perguntas à Saga sobre ele no chat. As versões anteriores ficam no histórico de versões. O editor está disponível quando está ativado para o seu espaço de trabalho.
 
 ## Abrir um documento
 
-Pode abrir um documento no editor destas formas:
+Para abrir um documento Word (`.docx`) no editor, abra-o em pré-visualização no painel lateral e clique em **Editar documento**. Por exemplo, clique num ficheiro Word que anexou a um chat.
 
-- Clique num ficheiro Word (`.docx`) ou num PDF que anexou a um chat.
-- Num chat, abra o menu de anexos e escolha **Abrir um documento** para selecionar um ficheiro Word do chat ou do respetivo projeto.
-- Quando um documento abre em pré-visualização no painel lateral, clique em **Editar documento**.
-- Clique no cartão de um documento redigido pela Saga.
+## Perguntar à Saga sobre o documento
 
-Os PDF abrem apenas para leitura. Para alterar o texto, trabalhe com uma versão Word do documento.
+Quando um documento está aberto no editor, a Saga lê a versão atual, com as alterações feitas até ao momento, sempre que envia uma mensagem no chat. Por exemplo, abra um contrato de arrendamento e pergunte "Que cláusulas permitem ao arrendatário pôr fim ao contrato antes do prazo?"
 
-## Rever um contrato
+Para perguntar sobre uma passagem, selecione-a no documento e clique em **Inserir no chat**. A passagem vai para a caixa de mensagem, onde escreve a sua pergunta.
 
-Peça à Saga no chat que reveja o contrato aberto, por exemplo "Revê este contrato para o comprador". Antes de começar, a Saga pode fazer algumas perguntas, por exemplo que lei se aplica, que parte representa, em que se deve concentrar e que fontes deve consultar. A última pergunta é **Como devo dar-lhe as alterações?**
-
-| Opção | O que acontece |
-|---|---|
-| **Como sugestões que decide uma a uma** | Nada muda no documento até aplicar uma constatação. |
-| **No documento, como alterações controladas** | A Saga coloca as alterações recomendadas numa nova versão como alterações controladas, para que as aceite ou rejeite. |
-| **Numa nova versão, sem alterações controladas** | A Saga aplica as alterações recomendadas diretamente numa nova versão. A versão atual fica no histórico de versões. |
-
-Clique em **Fazer revisão completa** para começar. Com a segunda ou a terceira opção, a Saga coloca as alterações quando a revisão termina, ou quando volta ao chat no prazo de um dia. As constatações que a Saga não consegue resolver sozinha ficam abertas para que decida, por exemplo quando a correção precisa de um dado que o documento não tem.
-
-Se o documento não tiver texto, a Saga indica-o e não inicia a revisão.
-
-### Rever as alterações da outra parte
-
-Quando o contrato tem alterações controladas da outra parte, a Saga pergunta **O que devo revisar?** Escolha **Apenas as alterações controladas deles** e clique em **Rever as alterações deles**. A Saga recomenda uma resposta para cada alteração. Escolhe **Aceitar**, **Rejeitar**, **Deixar como está** ou **Comentário**, e também **Contrapropor** para uma alteração num só local. Para decidir cada alteração aberta como a Saga recomenda, escolha **Seguir recomendações** no menu **···** do painel.
-
-Por exemplo, um fornecedor devolve o seu acordo de confidencialidade com alterações controladas nas cláusulas de confidencialidade e de duração. Abra o ficheiro, peça à Saga que reveja as alterações deles e aceite ou rejeite cada uma com a recomendação da Saga ao lado.
-
-## Decidir as constatações
-
-O cartão de revisão no chat agrupa as constatações por risco: **Risco alto**, **Risco médio** e **Risco baixo**. Um painel acima da caixa de mensagem mostra uma constatação de cada vez, com a alteração proposta como redline. Clique numa constatação no cartão para a mostrar no painel e no documento. Uma alteração longa mostra apenas as partes alteradas. Clique no ícone de expandir para ver a alteração completa.
-
-Para cada constatação, escolha uma ação:
-
-| Ação | O que faz |
-|---|---|
-| **Aplicar diretamente** | Altera o texto e guarda uma nova versão. |
-| **Aplicar como alteração controlada** | Adiciona a alteração como alteração controlada, que aceita ou rejeita no documento. |
-| **Aplicar como comentário** | Adiciona a constatação como comentário. O texto não muda. |
-| **Descartar** | Fecha a constatação sem alterar o documento. |
-
-O botão de aplicar mostra uma das três ações de aplicar. Use a seta ao lado para escolher outra. A Saga lembra a sua escolha durante o resto da revisão. Se a proteção do Word só permitir alterações controladas, **Aplicar diretamente** não está disponível.
-
-Numa revisão em que a Saga colocou as alterações sozinha, cada constatação que fica para si tem **Responder**. Clique em **Responder**, escreva a resposta na caixa de mensagem e envie-a. A Saga coloca a sua resposta em cada local a que a constatação se refere e guarda-a como uma nova versão. Por exemplo, se uma constatação indicar que falta a morada para notificações do cliente, responda com a morada.
-
-O menu **···** do painel tem estas ações:
-
-- **Aplicar tudo** aplica cada constatação aberta, com **Aplicar diretamente**, **Como alterações controladas** ou **Como comentários**.
-- **Descartar tudo** descarta cada constatação aberta.
-- **Refinar com IA** permite dizer à Saga como alterar a redação proposta.
-- **Decidir mais tarde** oculta o painel. As constatações ficam no cartão. Clique em **Continuar** no cartão para voltar a elas.
-
-Depois de **Aplicar tudo** ou **Descartar tudo**, o cartão indica o que a Saga fez e oferece **Desfazer Tudo**.
-
-Enquanto a Saga revê ou edita o documento aberto, não o pode editar. O cabeçalho mostra **Edição em pausa enquanto o Saga revê** ou **Edição em pausa enquanto o Saga edita**. Pode continuar a deslocar-se no documento. Pode voltar a editar quando a Saga terminar e as alterações estiverem no documento.
-
-## Alterar o documento com a Saga
-
-Peça a alteração no chat, por exemplo "Fixa o limite de responsabilidade em 12 meses de honorários". Para alterar uma passagem, selecione-a no documento e clique em **Editar seleção**. A passagem vai para a caixa de mensagem, onde descreve a alteração.
-
-A Saga pode fazer algumas perguntas primeiro. Depois, as alterações aparecem num cartão no chat e no painel, onde decide cada uma como numa revisão. Se o seu pedido indicar como quer as alterações, por exemplo como alterações controladas ou como uma versão limpa, a Saga coloca-as sozinha. **Desfazer Tudo** no cartão anula as decisões dessa edição.
-
-## Redigir um documento
-
-Quando a redação está ativada para o seu espaço de trabalho, peça à Saga que redija um contrato, um memorando, uma carta ou outro documento. A Saga escreve-o como um ficheiro Word que abre no editor. A Saga pode partir de:
-
-- Apenas o seu pedido.
-- Um modelo do escritório. Quando vários modelos se adequam, a Saga pergunta qual seguir.
-- Um documento que anexa. A Saga pergunta como o usar: **Copiar a formatação**, **Segui-lo como modelo** ou **Usar só os termos**.
-
-Enquanto a Saga redige, uma linha acima da caixa de mensagem mostra o nome do documento e o passo em curso. Clique na linha para ver todos os passos. Clique em **Parar** para parar a redação.
-
-Quando o rascunho está concluído, um cartão mostra o nome do ficheiro, a versão, o número de partes e **Pronta** ou o número de secções por preencher. Clique no cartão para abrir o documento. Expanda o cartão para ver os detalhes. **Requer a sua atenção** lista o que deve verificar, como dados por preencher e pressupostos que a Saga assumiu. **Concluída** lista o resto.
+A Saga não altera o documento no editor. Para alterar o texto, edite-o.
 
 ## Edição, Sugestão e Visualização
 
@@ -108,7 +43,7 @@ Se a proteção do Word mantiver o controlo de alterações ativo no documento, 
 
 ## Versões e comparação
 
-O menu de versões no cabeçalho mostra a versão no ecrã, por exemplo **Versão 3**. Cada versão mostra quem a criou e quando, por exemplo **Alterado pela Saga** ou **As suas alterações**. A Saga guarda as suas edições enquanto trabalha. Para manter uma versão a que possa voltar, clique em **Guardar como nova versão** no menu de versões.
+O menu de versões no cabeçalho mostra a versão no ecrã, por exemplo **Versão 3**. Cada versão mostra quem a criou e quando, por exemplo **As suas alterações**. A Saga guarda as suas edições enquanto trabalha. Para manter uma versão a que possa voltar, clique em **Guardar como nova versão** no menu de versões.
 
 Clique numa versão anterior para a abrir apenas para leitura. A barra acima do documento oferece estas ações:
 
