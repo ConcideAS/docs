@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+Legal 365-integrationen låter dig lägga till filer från dina Legal 365-ärenden i Saga. Legal 365 körs på Microsoft Dynamics 365. Saga läser Legal 365 som du, med din egen Microsoft-inloggning, så du ser bara de ärenden som Legal 365 låter dig se. Du kan till exempel lägga till det undertecknade avtalet från ett ärende i projektets kunskapsbas innan du ber Saga att sammanfatta skyldigheterna.
+
+## Var du kan använda det
+
+När din admin har aktiverat Legal 365 kan du öppna Legal 365-väljaren från dessa ställen:
+
+- **Kunskapsbas**: i ett projekt, eller i kunskapsbasvyn i en chatt, klicka på **Ladda upp** och välj **Ladda upp från Legal 365**
+- **Mapp i kunskapsbasen**: öppna en mapps meny och välj **Ladda upp från Legal 365** för att lägga till filerna i den mappen
+- **Chatt**: öppna menyn **+** i skrivfältet, välj **Ladda upp från integration** och välj sedan **Legal 365**
+
+## Logga in
+
+Legal 365 använder ditt Microsoft-konto. Du ansluter inget separat Legal 365-konto. Om väljaren inte kan visa dina ärenden berättar den varför:
+
+- **Logga in för att se dina ärenden**: klicka på **Logga in med Microsoft** för att logga in i Saga med ditt Microsoft-konto.
+- **Din Microsoft-administratör måste godkänna Saga**: Saga behöver ett engångsgodkännande för att läsa Legal 365 för din organisation. Klicka på **Kopiera godkännandelänk** och skicka länken till din Microsoft-administratör. Öppna väljaren igen när administratören har godkänt.
+- **Legal 365 är inte konfigurerat**: be din Saga-admin att konfigurera Legal 365.
+
+Väljaren säger också till när din organisations inloggningsregler blockerar Legal 365, när ditt konto saknar åtkomst till Legal 365 eller när Saga inte når Legal 365. Om Saga inte når Legal 365 klickar du på **Försök igen**.
+
+## Bläddra och välj filer
+
+Väljaren listar dina ärenden, de senast ändrade först. Den visar upp till 50 ärenden. För att hitta ett annat ärende skriver du i fältet **Sök ärenden efter namn**.
+
+Öppna ett ärende för att bläddra bland dess mappar och filer. Välj en eller flera filer och klicka sedan på **Lägg till filer**. Knappen visar hur många filer du har valt. Du kan välja filer från flera ärenden innan du lägger till dem.
+
+Du väljer filer en i taget. Du kan inte välja en hel mapp. Filer större än 50 MB visar **Större än 50 MB, så den kan inte läggas till** och du kan inte välja dem.
+
+Filer kopieras till Saga som en envägsimport. Ändringar du gör i Saga synkroniseras inte tillbaka till Legal 365, och uppdateringar i Legal 365 visas inte i Saga. Om du behöver en nyare version, lägg till den igen.
+
+Om vissa filer inte kan läggas till lägger Saga till de andra och listar varje fil som misslyckades, med orsaken. Filerna som misslyckades förblir valda, så du kan försöka igen.
+
+## Konfiguration
+
+Din admin konfigurerar Legal 365 i [adminpanelen](/sv/guides/administration/admin-panel) under **Integrationer**, på kortet **Legal 365-integration**. Admin aktiverar integrationen och anger dessa värden:
+
+| Fält | Vad du anger |
+|---|---|
+| **Dataverse-adress** | Adressen till din Legal 365-organisation i Dynamics 365, till exempel `https://your-org.crm4.dynamics.com` |
+| **SharePoint-adress** | SharePoint-webbplatsen där Legal 365 sparar ärendenas dokument, till exempel `https://your-tenant.sharepoint.com` |
+
+Båda fälten är obligatoriska när integrationen är aktiverad. Sedan klickar admin på **Spara**.
+
+Om du inte ser Legal 365-alternativet när du lägger till filer, be din admin att aktivera det.

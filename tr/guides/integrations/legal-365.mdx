@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+Legal 365 entegrasyonu, Legal 365 dosyalarınızdaki belgeleri Saga'ya eklemenize olanak tanır. Legal 365, Microsoft Dynamics 365 üzerinde çalışır. Saga, Legal 365'i kendi Microsoft oturumunuzla sizin adınıza okur, bu yüzden yalnızca Legal 365'in görmenize izin verdiği dosyaları görürsünüz. Örneğin, Saga'dan yükümlülükleri özetlemesini istemeden önce bir dosyadaki imzalı sözleşmeyi projenin bilgi tabanına ekleyebilirsiniz.
+
+## Nerede kullanabilirsiniz
+
+Yöneticiniz Legal 365'i açtığında Legal 365 seçiciyi şu yerlerden açabilirsiniz:
+
+- **Bilgi tabanı**: bir projede ya da bir sohbetin bilgi tabanı görünümünde **Yükle**'ye tıklayın ve **Legal 365’ten yükle**'yi seçin
+- **Bilgi tabanı klasörü**: bir klasörün menüsünü açın ve belgeleri o klasöre eklemek için **Legal 365’ten yükle**'yi seçin
+- **Sohbet**: mesaj alanındaki **+** menüsünü açın, **Entegrasyondan Yükle**'yi ve ardından **Legal 365**'i seçin
+
+## Oturum açma
+
+Legal 365, Microsoft hesabınızı kullanır. Ayrı bir Legal 365 hesabı bağlamazsınız. Seçici dosyalarınızı gösteremezse nedenini söyler:
+
+- **Dosyalarınızı görmek için oturum açın**: Saga'da Microsoft hesabınızla oturum açmak için **Microsoft ile oturum aç**'a tıklayın.
+- **Microsoft yöneticinizin Saga’yı onaylaması gerekiyor**: Saga'nın kuruluşunuz için Legal 365'i okuyabilmesi için tek seferlik bir onay gerekir. **Onay bağlantısını kopyala**'ya tıklayın ve bağlantıyı Microsoft yöneticinize gönderin. Yönetici onayladıktan sonra seçiciyi yeniden açın.
+- **Legal 365 kurulmamış**: Saga yöneticinizden Legal 365'i kurmasını isteyin.
+
+Seçici ayrıca kuruluşunuzun oturum açma politikası Legal 365'i engellediğinde, hesabınızın Legal 365'e erişimi olmadığında ya da Saga Legal 365'e ulaşamadığında bunu bildirir. Saga Legal 365'e ulaşamazsa **Tekrar dene**'ye tıklayın.
+
+## Belgelere göz atma ve seçme
+
+Seçici dosyalarınızı en son değiştirilenden başlayarak listeler. En fazla 50 dosya gösterir. Başka bir dosyayı bulmak için **Dosyaları ada göre ara** alanına yazın.
+
+Klasörlerine ve belgelerine göz atmak için bir dosyayı açın. Bir veya daha fazla belge seçin, ardından **Belge ekle**'ye tıklayın. Düğme kaç belge seçtiğinizi gösterir. Eklemeden önce birden fazla dosyadan belge seçebilirsiniz.
+
+Belgeleri tek tek seçersiniz. Bütün bir klasörü seçemezsiniz. 50 MB'tan büyük belgelerde **50 MB’tan büyük olduğu için eklenemez** yazar ve bu belgeleri seçemezsiniz.
+
+Belgeler tek yönlü bir içe aktarma olarak Saga'ya kopyalanır. Saga'da yaptığınız değişiklikler Legal 365'e geri senkronize edilmez ve Legal 365'teki güncellemeler Saga'da görünmez. Daha yeni bir sürüme ihtiyacınız varsa, tekrar ekleyin.
+
+Bazı belgeler eklenemezse Saga diğerlerini ekler ve eklenemeyen her belgeyi nedeniyle birlikte listeler. Eklenemeyen belgeler seçili kalır, böylece tekrar deneyebilirsiniz.
+
+## Kurulum
+
+Yöneticiniz Legal 365'i [yönetim paneli](/tr/guides/administration/admin-panel)nde **Entegrasyonlar** altında, **Legal 365 Entegrasyonu** kartında kurar. Yönetici entegrasyonu açar ve şu değerleri girer:
+
+| Alan | Ne girilir |
+|---|---|
+| **Dataverse adresi** | Legal 365 kuruluşunuzun Dynamics 365'teki adresi, örneğin `https://your-org.crm4.dynamics.com` |
+| **SharePoint adresi** | Legal 365'in dosya belgelerini sakladığı SharePoint sitesi, örneğin `https://your-tenant.sharepoint.com` |
+
+Entegrasyon açıkken iki alan da zorunludur. Ardından yönetici **Kaydet**'e tıklar.
+
+Belge eklerken Legal 365 seçeneğini görmüyorsanız, yöneticinizden açmasını isteyin.

@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+L'intégration Legal 365 vous permet d'ajouter dans Saga des fichiers de vos dossiers Legal 365. Legal 365 fonctionne sur Microsoft Dynamics 365. Saga le lit en votre nom, avec votre propre connexion Microsoft, vous ne voyez donc que les dossiers que Legal 365 vous autorise à voir. Par exemple, vous pouvez ajouter le contrat signé d'un dossier à la base de connaissances du projet avant de demander à Saga de résumer les obligations.
+
+## Où l'utiliser
+
+Lorsque votre administrateur a activé Legal 365, vous pouvez ouvrir le sélecteur Legal 365 aux endroits suivants :
+
+- **Base de connaissances** : dans un projet, ou dans la vue base de connaissances d'un chat, cliquez sur **Téléverser** et sélectionnez **Importer depuis Legal 365**
+- **Dossier de la base de connaissances** : ouvrez le menu d'un dossier et sélectionnez **Importer depuis Legal 365** pour ajouter les fichiers à ce dossier
+- **Chat** : ouvrez le menu **+** de la zone de message, choisissez **Téléverser depuis une intégration**, puis choisissez **Legal 365**
+
+## Se connecter
+
+Legal 365 utilise votre compte Microsoft. Vous ne connectez pas de compte Legal 365 distinct. Si le sélecteur ne peut pas afficher vos dossiers, il vous indique pourquoi :
+
+- **Connectez-vous pour voir vos dossiers** : cliquez sur **Se connecter avec Microsoft** pour vous connecter à Saga avec votre compte Microsoft.
+- **Votre administrateur Microsoft doit approuver Saga** : Saga a besoin d'une approbation unique pour lire Legal 365 pour votre organisation. Cliquez sur **Copier le lien d’approbation** et envoyez le lien à votre administrateur Microsoft. Rouvrez le sélecteur après son approbation.
+- **Legal 365 n’est pas configuré** : demandez à votre administrateur Saga de configurer Legal 365.
+
+Le sélecteur vous indique aussi quand la politique de connexion de votre organisation bloque Legal 365, quand votre compte n'a pas accès à Legal 365, ou quand Saga ne parvient pas à joindre Legal 365. Si Saga ne parvient pas à joindre Legal 365, cliquez sur **Réessayer**.
+
+## Parcourir et sélectionner des fichiers
+
+Le sélecteur liste vos dossiers, les plus récemment modifiés en premier. Il affiche jusqu'à 50 dossiers. Pour trouver un autre dossier, saisissez son nom dans le champ **Rechercher des dossiers par nom**.
+
+Ouvrez un dossier pour parcourir ses sous-dossiers et ses fichiers. Sélectionnez un ou plusieurs fichiers, puis cliquez sur **Ajouter des fichiers**. Le bouton indique combien de fichiers vous avez sélectionnés. Vous pouvez sélectionner des fichiers de plusieurs dossiers avant de les ajouter.
+
+Vous sélectionnez les fichiers un par un. Vous ne pouvez pas sélectionner un sous-dossier entier. Les fichiers de plus de 50 Mo affichent **Plus de 50 Mo, il ne peut donc pas être ajouté** et vous ne pouvez pas les sélectionner.
+
+Les fichiers sont copiés dans Saga en import unidirectionnel. Les modifications que vous apportez dans Saga ne sont pas synchronisées vers Legal 365, et les mises à jour dans Legal 365 n'apparaissent pas dans Saga. Si vous avez besoin d'une version plus récente, ajoutez-la à nouveau.
+
+Si certains fichiers ne peuvent pas être ajoutés, Saga ajoute les autres et liste chaque fichier en échec avec la raison. Les fichiers en échec restent sélectionnés, vous pouvez donc réessayer.
+
+## Configuration
+
+Votre administrateur configure Legal 365 depuis le [panneau d'administration](/fr/guides/administration/admin-panel) sous **Intégrations**, sur la carte **Intégration Legal 365**. L'administrateur active l'intégration et saisit ces valeurs :
+
+| Champ | Ce qu'il faut saisir |
+|---|---|
+| **Adresse Dataverse** | L'adresse de votre organisation Legal 365 dans Dynamics 365, par exemple `https://your-org.crm4.dynamics.com` |
+| **Adresse SharePoint** | Le site SharePoint où Legal 365 conserve les documents des dossiers, par exemple `https://your-tenant.sharepoint.com` |
+
+Les deux champs sont obligatoires lorsque l'intégration est activée. L'administrateur clique ensuite sur **Enregistrer**.
+
+Si vous ne voyez pas l'option Legal 365 lors de l'ajout de fichiers, demandez à votre administrateur de l'activer.

@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+L'integrazione con Legal 365 ti permette di aggiungere a Saga i file delle tue pratiche Legal 365. Legal 365 funziona su Microsoft Dynamics 365. Saga lo legge per tuo conto, con il tuo accesso Microsoft, quindi vedi solo le pratiche che Legal 365 ti consente di vedere. Ad esempio, puoi aggiungere il contratto firmato di una pratica alla knowledge base del progetto prima di chiedere a Saga di riassumerne gli obblighi.
+
+## Dove puoi utilizzarlo
+
+Quando il tuo amministratore ha attivato Legal 365, puoi aprire il selettore Legal 365 da questi punti:
+
+- **Knowledge base**: in un progetto, o nella vista knowledge base di una chat, clicca su **Carica** e seleziona **Carica da Legal 365**
+- **Cartella della knowledge base**: apri il menu di una cartella e seleziona **Carica da Legal 365** per aggiungere i file a quella cartella
+- **Chat**: apri il menu **+** nel campo del messaggio, scegli **Carica da integrazione** e poi scegli **Legal 365**
+
+## Accedere
+
+Legal 365 usa il tuo account Microsoft. Non colleghi un account Legal 365 separato. Se il selettore non può mostrare le tue pratiche, ti dice il motivo:
+
+- **Accedi per vedere le tue pratiche**: clicca su **Accedi con Microsoft** per accedere a Saga con il tuo account Microsoft.
+- **L’amministratore Microsoft deve approvare Saga**: Saga ha bisogno di un'approvazione una tantum per leggere Legal 365 per la tua organizzazione. Clicca su **Copia link di approvazione** e invia il link al tuo amministratore Microsoft. Riapri il selettore dopo la sua approvazione.
+- **Legal 365 non è configurato**: chiedi al tuo amministratore di Saga di configurare Legal 365.
+
+Il selettore ti avvisa anche quando la policy di accesso della tua organizzazione blocca Legal 365, quando il tuo account non ha accesso a Legal 365 o quando Saga non riesce a raggiungere Legal 365. Se Saga non riesce a raggiungere Legal 365, clicca su **Riprova**.
+
+## Sfogliare e selezionare i file
+
+Il selettore elenca le tue pratiche, a partire da quelle modificate più di recente. Mostra fino a 50 pratiche. Per trovare un'altra pratica, scrivi nel campo **Cerca pratiche per nome**.
+
+Apri una pratica per sfogliarne le cartelle e i file. Seleziona uno o più file, poi clicca su **Aggiungi file**. Il pulsante mostra quanti file hai selezionato. Puoi selezionare file da più pratiche prima di aggiungerli.
+
+Selezioni i file uno alla volta. Non puoi selezionare un'intera cartella. I file oltre 50 MB mostrano **Supera 50 MB, quindi non può essere aggiunto** e non puoi selezionarli.
+
+I file vengono copiati in Saga come importazione unidirezionale. Le modifiche apportate in Saga non si sincronizzano con Legal 365, e gli aggiornamenti in Legal 365 non appaiono in Saga. Se hai bisogno di una versione più recente, aggiungila di nuovo.
+
+Se alcuni file non possono essere aggiunti, Saga aggiunge gli altri ed elenca ogni file non riuscito con il motivo. I file non riusciti restano selezionati, così puoi riprovare.
+
+## Configurazione
+
+Il tuo amministratore configura Legal 365 dal [pannello di amministrazione](/it/guides/administration/admin-panel) sotto **Integrazioni**, nella scheda **Integrazione Legal 365**. L'amministratore attiva l'integrazione e inserisce questi valori:
+
+| Campo | Cosa inserire |
+|---|---|
+| **Indirizzo Dataverse** | L'indirizzo della tua organizzazione Legal 365 in Dynamics 365, ad esempio `https://your-org.crm4.dynamics.com` |
+| **Indirizzo SharePoint** | Il sito SharePoint in cui Legal 365 conserva i documenti delle pratiche, ad esempio `https://your-tenant.sharepoint.com` |
+
+Entrambi i campi sono obbligatori quando l'integrazione è attiva. Poi l'amministratore clicca su **Salva**.
+
+Se non vedi l'opzione Legal 365 quando aggiungi file, chiedi al tuo amministratore di attivarla.
