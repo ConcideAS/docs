@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+Die Legal 365-Integration ermöglicht es Ihnen, Dateien aus Ihren Legal 365-Akten in Saga hinzuzufügen. Legal 365 läuft auf Microsoft Dynamics 365. Saga liest Legal 365 in Ihrem Namen, mit Ihrer eigenen Microsoft-Anmeldung, sodass Sie nur die Akten sehen, die Legal 365 für Sie freigibt. Sie können zum Beispiel den unterschriebenen Vertrag aus einer Akte in die Wissensdatenbank des Projekts übernehmen, bevor Sie Saga bitten, die Pflichten daraus zusammenzufassen.
+
+## Wo Sie die Integration nutzen können
+
+Wenn Ihr Administrator Legal 365 eingeschaltet hat, öffnen Sie die Legal 365-Auswahl an diesen Stellen:
+
+- **Wissensdatenbank**: klicken Sie in einem Projekt oder in der Wissensdatenbank-Ansicht eines Chats auf **Hochladen** und wählen Sie **Aus Legal 365 hochladen**
+- **Ordner in der Wissensdatenbank**: öffnen Sie das Menü eines Ordners und wählen Sie **Aus Legal 365 hochladen**, um die Dateien diesem Ordner hinzuzufügen
+- **Chat**: öffnen Sie im Eingabefeld das Menü **+**, wählen Sie **Aus Integration hochladen** und dann **Legal 365**
+
+## Anmelden
+
+Legal 365 nutzt Ihr Microsoft-Konto. Sie verbinden kein separates Legal 365-Konto. Wenn die Auswahl Ihre Akten nicht anzeigen kann, nennt sie den Grund:
+
+- **Melden Sie sich an, um Ihre Akten zu sehen**: klicken Sie auf **Mit Microsoft anmelden**, um sich mit Ihrem Microsoft-Konto bei Saga anzumelden.
+- **Ihre Microsoft-Administration muss Saga freigeben**: Saga braucht eine einmalige Freigabe, um Legal 365 für Ihre Organisation zu lesen. Klicken Sie auf **Freigabelink kopieren** und senden Sie den Link an Ihre Microsoft-Administration. Öffnen Sie die Auswahl erneut, nachdem die Freigabe erteilt ist.
+- **Legal 365 ist nicht eingerichtet**: bitten Sie Ihren Saga-Administrator, Legal 365 einzurichten.
+
+Die Auswahl zeigt Ihnen auch, wenn die Anmelderichtlinie Ihrer Organisation Legal 365 blockiert, wenn Ihr Konto keinen Zugriff auf Legal 365 hat oder wenn Saga Legal 365 nicht erreicht. Wenn Saga Legal 365 nicht erreicht, klicken Sie auf **Erneut versuchen**.
+
+## Dateien durchsuchen und auswählen
+
+Die Auswahl listet Ihre Akten auf, die zuletzt geänderten zuerst. Sie zeigt bis zu 50 Akten. Um eine andere Akte zu finden, geben Sie einen Namen in das Feld **Akten nach Namen suchen** ein.
+
+Öffnen Sie eine Akte, um ihre Ordner und Dateien zu durchsuchen. Wählen Sie eine oder mehrere Dateien aus und klicken Sie dann auf **Dateien hinzufügen**. Die Schaltfläche zeigt, wie viele Dateien Sie ausgewählt haben. Sie können Dateien aus mehreren Akten auswählen, bevor Sie sie hinzufügen.
+
+Sie wählen Dateien einzeln aus. Einen ganzen Ordner können Sie nicht auswählen. Dateien über 50 MB zeigen **Größer als 50 MB, daher kann sie nicht hinzugefügt werden** und lassen sich nicht auswählen.
+
+Dateien werden als Einweg-Import in Saga kopiert. Änderungen, die Sie in Saga vornehmen, werden nicht mit Legal 365 synchronisiert, und Aktualisierungen in Legal 365 erscheinen nicht in Saga. Wenn Sie eine neuere Version benötigen, fügen Sie sie erneut hinzu.
+
+Wenn einige Dateien nicht hinzugefügt werden können, fügt Saga die übrigen hinzu und listet jede fehlgeschlagene Datei mit dem Grund auf. Die fehlgeschlagenen Dateien bleiben ausgewählt, sodass Sie es erneut versuchen können.
+
+## Einrichtung
+
+Ihr Administrator richtet Legal 365 im [Admin-Bereich](/de/guides/administration/admin-panel) unter **Integrationen** auf der Karte **Legal 365-Integration** ein. Der Administrator schaltet die Integration ein und gibt diese Werte ein:
+
+| Feld | Was Sie eingeben |
+|---|---|
+| **Dataverse-Adresse** | Die Adresse Ihrer Legal 365-Organisation in Dynamics 365, zum Beispiel `https://your-org.crm4.dynamics.com` |
+| **SharePoint-Adresse** | Die SharePoint-Site, auf der Legal 365 die Dokumente der Akten ablegt, zum Beispiel `https://your-tenant.sharepoint.com` |
+
+Beide Felder sind Pflicht, wenn die Integration eingeschaltet ist. Danach klickt der Administrator auf **Speichern**.
+
+Wenn Sie die Legal 365-Option beim Hinzufügen von Dateien nicht sehen, bitten Sie Ihren Administrator, sie einzuschalten.

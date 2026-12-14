@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+La integración con Legal 365 le permite agregar a Saga archivos de sus expedientes de Legal 365. Legal 365 funciona sobre Microsoft Dynamics 365. Saga lo lee en su nombre, con su propio inicio de sesión de Microsoft, así que solo ve los expedientes que Legal 365 le permite ver. Por ejemplo, puede agregar el contrato firmado de un expediente a la base de conocimiento del proyecto antes de pedirle a Saga que resuma las obligaciones.
+
+## Dónde puede usarlo
+
+Cuando su administrador ha activado Legal 365, puede abrir el selector de Legal 365 desde estos lugares:
+
+- **Base de conocimiento**: en un proyecto, o en la vista de base de conocimiento de un chat, haga clic en **Subir** y seleccione **Subir desde Legal 365**
+- **Carpeta de la base de conocimiento**: abra el menú de una carpeta y seleccione **Subir desde Legal 365** para agregar los archivos a esa carpeta
+- **Chat**: abra el menú **+** del cuadro de mensaje, elija **Subir desde integración** y luego elija **Legal 365**
+
+## Iniciar sesión
+
+Legal 365 usa su cuenta de Microsoft. No conecta una cuenta de Legal 365 aparte. Si el selector no puede mostrar sus expedientes, le indica el motivo:
+
+- **Inicia sesión para ver tus expedientes**: haga clic en **Iniciar sesión con Microsoft** para iniciar sesión en Saga con su cuenta de Microsoft.
+- **Tu administrador de Microsoft debe aprobar Saga**: Saga necesita una aprobación única para leer Legal 365 en su organización. Haga clic en **Copiar enlace de aprobación** y envíe el enlace a su administrador de Microsoft. Vuelva a abrir el selector cuando lo apruebe.
+- **Legal 365 no está configurado**: pida a su administrador de Saga que configure Legal 365.
+
+El selector también le indica cuando la política de inicio de sesión de su organización bloquea Legal 365, cuando su cuenta no tiene acceso a Legal 365 o cuando Saga no puede conectar con Legal 365. Si Saga no puede conectar con Legal 365, haga clic en **Reintentar**.
+
+## Explorar y seleccionar archivos
+
+El selector muestra sus expedientes, primero los modificados más recientemente. Muestra hasta 50 expedientes. Para encontrar otro expediente, escriba en el cuadro **Buscar expedientes por nombre**.
+
+Abra un expediente para explorar sus carpetas y archivos. Seleccione uno o más archivos y luego haga clic en **Añadir archivos**. El botón muestra cuántos archivos ha seleccionado. Puede seleccionar archivos de varios expedientes antes de añadirlos.
+
+Los archivos se seleccionan uno por uno. No puede seleccionar una carpeta completa. Los archivos de más de 50 MB muestran **Supera los 50 MB, así que no se puede añadir** y no puede seleccionarlos.
+
+Los archivos se copian en Saga como una importación unidireccional. Los cambios que realice en Saga no se sincronizan de vuelta a Legal 365, y las actualizaciones en Legal 365 no aparecen en Saga. Si necesita una versión más reciente, añádala de nuevo.
+
+Si algunos archivos no se pueden añadir, Saga agrega los demás y muestra cada archivo que falló con el motivo. Los archivos que fallaron siguen seleccionados, así que puede intentarlo de nuevo.
+
+## Configuración
+
+Su administrador configura Legal 365 en el [panel de administración](/es/guides/administration/admin-panel) en **Integraciones**, en la tarjeta **Integración con Legal 365**. El administrador activa la integración e introduce estos valores:
+
+| Campo | Qué introducir |
+|---|---|
+| **Dirección de Dataverse** | La dirección de su organización de Legal 365 en Dynamics 365, por ejemplo `https://your-org.crm4.dynamics.com` |
+| **Dirección de SharePoint** | El sitio de SharePoint donde Legal 365 guarda los documentos de los expedientes, por ejemplo `https://your-tenant.sharepoint.com` |
+
+Ambos campos son obligatorios cuando la integración está activada. Después, el administrador hace clic en **Guardar**.
+
+Si no ve la opción de Legal 365 al agregar archivos, pida a su administrador que la active.

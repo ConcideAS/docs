@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+The Legal 365 integration lets you add files from your Legal 365 cases to Saga. Legal 365 runs on Microsoft Dynamics 365. Saga reads it as you, with your own Microsoft sign-in, so you see only the cases that Legal 365 lets you see. For example, you can add the signed agreement from a case to the project's knowledge base before you ask Saga to summarize the obligations.
+
+## Where you can use it
+
+When your admin has turned on Legal 365, you can open the Legal 365 picker from these places:
+
+- **Knowledge base**: in a project, or in the knowledge base view inside a chat, click **Upload** and select **Upload from Legal 365**
+- **Knowledge base folder**: open a folder's menu and select **Upload from Legal 365** to add the files to that folder
+- **Chat**: open the **+** menu in the message input, choose **Upload from Integration**, and then choose **Legal 365**
+
+## Sign in
+
+Legal 365 uses your Microsoft account. You do not connect a separate Legal 365 account. If the picker cannot show your cases, it tells you why:
+
+- **Sign in to see your cases**: click **Sign In with Microsoft** to sign in to Saga with your Microsoft account.
+- **Your Microsoft admin needs to approve Saga**: Saga needs a one-time approval to read Legal 365 for your organization. Click **Copy Approval Link** and send the link to your Microsoft admin. Open the picker again after they approve.
+- **Legal 365 isn't set up**: ask your Saga admin to set up Legal 365.
+
+The picker also tells you when your organization's sign-in policy blocks Legal 365, when your account has no access to Legal 365, or when Saga cannot reach Legal 365. If Saga cannot reach Legal 365, click **Try Again**.
+
+## Browse and select files
+
+The picker lists your cases, most recently changed first. It shows up to 50 cases. To find another case, type in the **Search cases by name** box.
+
+Open a case to browse its folders and files. Select one or more files, then click **Add Files**. The button shows how many files you selected. You can select files from several cases before you add them.
+
+You select files one by one. You cannot select a whole folder. Files larger than 50 MB show **Larger than 50 MB, so it can't be added** and you cannot select them.
+
+Files are copied into Saga as a one-way import. Changes you make in Saga do not sync back to Legal 365, and updates in Legal 365 do not appear in Saga. If you need a newer version, add it again.
+
+If some files cannot be added, Saga adds the others and lists each failed file with the reason. The failed files stay selected, so you can try again.
+
+## Setup
+
+Your admin sets up Legal 365 in the [admin panel](/guides/administration/admin-panel) under **Integrations**, on the **Legal 365 integration** card. The admin turns on the integration and enters these values:
+
+| Field | What to enter |
+|---|---|
+| **Dataverse address** | The address of your Legal 365 organization in Dynamics 365, for example `https://your-org.crm4.dynamics.com` |
+| **SharePoint address** | The SharePoint site where Legal 365 keeps case documents, for example `https://your-tenant.sharepoint.com` |
+
+Both fields are required when the integration is on. Then the admin clicks **Save**.
+
+If you don't see the Legal 365 option when you add files, ask your admin to turn it on.

@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+Met de Legal 365-integratie voegt u bestanden uit uw Legal 365-dossiers toe aan Saga. Legal 365 draait op Microsoft Dynamics 365. Saga leest Legal 365 namens u, met uw eigen Microsoft-aanmelding, zodat u alleen de dossiers ziet die Legal 365 u laat zien. U kunt bijvoorbeeld de ondertekende overeenkomst uit een dossier aan de kennisbank van het project toevoegen voordat u Saga vraagt de verplichtingen samen te vatten.
+
+## Waar u het kunt gebruiken
+
+Wanneer uw beheerder Legal 365 heeft ingeschakeld, opent u de Legal 365-kiezer op deze plaatsen:
+
+- **Kennisbank**: klik in een project, of in de kennisbankweergave van een chat, op **Uploaden** en selecteer **Uploaden vanuit Legal 365**
+- **Map in de kennisbank**: open het menu van een map en selecteer **Uploaden vanuit Legal 365** om de bestanden aan die map toe te voegen
+- **Chat**: open het menu **+** in het invoerveld, kies **Uploaden van integratie** en kies daarna **Legal 365**
+
+## Aanmelden
+
+Legal 365 gebruikt uw Microsoft-account. U verbindt geen apart Legal 365-account. Als de kiezer uw dossiers niet kan tonen, vertelt de kiezer waarom:
+
+- **Meld je aan om je dossiers te zien**: klik op **Aanmelden met Microsoft** om u met uw Microsoft-account bij Saga aan te melden.
+- **Je Microsoft-beheerder moet Saga goedkeuren**: Saga heeft eenmalig toestemming nodig om Legal 365 voor uw organisatie te lezen. Klik op **Goedkeuringslink kopiëren** en stuur de link naar uw Microsoft-beheerder. Open de kiezer opnieuw nadat de beheerder heeft goedgekeurd.
+- **Legal 365 is niet ingesteld**: vraag uw Saga-beheerder om Legal 365 in te stellen.
+
+De kiezer meldt het ook wanneer het aanmeldbeleid van uw organisatie Legal 365 blokkeert, wanneer uw account geen toegang tot Legal 365 heeft of wanneer Saga Legal 365 niet kan bereiken. Als Saga Legal 365 niet kan bereiken, klikt u op **Opnieuw proberen**.
+
+## Bestanden doorbladeren en selecteren
+
+De kiezer toont uw dossiers, de laatst gewijzigde eerst. Hij toont maximaal 50 dossiers. Om een ander dossier te vinden, typt u in het veld **Dossiers zoeken op naam**.
+
+Open een dossier om door de mappen en bestanden te bladeren. Selecteer een of meer bestanden en klik daarna op **Bestanden toevoegen**. De knop toont hoeveel bestanden u hebt geselecteerd. U kunt bestanden uit meerdere dossiers selecteren voordat u ze toevoegt.
+
+U selecteert bestanden een voor een. U kunt geen hele map selecteren. Bestanden groter dan 50 MB tonen **Groter dan 50 MB, dus het kan niet worden toegevoegd** en u kunt ze niet selecteren.
+
+Bestanden worden als eenrichtingsimport naar Saga gekopieerd. Wijzigingen die u in Saga aanbrengt, worden niet teruggesynchroniseerd naar Legal 365, en updates in Legal 365 verschijnen niet in Saga. Als u een nieuwere versie nodig hebt, voeg deze dan opnieuw toe.
+
+Als sommige bestanden niet kunnen worden toegevoegd, voegt Saga de andere toe en toont elk mislukt bestand met de reden. De mislukte bestanden blijven geselecteerd, zodat u het opnieuw kunt proberen.
+
+## Instelling
+
+Uw beheerder stelt Legal 365 in vanuit het [beheerpaneel](/nl/guides/administration/admin-panel) onder **Integraties**, op de kaart **Legal 365-integratie**. De beheerder schakelt de integratie in en voert deze waarden in:
+
+| Veld | Wat u invoert |
+|---|---|
+| **Dataverse-adres** | Het adres van uw Legal 365-organisatie in Dynamics 365, bijvoorbeeld `https://your-org.crm4.dynamics.com` |
+| **SharePoint-adres** | De SharePoint-site waar Legal 365 de documenten van dossiers bewaart, bijvoorbeeld `https://your-tenant.sharepoint.com` |
+
+Beide velden zijn verplicht wanneer de integratie is ingeschakeld. Daarna klikt de beheerder op **Opslaan**.
+
+Als u de Legal 365-optie niet ziet bij het toevoegen van bestanden, vraag uw beheerder om het in te schakelen.

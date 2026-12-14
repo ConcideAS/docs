@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+A integração com o Legal 365 permite-lhe adicionar ao Saga ficheiros dos seus processos no Legal 365. O Legal 365 funciona sobre o Microsoft Dynamics 365. O Saga lê o Legal 365 em seu nome, com o seu próprio início de sessão Microsoft, por isso só vê os processos que o Legal 365 lhe permite ver. Por exemplo, pode adicionar o contrato assinado de um processo à base de conhecimento do projeto antes de pedir ao Saga que resuma as obrigações.
+
+## Onde pode usá-la
+
+Quando o seu administrador ativa o Legal 365, pode abrir o seletor do Legal 365 a partir destes locais:
+
+- **Base de conhecimento**: num projeto, ou na vista da base de conhecimento de um chat, clique em **Carregar** e selecione **Carregar a partir do Legal 365**
+- **Pasta da base de conhecimento**: abra o menu de uma pasta e selecione **Carregar a partir do Legal 365** para adicionar os ficheiros a essa pasta
+- **Chat**: abra o menu **+** na caixa de mensagem, escolha **Carregar de integração** e depois escolha **Legal 365**
+
+## Iniciar sessão
+
+O Legal 365 usa a sua conta Microsoft. Não liga uma conta Legal 365 separada. Se o seletor não conseguir mostrar os seus processos, indica o motivo:
+
+- **Inicie sessão para ver os seus processos**: clique em **Iniciar sessão com a Microsoft** para iniciar sessão no Saga com a sua conta Microsoft.
+- **O administrador Microsoft tem de aprovar o Saga**: o Saga precisa de uma aprovação única para ler o Legal 365 na sua organização. Clique em **Copiar ligação de aprovação** e envie a ligação ao seu administrador Microsoft. Volte a abrir o seletor depois de o administrador aprovar.
+- **O Legal 365 não está configurado**: peça ao seu administrador do Saga que configure o Legal 365.
+
+O seletor também indica quando a política de início de sessão da sua organização bloqueia o Legal 365, quando a sua conta não tem acesso ao Legal 365 ou quando o Saga não consegue contactar o Legal 365. Se o Saga não conseguir contactar o Legal 365, clique em **Tentar novamente**.
+
+## Navegar e selecionar ficheiros
+
+O seletor lista os seus processos, primeiro os alterados mais recentemente. Mostra até 50 processos. Para encontrar outro processo, escreva no campo **Pesquisar processos por nome**.
+
+Abra um processo para navegar nas respetivas pastas e ficheiros. Selecione um ou mais ficheiros e depois clique em **Adicionar ficheiros**. O botão mostra quantos ficheiros selecionou. Pode selecionar ficheiros de vários processos antes de os adicionar.
+
+Os ficheiros são selecionados um a um. Não pode selecionar uma pasta inteira. Os ficheiros com mais de 50 MB mostram **Tem mais de 50 MB, por isso não pode ser adicionado** e não os pode selecionar.
+
+Os ficheiros são copiados para o Saga como uma importação unidirecional. As alterações que faz no Saga não são sincronizadas de volta para o Legal 365, e as atualizações no Legal 365 não aparecem no Saga. Se precisar de uma versão mais recente, adicione-a novamente.
+
+Se alguns ficheiros não puderem ser adicionados, o Saga adiciona os restantes e lista cada ficheiro que falhou com o motivo. Os ficheiros que falharam continuam selecionados, por isso pode tentar novamente.
+
+## Configuração
+
+O seu administrador configura o Legal 365 no [painel de administração](/pt/guides/administration/admin-panel) em **Integrações**, no cartão **Integração com o Legal 365**. O administrador ativa a integração e introduz estes valores:
+
+| Campo | O que introduzir |
+|---|---|
+| **Endereço do Dataverse** | O endereço da sua organização Legal 365 no Dynamics 365, por exemplo `https://your-org.crm4.dynamics.com` |
+| **Endereço do SharePoint** | O site SharePoint onde o Legal 365 guarda os documentos dos processos, por exemplo `https://your-tenant.sharepoint.com` |
+
+Os dois campos são obrigatórios quando a integração está ativada. Depois, o administrador clica em **Salvar**.
+
+Se não vir a opção Legal 365 ao adicionar ficheiros, peça ao seu administrador para a ativar.

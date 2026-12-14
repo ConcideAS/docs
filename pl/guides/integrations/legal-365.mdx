@@ -1,0 +1,48 @@
+---
+title: Legal 365
+---
+
+Integracja z Legal 365 pozwala dodawać do Saga pliki z Twoich spraw w Legal 365. Legal 365 działa na Microsoft Dynamics 365. Saga czyta Legal 365 w Twoim imieniu, przy użyciu Twojego własnego logowania Microsoft, więc widzisz tylko te sprawy, które Legal 365 pozwala Ci zobaczyć. Możesz na przykład dodać podpisaną umowę ze sprawy do bazy wiedzy projektu, zanim poprosisz Saga o podsumowanie zobowiązań.
+
+## Gdzie można tego użyć
+
+Gdy administrator włączy Legal 365, selektor Legal 365 możesz otworzyć w tych miejscach:
+
+- **Baza wiedzy**: w projekcie albo w widoku bazy wiedzy w czacie kliknij przycisk **wgrywać** i wybierz **Prześlij z Legal 365**
+- **Folder w bazie wiedzy**: otwórz menu folderu i wybierz **Prześlij z Legal 365**, aby dodać pliki do tego folderu
+- **Czat**: otwórz menu **+** w polu wiadomości, wybierz **Prześlij z integracji**, a następnie wybierz **Legal 365**
+
+## Logowanie
+
+Legal 365 korzysta z Twojego konta Microsoft. Nie łączysz osobnego konta Legal 365. Jeśli selektor nie może pokazać Twoich spraw, podaje powód:
+
+- **Zaloguj się, aby zobaczyć swoje sprawy**: kliknij **Zaloguj się przez Microsoft**, aby zalogować się do Saga swoim kontem Microsoft.
+- **Administrator Microsoft musi zatwierdzić Saga**: Saga potrzebuje jednorazowej zgody, aby czytać Legal 365 dla Twojej organizacji. Kliknij **Kopiuj link do zatwierdzenia** i wyślij link administratorowi Microsoft. Po zatwierdzeniu otwórz selektor ponownie.
+- **Legal 365 nie jest skonfigurowany**: poproś administratora Saga o skonfigurowanie Legal 365.
+
+Selektor informuje też, gdy zasady logowania w Twojej organizacji blokują Legal 365, gdy Twoje konto nie ma dostępu do Legal 365 albo gdy Saga nie może połączyć się z Legal 365. Jeśli Saga nie może połączyć się z Legal 365, kliknij **Spróbuj ponownie**.
+
+## Przeglądanie i wybieranie plików
+
+Selektor pokazuje Twoje sprawy, od ostatnio zmienionych. Wyświetla do 50 spraw. Aby znaleźć inną sprawę, wpisz jej nazwę w polu **Szukaj spraw po nazwie**.
+
+Otwórz sprawę, aby przeglądać jej foldery i pliki. Zaznacz jeden lub więcej plików, a następnie kliknij **Dodaj pliki**. Przycisk pokazuje, ile plików zaznaczono. Przed dodaniem możesz zaznaczyć pliki z kilku spraw.
+
+Pliki zaznaczasz pojedynczo. Nie możesz zaznaczyć całego folderu. Pliki większe niż 50 MB pokazują **Większy niż 50 MB, więc nie można go dodać** i nie można ich zaznaczyć.
+
+Pliki są kopiowane do Saga jako import jednokierunkowy. Zmiany wprowadzone w Saga nie synchronizują się z powrotem do Legal 365, a aktualizacje w Legal 365 nie pojawiają się w Saga. Jeśli potrzebujesz nowszej wersji, dodaj ją ponownie.
+
+Jeśli niektórych plików nie można dodać, Saga dodaje pozostałe i wyświetla każdy nieudany plik z powodem. Nieudane pliki pozostają zaznaczone, więc możesz spróbować ponownie.
+
+## Konfiguracja
+
+Administrator konfiguruje Legal 365 w [panelu administracyjnym](/pl/guides/administration/admin-panel) w sekcji **Integracje**, na karcie **Integracja z Legal 365**. Administrator włącza integrację i wpisuje te wartości:
+
+| Pole | Co wpisać |
+|---|---|
+| **Adres Dataverse** | Adres Twojej organizacji Legal 365 w Dynamics 365, na przykład `https://your-org.crm4.dynamics.com` |
+| **Adres SharePoint** | Witryna SharePoint, w której Legal 365 przechowuje dokumenty spraw, na przykład `https://your-tenant.sharepoint.com` |
+
+Oba pola są wymagane, gdy integracja jest włączona. Następnie administrator klika **Zapisz**.
+
+Jeśli nie widzisz opcji Legal 365 podczas dodawania plików, poproś administratora o jej włączenie.
