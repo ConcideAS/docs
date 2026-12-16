@@ -20,6 +20,16 @@ Les documents sont copiés dans Saga en import unidirectionnel. Les modification
 
 Dans le sélecteur SharePoint, choisissez **Pin to top** sur un site pour le garder en haut de la liste. Les sites épinglés apparaissent sous **Pinned** et les autres sous **All sites**, dans l'ordre de A à Z. Les résultats de recherche suivent la même répartition. Choisissez **Unpin** pour retirer un épinglage. Vous pouvez épingler jusqu'à 50 sites.
 
+## Coller un lien dans le chat
+
+Vous pouvez coller dans un message de chat le lien vers un fichier SharePoint ou OneDrive Entreprise. Saga ouvre le fichier avec votre propre compte Microsoft et l'ajoute au chat, ce qui vous évite de le télécharger puis de l'importer à nouveau. Par exemple, collez le lien vers un contrat dans le SharePoint de votre cabinet et demandez à Saga de le résumer.
+
+Saga n'ouvre que les fichiers que vous pouvez déjà ouvrir et ne modifie jamais les accès à un fichier. Une fois le fichier ajouté, le chat l'indique. Saga peut lire le fichier à partir de votre message suivant.
+
+Si Saga ne peut pas ouvrir le lien, il vous indique quoi faire. Par exemple, connectez-vous avec Microsoft, demandez à votre administrateur Microsoft 365 d'accorder l'accès à SharePoint, vérifiez que vous pouvez ouvrir le lien vous-même ou envoyez le lien d'un seul fichier plutôt que d'un dossier. Joignez directement au chat les fichiers de plus de 50 Mo.
+
+Pour ouvrir un lien, Saga utilise l'autorisation **Rechercher des sources internes** du chat. Avec **Demander**, Saga vous demande avant d'ouvrir le lien. Si vous avez désactivé l'autorisation, Saga n'ouvre pas les liens.
+
 ## Configuration
 
 SharePoint est configuré par votre administrateur depuis le [panneau d'administration](/fr/guides/admin) sous **Paramètres > Intégrations**. Votre administrateur fournit l'URL du tenant SharePoint (par ex., `https://votre-cabinet.sharepoint.com`) et active l'intégration. Une fois activée, tout le monde dans votre organisation peut l'utiliser.
