@@ -89,6 +89,17 @@ Dans un navigateur Chromium sur ordinateur, une carte sur la page d'accueil vide
 Safari n'affiche ni bannière ni carte. Sur un iPhone ou un iPad, ouvrez le menu du compte et choisissez **Sur l'écran d'accueil** pour voir les étapes. Sur un Mac, choisissez **Ajouter au Dock**.
 </Accordion>
 
+<Accordion title="L'extraction d'une URL (comme rechtspraak.nl ou un autre site) ne renvoie aucun contenu">
+Saga lit les pages web publiques avec son propre lecteur de pages et transmet leur contenu à l'IA. Le lecteur de pages ne lit que les pages web et le texte brut. L'extraction peut donc échouer dans quelques cas :
+
+- **Pages payantes ou nécessitant une connexion** : le lecteur de pages ne peut pas se connecter aux sites tiers, il obtient donc la page de connexion au lieu du contenu. Lorsque le texte se trouve dans une base de données payante, Saga nomme la base et vous demande de joindre le document en PDF. Saga ne vous demande pas vos identifiants. Utilisez l'abonnement de votre cabinet pour obtenir le même contenu (par exemple un export PDF une fois connecté) et importez-le.
+- **Sites qui bloquent les requêtes automatiques** : certains éditeurs bloquent les requêtes automatiques via Cloudflare ou des services similaires. Le site s'affiche dans votre navigateur, mais la requête du lecteur de pages est refusée. Pour la jurisprudence néerlandaise de `rechtspraak.nl`, c'est un problème connu. Si la source juridique intégrée Rechtspraak est activée pour votre espace de travail, utilisez-la (elle interroge directement l'API officielle). Sinon, téléchargez le PDF de la décision et joignez-le.
+- **Pages qui nécessitent JavaScript** : le lecteur de pages lit le HTML renvoyé par le serveur. Si le contenu n'apparaît qu'après l'exécution de JavaScript dans le navigateur, le lecteur voit une page vide. Joignez plutôt une impression PDF de la page.
+- **Liens vers des PDF et d'autres fichiers** : le lecteur de pages ne lit pas les fichiers à partir d'un lien. Téléchargez le fichier et joignez-le au chat.
+
+Si un site que vous utilisez ne fonctionne plus depuis peu, envoyez l'URL et un exemple de requête qui a échoué au support, et nous examinerons le problème.
+</Accordion>
+
 </AccordionGroup>
 
 ## Support

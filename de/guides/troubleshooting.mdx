@@ -89,6 +89,17 @@ In einem Chromium-Browser am Desktop bietet eine Karte auf der leeren Startseite
 Safari zeigt weder Banner noch Karte. Öffnen Sie auf einem iPhone oder iPad das Kontomenü und wählen Sie **Zum Home-Bildschirm**, um die Schritte zu sehen. Wählen Sie auf einem Mac **Zum Dock hinzufügen**.
 </Accordion>
 
+<Accordion title="Eine URL (etwa rechtspraak.nl oder eine andere Website) liefert keinen Inhalt">
+Saga liest öffentliche Webseiten mit einem eigenen Seitenleser und gibt deren Inhalt an die KI weiter. Der Seitenleser liest nur Webseiten und reinen Text. Deshalb kann das Abrufen in einigen Fällen fehlschlagen:
+
+- **Seiten mit Bezahlschranke oder Anmeldung**: Der Seitenleser kann sich nicht bei Websites Dritter anmelden und erhält deshalb die Anmeldeseite statt des Inhalts. Wenn der Text in einer kostenpflichtigen Datenbank liegt, nennt Saga die Datenbank und bittet Sie, das Dokument als PDF anzuhängen. Saga fragt nicht nach Ihren Zugangsdaten. Nutzen Sie das Abonnement Ihrer Kanzlei für denselben Inhalt (zum Beispiel einen PDF-Export im angemeldeten Zustand) und laden Sie ihn hoch.
+- **Websites, die automatische Anfragen blockieren**: Manche Anbieter blockieren automatische Anfragen über Cloudflare oder ähnliche Dienste. Die Website lädt in Ihrem Browser, aber die Anfrage des Seitenlesers wird abgelehnt. Für niederländische Rechtsprechung von `rechtspraak.nl` ist das ein bekanntes Problem. Wenn die integrierte Rechtsquelle Rechtspraak für Ihren Arbeitsbereich aktiviert ist, nutzen Sie diese (sie fragt die offizielle API direkt ab). Andernfalls laden Sie das PDF des Urteils herunter und hängen es an.
+- **Seiten, die JavaScript brauchen**: Der Seitenleser liest das HTML, das der Server zurückgibt. Wenn der Inhalt erst erscheint, nachdem ein Browser JavaScript ausführt, sieht der Seitenleser eine leere Seite. Hängen Sie stattdessen einen PDF-Ausdruck der Seite an.
+- **Links zu PDFs und anderen Dateien**: Der Seitenleser liest keine Dateien über einen Link. Laden Sie die Datei herunter und hängen Sie sie an den Chat an.
+
+Wenn eine Website, die Sie nutzen, seit Kurzem nicht mehr funktioniert, senden Sie die URL und eine Beispielanfrage an den Support. Wir sehen es uns an.
+</Accordion>
+
 </AccordionGroup>
 
 ## Support

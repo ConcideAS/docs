@@ -89,6 +89,17 @@ Num navegador baseado em Chromium num computador, um cartão na página inicial 
 O Safari não mostra banner nem cartão. Num iPhone ou iPad, abra o menu da conta e escolha **Adicionar à Tela de Início** para ver os passos. Num Mac, escolha **Adicionar ao Dock**.
 </Accordion>
 
+<Accordion title="A extração de um URL (como rechtspraak.nl ou outro site) não devolve conteúdo">
+O Saga lê páginas web públicas com o seu próprio leitor de páginas e passa o conteúdo à IA. O leitor de páginas só lê páginas web e texto simples. Por isso, a extração pode falhar em alguns casos:
+
+- **Páginas pagas ou que exigem início de sessão**: o leitor de páginas não consegue iniciar sessão em sites de terceiros, por isso recebe a página de início de sessão em vez do conteúdo. Quando o texto está numa base de dados paga, o Saga indica a base de dados e pede-lhe que anexe o documento em PDF. O Saga não lhe pede os dados de acesso. Use a subscrição da sua sociedade para obter o mesmo conteúdo (por exemplo, uma exportação em PDF com sessão iniciada) e carregue-o.
+- **Sites que bloqueiam pedidos automáticos**: alguns editores bloqueiam pedidos automáticos através do Cloudflare ou de serviços semelhantes. O site abre no seu navegador, mas o pedido do leitor de páginas é recusado. Para a jurisprudência neerlandesa de `rechtspraak.nl`, este é um problema conhecido. Se a fonte jurídica integrada Rechtspraak estiver ativa no seu espaço de trabalho, use-a (consulta diretamente a API oficial). Caso contrário, descarregue o PDF da decisão e anexe-o.
+- **Páginas que precisam de JavaScript**: o leitor de páginas lê o HTML que o servidor devolve. Se o conteúdo só aparecer depois de o navegador executar JavaScript, o leitor vê uma página vazia. Anexe antes uma impressão em PDF da página.
+- **Ligações para PDF e outros ficheiros**: o leitor de páginas não lê ficheiros a partir de uma ligação. Descarregue o ficheiro e anexe-o ao chat.
+
+Se um site que usa deixou de funcionar recentemente, envie o URL e um exemplo de pedido falhado ao suporte e iremos analisar.
+</Accordion>
+
 </AccordionGroup>
 
 ## Suporte

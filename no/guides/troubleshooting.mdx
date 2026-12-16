@@ -89,6 +89,17 @@ I en Chromium-nettleser på en datamaskin tilbyr et kort på den tomme startside
 Safari viser verken banner eller kort. På en iPhone eller iPad åpner du kontomenyen og velger **Legg til på Hjem-skjerm** for å se stegene. På en Mac velger du **Legg til i Dock**.
 </Accordion>
 
+<Accordion title="En nettadresse (som rechtspraak.nl eller et annet nettsted) gir ikke noe innhold">
+Saga leser offentlige nettsider med sin egen sideleser og sender innholdet til KI-en. Sideleseren leser bare nettsider og ren tekst. Derfor kan uthentingen mislykkes i noen tilfeller:
+
+- **Sider med betalingsmur eller innlogging**: sideleseren kan ikke logge inn på tredjeparts nettsteder, så den får innloggingssiden i stedet for innholdet. Når teksten ligger i en betalingsdatabase, nevner Saga databasen og ber deg legge ved dokumentet som PDF. Saga ber ikke om innloggingsopplysningene dine. Bruk firmaets abonnement til å hente det samme innholdet (for eksempel en PDF-eksport mens du er innlogget), og last opp det i stedet.
+- **Nettsteder som blokkerer automatiske forespørsler**: noen utgivere blokkerer automatiske forespørsler via Cloudflare eller lignende tjenester. Nettstedet lastes fint i nettleseren din, men forespørselen fra sideleseren blir avvist. For nederlandsk rettspraksis fra `rechtspraak.nl` er dette et kjent problem. Hvis den integrerte rettskilden Rechtspraak er aktivert for arbeidsområdet ditt, bruker du den i stedet (den spør det offisielle API-et direkte). Ellers laster du ned PDF-en av dommen og legger den ved.
+- **Sider som trenger JavaScript**: sideleseren leser HTML-en som serveren sender. Hvis innholdet først vises etter at nettleseren kjører JavaScript, ser sideleseren en tom side. Legg ved en PDF-utskrift av siden i stedet.
+- **Lenker til PDF-er og andre filer**: sideleseren leser ikke filer fra en lenke. Last ned filen og legg den ved i chatten.
+
+Hvis et nettsted du bruker, nylig sluttet å fungere, kan du sende nettadressen og et eksempel på en mislykket forespørsel til brukerstøtte, så undersøker vi det.
+</Accordion>
+
 </AccordionGroup>
 
 ## Støtte

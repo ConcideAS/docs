@@ -89,6 +89,17 @@ Masaüstündeki bir Chromium tarayıcıda, boş ana sayfadaki bir kart **Yükle*
 Safari şerit veya kart göstermez. iPhone veya iPad'de hesap menüsünü açın ve adımları görmek için **Ana Ekrana Ekle** seçeneğini seçin. Mac'te **Dock'a Ekle** seçeneğini seçin.
 </Accordion>
 
+<Accordion title="Bir URL'den (rechtspraak.nl veya başka bir site) içerik gelmiyor">
+Saga herkese açık web sayfalarını kendi sayfa okuyucusuyla okur ve içeriği yapay zekaya iletir. Sayfa okuyucu yalnızca web sayfalarını ve düz metni okur. Bu yüzden içerik alma bazı durumlarda başarısız olabilir:
+
+- **Ücretli veya giriş gerektiren sayfalar**: sayfa okuyucu üçüncü taraf sitelere giriş yapamaz; bu yüzden içerik yerine giriş sayfasını alır. Metin ücretli bir veritabanındaysa Saga veritabanının adını söyler ve belgeyi PDF olarak eklemenizi ister. Saga giriş bilgilerinizi istemez. Aynı içeriği büronuzun aboneliğiyle alın (örneğin giriş yapmışken PDF olarak dışa aktarın) ve onu yükleyin.
+- **Otomatik istekleri engelleyen siteler**: bazı yayıncılar otomatik istekleri Cloudflare veya benzeri hizmetlerle engeller. Site tarayıcınızda açılır, ancak sayfa okuyucunun isteği reddedilir. `rechtspraak.nl` üzerindeki Hollanda içtihatları için bu bilinen bir sorundur. Çalışma alanınızda entegre Rechtspraak hukuki kaynağı açıksa onu kullanın (resmi API'yi doğrudan sorgular). Aksi halde kararın PDF'ini indirip ekleyin.
+- **JavaScript gerektiren sayfalar**: sayfa okuyucu sunucunun döndürdüğü HTML'i okur. İçerik ancak tarayıcı JavaScript çalıştırdıktan sonra görünüyorsa okuyucu boş bir sayfa görür. Bunun yerine sayfanın PDF çıktısını ekleyin.
+- **PDF'lere ve diğer dosyalara bağlantılar**: sayfa okuyucu bir bağlantıdan dosya okumaz. Dosyayı indirip sohbete ekleyin.
+
+Kullandığınız bir site yakın zamanda çalışmayı bıraktıysa URL'yi ve başarısız bir örnek sorguyu destek ekibine gönderin; inceleyelim.
+</Accordion>
+
 </AccordionGroup>
 
 ## Destek

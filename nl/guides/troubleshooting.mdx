@@ -89,6 +89,17 @@ In een Chromium-browser op een desktop biedt een kaart op de lege startpagina **
 Safari toont geen banner en geen kaart. Open op een iPhone of iPad het accountmenu en kies **Zet op beginscherm** om de stappen te zien. Kies op een Mac **Voeg toe aan Dock**.
 </Accordion>
 
+<Accordion title="Een URL (zoals rechtspraak.nl of een andere site) geeft geen inhoud">
+Saga leest openbare webpagina's met een eigen paginalezer en geeft de inhoud door aan de AI. De paginalezer leest alleen webpagina's en platte tekst. Daardoor kan het ophalen in een paar gevallen mislukken:
+
+- **Pagina's met een betaalmuur of inlog**: de paginalezer kan niet inloggen op sites van derden en krijgt dus de inlogpagina in plaats van de inhoud. Als de tekst in een betaalde database staat, noemt Saga de database en vraagt het u het document als pdf toe te voegen. Saga vraagt niet om uw inloggegevens. Gebruik het abonnement van uw kantoor voor dezelfde inhoud (bijvoorbeeld een pdf-export terwijl u bent ingelogd) en upload die.
+- **Sites die automatische verzoeken blokkeren**: sommige uitgevers blokkeren automatische verzoeken via Cloudflare of vergelijkbare diensten. De site laadt gewoon in uw browser, maar het verzoek van de paginalezer wordt geweigerd. Voor Nederlandse rechtspraak van `rechtspraak.nl` is dit een bekend probleem. Als de geïntegreerde juridische bron Rechtspraak voor uw werkruimte is ingeschakeld, gebruik die dan (die vraagt de officiële API rechtstreeks op). Download anders de pdf van de uitspraak en voeg die toe.
+- **Pagina's die JavaScript nodig hebben**: de paginalezer leest de HTML die de server terugstuurt. Als de inhoud pas verschijnt nadat een browser JavaScript uitvoert, ziet de paginalezer een lege pagina. Voeg in plaats daarvan een pdf-afdruk van de pagina toe.
+- **Links naar pdf's en andere bestanden**: de paginalezer leest geen bestanden via een link. Download het bestand en voeg het toe aan de chat.
+
+Werkt een site die u vaak gebruikt sinds kort niet meer? Stuur de URL en een voorbeeld van een mislukte vraag naar support, dan zoeken we het uit.
+</Accordion>
+
 </AccordionGroup>
 
 ## Ondersteuning
