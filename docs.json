@@ -58,7 +58,8 @@
                   "guides/chat",
                   "guides/chat/context-and-sources",
                   "guides/chat/deep-research",
-                  "guides/chat/prompt-library"
+                  "guides/chat/prompt-library",
+                  "guides/chat/skills"
                 ]
               },
               "guides/contract-editor",
@@ -191,7 +192,8 @@
                   "no/guides/chat",
                   "no/guides/chat/context-and-sources",
                   "no/guides/chat/deep-research",
-                  "no/guides/chat/prompt-library"
+                  "no/guides/chat/prompt-library",
+                  "no/guides/chat/skills"
                 ]
               },
               "no/guides/contract-editor",
@@ -322,7 +324,8 @@
                   "nl/guides/chat",
                   "nl/guides/chat/context-and-sources",
                   "nl/guides/chat/deep-research",
-                  "nl/guides/chat/prompt-library"
+                  "nl/guides/chat/prompt-library",
+                  "nl/guides/chat/skills"
                 ]
               },
               "nl/guides/contract-editor",
@@ -453,7 +456,8 @@
                   "pl/guides/chat",
                   "pl/guides/chat/context-and-sources",
                   "pl/guides/chat/deep-research",
-                  "pl/guides/chat/prompt-library"
+                  "pl/guides/chat/prompt-library",
+                  "pl/guides/chat/skills"
                 ]
               },
               "pl/guides/contract-editor",
@@ -584,7 +588,8 @@
                   "es/guides/chat",
                   "es/guides/chat/context-and-sources",
                   "es/guides/chat/deep-research",
-                  "es/guides/chat/prompt-library"
+                  "es/guides/chat/prompt-library",
+                  "es/guides/chat/skills"
                 ]
               },
               "es/guides/contract-editor",
@@ -715,7 +720,8 @@
                   "de/guides/chat",
                   "de/guides/chat/context-and-sources",
                   "de/guides/chat/deep-research",
-                  "de/guides/chat/prompt-library"
+                  "de/guides/chat/prompt-library",
+                  "de/guides/chat/skills"
                 ]
               },
               "de/guides/contract-editor",
@@ -846,7 +852,8 @@
                   "it/guides/chat",
                   "it/guides/chat/context-and-sources",
                   "it/guides/chat/deep-research",
-                  "it/guides/chat/prompt-library"
+                  "it/guides/chat/prompt-library",
+                  "it/guides/chat/skills"
                 ]
               },
               "it/guides/contract-editor",
@@ -977,7 +984,8 @@
                   "pt/guides/chat",
                   "pt/guides/chat/context-and-sources",
                   "pt/guides/chat/deep-research",
-                  "pt/guides/chat/prompt-library"
+                  "pt/guides/chat/prompt-library",
+                  "pt/guides/chat/skills"
                 ]
               },
               "pt/guides/contract-editor",
@@ -1108,7 +1116,8 @@
                   "tr/guides/chat",
                   "tr/guides/chat/context-and-sources",
                   "tr/guides/chat/deep-research",
-                  "tr/guides/chat/prompt-library"
+                  "tr/guides/chat/prompt-library",
+                  "tr/guides/chat/skills"
                 ]
               },
               "tr/guides/contract-editor",
@@ -1239,7 +1248,8 @@
                   "fr/guides/chat",
                   "fr/guides/chat/context-and-sources",
                   "fr/guides/chat/deep-research",
-                  "fr/guides/chat/prompt-library"
+                  "fr/guides/chat/prompt-library",
+                  "fr/guides/chat/skills"
                 ]
               },
               "fr/guides/contract-editor",
@@ -1370,7 +1380,8 @@
                   "sv/guides/chat",
                   "sv/guides/chat/context-and-sources",
                   "sv/guides/chat/deep-research",
-                  "sv/guides/chat/prompt-library"
+                  "sv/guides/chat/prompt-library",
+                  "sv/guides/chat/skills"
                 ]
               },
               "sv/guides/contract-editor",
