@@ -167,6 +167,14 @@ Du kan lägga till upp till fem markeringar från samma dokumentversion och redi
 
 Markeringar som innehåller en tabell kan inte redigeras med AI ännu. Överlappande markeringar, en sjätte markering eller text från en annan dokumentversion blockeras. Ta bort bifogade filer, en uppgift eller ett valt arbetsflöde från meddelandet innan du infogar text.
 
+## Företagsregister och valutakurser
+
+Saga kan slå upp ett företag i det norska Brønnøysundregistret och i det globala LEI-registret (GLEIF). Ange ett företagsnamn, ett organisationsnummer eller en LEI-kod. För ett nummer hämtar Saga hela registerposten och för ett norskt företag även de nuvarande funktionärerna. För ett namn hittar Saga upp till fem träffar. Varje post är en källa som länkar till den offentliga registersidan.
+
+Saga kan också hämta officiella valutakurser från Europeiska centralbanken och Norges Bank, för ett datum eller för den senaste dagen. Om ingen kurs publicerades det datumet, till exempel en helg, använder Saga den senaste kursen före datumet och säger det.
+
+Båda kräver att raden **Sök på webben** i **Behörigheter** inte är inställd på **Av**. En företagssökning skickar företagsnamnet eller numret till registret, så den följer samma regler som webbsökning. Med **Fråga** frågar Saga först. Om din arbetsyta har stängt av webbsökning slår Saga inte upp företag.
+
 ## AI-behörigheter
 
 Klicka på **Behörigheter** under skrivfältet för att välja vad Saga får göra på egen hand i dina chattar. Skriv i sökfältet för att hitta en rad. De flesta rader har tre val: **Fråga**, **Tillåt** eller **Av**.

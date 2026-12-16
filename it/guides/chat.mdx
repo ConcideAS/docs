@@ -167,6 +167,14 @@ Puoi aggiungere fino a cinque selezioni dalla stessa versione del documento e mo
 
 Le selezioni che contengono una tabella non possono ancora essere modificate con l'IA. Selezioni sovrapposte, una sesta selezione o testo di un'altra versione del documento vengono bloccati. Rimuovi file allegati, un'attività o un flusso di lavoro selezionato dal messaggio prima di inserire il testo.
 
+## Registri delle imprese e tassi di cambio
+
+Saga può cercare un'azienda nel registro norvegese Brønnøysund e nel registro globale LEI (GLEIF). Indica il nome di un'azienda, un numero di organizzazione o un LEI. Con un numero, Saga recupera l'iscrizione completa nel registro e, per un'azienda norvegese, anche le cariche attuali. Con un nome, Saga trova fino a cinque risultati. Ogni iscrizione è una fonte con un link alla pagina pubblica del registro.
+
+Saga può anche recuperare i tassi di cambio ufficiali della Banca centrale europea e di Norges Bank, per una data o per l'ultimo giorno. Se in quella data non è stato pubblicato alcun tasso, ad esempio nel fine settimana, Saga usa l'ultimo tasso precedente e lo segnala.
+
+Entrambe le funzioni richiedono che la riga **Cerca sul web** in **Autorizzazioni** non sia impostata su **Disattivato**. Una ricerca di azienda invia il nome o il numero al registro, quindi segue le stesse regole della ricerca web. Con **Chiedi**, Saga chiede prima. Se il tuo spazio di lavoro ha disattivato la ricerca web, Saga non cerca aziende.
+
 ## Autorizzazioni IA
 
 Fai clic su **Autorizzazioni** sotto il campo del messaggio per scegliere che cosa Saga può fare in autonomia nelle tue chat. Scrivi nel campo di ricerca per trovare una riga. La maggior parte delle righe offre tre scelte: **Chiedi**, **Consenti** oppure **Disattivato**.
