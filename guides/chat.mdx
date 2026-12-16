@@ -133,8 +133,11 @@ Saga can create these files:
 - Charts of your data
 - PowerPoint presentations
 - HTML pages, for example a timeline or an interactive dashboard with filters and charts
+- Edited PDFs, for example with highlights, comments, a filled-in form, pages split or merged, or redactions
 
 For example, attach an invoice export and ask: "Make an interactive HTML dashboard of these invoices with a filter by client and a chart of the totals per month."
+
+To redact a PDF, attach it and say what to remove. Saga removes the text itself, not only its look, and also clears comments, form values, bookmarks, and metadata. Before Saga returns the file, it reads the saved PDF again. If a redacted term can still be read, Saga does not return that PDF and says which terms remain.
 
 Each file appears as a chip below the answer. Click the chip to open a preview. Saga previews Excel and CSV files, images, and HTML pages. In the preview of an HTML page, the filters, buttons, and interactive charts work. To save a file, hover over the chip and click the download icon.
 
