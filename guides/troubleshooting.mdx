@@ -433,11 +433,12 @@ If you're already an Admin but a section is missing, sign out and back in once �
 </Accordion>
 
 <Accordion title="A URL extraction (like rechtspraak.nl or another site) isn't returning content">
-Saga's URL extractor uses a third-party fetch service (Tavily) to retrieve public webpages and pass their content to the AI. That introduces a few cases where extraction fails:
+Saga reads public webpages with its own page reader and passes their content to the AI. The page reader reads web pages and plain text only. That introduces a few cases where extraction fails:
 
-- **Paywalled or login-required pages** — Tavily can't authenticate to third-party sites, so the fetch returns the login wall instead of content. Use your firm's subscription view of the same content (e.g., a logged-in PDF export) and upload that instead.
-- **Sites that block server-side fetches** — some publishers block scraping infrastructure via Cloudflare or similar gateways. The site loads fine in your browser but Tavily's request is rejected. For Dutch case law from `rechtspraak.nl`, this is a known pain point — if the integrated Rechtspraak legal source is enabled for your workspace, use that instead (it queries the official API directly). Otherwise, download the PDF of the judgment and attach it.
-- **Pages that require JavaScript to render** — Tavily reads the HTML the server returns. If the content only appears after a browser executes JS, Tavily sees an empty shell. Attach a PDF print of the page instead.
+- **Paywalled or login-required pages**: the page reader can't sign in to third-party sites, so it gets the login wall instead of the content. When the text sits in a paid database, Saga names the database and asks you to attach the document as a PDF. Saga does not ask for your login details. Use your firm's subscription view of the same content (for example, a PDF export while signed in) and upload that instead.
+- **Sites that block server-side fetches**: some publishers block automated requests through Cloudflare or similar gateways. The site loads fine in your browser, but the page reader's request is rejected. For Dutch case law from `rechtspraak.nl`, this is a known pain point. If the integrated Rechtspraak legal source is enabled for your workspace, use that instead (it queries the official API directly). Otherwise, download the PDF of the judgment and attach it.
+- **Pages that require JavaScript to render**: the page reader reads the HTML that the server returns. If the content only appears after a browser runs JavaScript, the page reader sees an empty page. Attach a PDF print of the page instead.
+- **Links to PDFs and other files**: the page reader does not read files from a link. Download the file and attach it to the chat.
 
 If a site you rely on stopped working recently, send the URL and a sample failed query to support — we can investigate.
 </Accordion>
