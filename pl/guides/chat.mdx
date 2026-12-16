@@ -167,6 +167,14 @@ Możesz dodać do pięciu zaznaczeń z tej samej wersji dokumentu i edytować je
 
 Zaznaczeń zawierających tabelę nie można jeszcze edytować za pomocą AI. Nakładające się zaznaczenia, szóste zaznaczenie lub tekst z innej wersji dokumentu są blokowane. Usuń załączone pliki, zadanie lub wybrany przepływ pracy z wiadomości, zanim wstawisz tekst.
 
+## Rejestry spółek i kursy walut
+
+Saga może wyszukać spółkę w norweskim rejestrze Brønnøysund i w globalnym rejestrze LEI (GLEIF). Podaj nazwę spółki, numer organizacyjny lub kod LEI. Dla numeru Saga pobiera pełny wpis z rejestru, a dla norweskiej spółki także obecne funkcje. Dla nazwy Saga znajduje do pięciu wyników. Każdy wpis jest źródłem z linkiem do publicznej strony rejestru.
+
+Saga może też pobrać oficjalne kursy walut z Europejskiego Banku Centralnego i Norges Bank, dla wybranej daty lub dla ostatniego dnia. Jeśli tego dnia nie opublikowano kursu, na przykład w weekend, Saga używa ostatniego kursu sprzed tej daty i to zaznacza.
+
+Obie funkcje wymagają, aby wiersz **Szukaj w sieci** w **Uprawnienia** nie był ustawiony na **Wyłączone**. Wyszukanie spółki wysyła jej nazwę lub numer do rejestru, więc obowiązują te same zasady co przy wyszukiwaniu w sieci. Przy **Pytaj** Saga najpierw pyta. Jeśli Twój obszar roboczy wyłączył wyszukiwanie w sieci, Saga nie wyszukuje spółek.
+
 ## Uprawnienia AI
 
 Kliknij **Uprawnienia** pod polem wiadomości, aby wybrać, co Saga może robić samodzielnie w Twoich czatach. Wpisz tekst w polu wyszukiwania, aby znaleźć wiersz. Większość wierszy ma trzy opcje: **Pytaj**, **Zezwól** lub **Wyłączone**.

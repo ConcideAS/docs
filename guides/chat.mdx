@@ -167,6 +167,14 @@ You can add up to five selections from the same document version and edit them w
 
 Selections that contain a table cannot be edited with AI yet. Overlapping selections, a sixth selection, or text from a different document version are blocked. Remove attached files, a task, or a selected workflow from the message before inserting text.
 
+## Company registers and exchange rates
+
+Saga can look up a company in the Norwegian Brønnøysund Register Centre and in the global LEI register (GLEIF). Give a company name, an organization number, or an LEI. For a number, Saga gets the full register entry, and for a Norwegian company also its current roles. For a name, Saga finds up to five matches. Each entry is a source that links to the public register page.
+
+Saga can also get official exchange rates from the European Central Bank and Norges Bank, for a date or for the latest day. If no rate was published on that date, for example on a weekend, Saga uses the last rate before it and says so.
+
+Both need the **Search the Web** row in **Permissions** to be set to something other than **Off**. A company lookup sends the company name or number to the register, so it follows the same rules as web search. With **Ask**, Saga asks first. If your workspace has turned off web search, Saga does not look up companies.
+
 ## AI permissions
 
 Click **Permissions** below the message input to choose what Saga may do on its own in your chats. Type in the search field to find a row. Most rows have three choices: **Ask**, **Allow**, or **Off**.
