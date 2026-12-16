@@ -89,6 +89,17 @@ W przeglądarce opartej na Chromium na komputerze karta na pustej stronie głów
 Safari nie wyświetla banera ani karty. Na iPhonie lub iPadzie otwórz menu konta i wybierz **Do ekranu początkowego**, aby zobaczyć instrukcje. Na Macu wybierz **Dodaj do Docka**.
 </Accordion>
 
+<Accordion title="Pobieranie adresu URL (np. rechtspraak.nl lub innej strony) nie zwraca treści">
+Saga czyta publiczne strony internetowe własnym czytnikiem stron i przekazuje ich treść do AI. Czytnik stron czyta tylko strony internetowe i zwykły tekst. Dlatego pobieranie może się nie udać w kilku przypadkach:
+
+- **Strony płatne lub wymagające logowania**: czytnik stron nie może zalogować się do serwisów zewnętrznych, więc dostaje stronę logowania zamiast treści. Gdy tekst znajduje się w płatnej bazie danych, Saga podaje nazwę bazy i prosi o załączenie dokumentu jako PDF. Saga nie prosi o Twoje dane logowania. Skorzystaj z subskrypcji firmy, aby pobrać tę samą treść (np. eksport PDF po zalogowaniu), i prześlij ją.
+- **Strony blokujące automatyczne żądania**: niektórzy wydawcy blokują automatyczne żądania przez Cloudflare lub podobne usługi. Strona działa w Twojej przeglądarce, ale żądanie czytnika stron jest odrzucane. W przypadku holenderskiego orzecznictwa z `rechtspraak.nl` to znany problem. Jeśli w Twoim obszarze roboczym jest włączone zintegrowane źródło prawne Rechtspraak, użyj go (odpytuje ono bezpośrednio oficjalne API). W przeciwnym razie pobierz PDF orzeczenia i go załącz.
+- **Strony wymagające JavaScriptu**: czytnik stron czyta kod HTML zwracany przez serwer. Jeśli treść pojawia się dopiero po uruchomieniu JavaScriptu w przeglądarce, czytnik widzi pustą stronę. Załącz zamiast tego wydruk strony do PDF.
+- **Linki do plików PDF i innych plików**: czytnik stron nie czyta plików z linku. Pobierz plik i załącz go do czatu.
+
+Jeśli strona, z której korzystasz, niedawno przestała działać, wyślij do wsparcia adres URL i przykładowe nieudane zapytanie, a sprawdzimy to.
+</Accordion>
+
 </AccordionGroup>
 
 ## Wsparcie

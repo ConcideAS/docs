@@ -89,6 +89,17 @@ I en Chromium-webbläsare på en dator erbjuder ett kort på den tomma startsida
 Safari visar varken banderoll eller kort. På en iPhone eller iPad öppnar du kontomenyn och väljer **Lägg till på hemskärmen** för att se stegen. På en Mac väljer du **Lägg till i Dock**.
 </Accordion>
 
+<Accordion title="En webbadress (som rechtspraak.nl eller en annan webbplats) ger inget innehåll">
+Saga läser offentliga webbsidor med sin egen sidläsare och skickar innehållet till AI:n. Sidläsaren läser bara webbsidor och ren text. Därför kan hämtningen misslyckas i några fall:
+
+- **Sidor med betalvägg eller inloggning**: sidläsaren kan inte logga in på tredjepartswebbplatser, så den får inloggningssidan i stället för innehållet. När texten finns i en betaldatabas namnger Saga databasen och ber dig bifoga dokumentet som PDF. Saga ber inte om dina inloggningsuppgifter. Använd byråns prenumeration för samma innehåll (till exempel en PDF-export när du är inloggad) och ladda upp den i stället.
+- **Webbplatser som blockerar automatiska förfrågningar**: vissa utgivare blockerar automatiska förfrågningar via Cloudflare eller liknande tjänster. Webbplatsen laddas i din webbläsare, men sidläsarens förfrågan avvisas. För nederländsk rättspraxis från `rechtspraak.nl` är detta ett känt problem. Om den integrerade rättskällan Rechtspraak är aktiverad för din arbetsyta använder du den i stället (den frågar det officiella API:et direkt). Annars laddar du ned domens PDF och bifogar den.
+- **Sidor som kräver JavaScript**: sidläsaren läser den HTML som servern returnerar. Om innehållet visas först när en webbläsare har kört JavaScript ser sidläsaren en tom sida. Bifoga en PDF-utskrift av sidan i stället.
+- **Länkar till PDF-filer och andra filer**: sidläsaren läser inte filer från en länk. Ladda ned filen och bifoga den i chatten.
+
+Om en webbplats du använder nyligen har slutat fungera kan du skicka webbadressen och ett exempel på en misslyckad fråga till supporten, så undersöker vi det.
+</Accordion>
+
 </AccordionGroup>
 
 ## Support

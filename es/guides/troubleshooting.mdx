@@ -89,6 +89,17 @@ En un navegador Chromium de escritorio, una tarjeta en la página de inicio vac�
 Safari no muestra banner ni tarjeta. En un iPhone o iPad, abra el menú de la cuenta y elija **Añadir a pantalla de inicio** para ver los pasos. En un Mac, elija **Añadir al Dock**.
 </Accordion>
 
+<Accordion title="La extracción de una URL (como rechtspraak.nl u otro sitio) no devuelve contenido">
+Saga lee páginas web públicas con su propio lector de páginas y pasa su contenido a la IA. El lector de páginas solo lee páginas web y texto sin formato. Por eso la extracción puede fallar en algunos casos:
+
+- **Páginas de pago o que requieren inicio de sesión**: el lector de páginas no puede iniciar sesión en sitios de terceros, así que obtiene la página de inicio de sesión en lugar del contenido. Cuando el texto está en una base de datos de pago, Saga nombra la base de datos y le pide que adjunte el documento en PDF. Saga no le pide sus datos de acceso. Use la suscripción de su despacho para obtener el mismo contenido (por ejemplo, una exportación en PDF con la sesión iniciada) y súbalo.
+- **Sitios que bloquean solicitudes automáticas**: algunos editores bloquean las solicitudes automáticas mediante Cloudflare o servicios similares. El sitio carga bien en su navegador, pero la solicitud del lector de páginas se rechaza. Para la jurisprudencia neerlandesa de `rechtspraak.nl` es un problema conocido. Si la fuente jurídica integrada Rechtspraak está activada en su espacio de trabajo, úsela (consulta directamente la API oficial). Si no, descargue el PDF de la sentencia y adjúntelo.
+- **Páginas que necesitan JavaScript**: el lector de páginas lee el HTML que devuelve el servidor. Si el contenido solo aparece después de que el navegador ejecute JavaScript, el lector ve una página vacía. Adjunte en su lugar una impresión en PDF de la página.
+- **Enlaces a PDF y otros archivos**: el lector de páginas no lee archivos desde un enlace. Descargue el archivo y adjúntelo al chat.
+
+Si un sitio que usa ha dejado de funcionar hace poco, envíe la URL y una consulta fallida de ejemplo al equipo de soporte y lo revisaremos.
+</Accordion>
+
 </AccordionGroup>
 
 ## Soporte

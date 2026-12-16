@@ -89,6 +89,17 @@ In un browser Chromium su desktop, una scheda nella pagina iniziale vuota offre 
 Safari non mostra né banner né scheda. Su iPhone o iPad, apri il menu dell'account e scegli **Aggiungi alla schermata Home** per vedere i passaggi. Su un Mac, scegli **Aggiungi al Dock**.
 </Accordion>
 
+<Accordion title="L'estrazione di un URL (come rechtspraak.nl o un altro sito) non restituisce contenuti">
+Saga legge le pagine web pubbliche con un proprio lettore di pagine e ne passa il contenuto all'IA. Il lettore di pagine legge solo pagine web e testo semplice. Per questo l'estrazione può non riuscire in alcuni casi:
+
+- **Pagine a pagamento o con accesso**: il lettore di pagine non può accedere a siti di terzi, quindi riceve la pagina di accesso invece del contenuto. Quando il testo si trova in una banca dati a pagamento, Saga indica la banca dati e ti chiede di allegare il documento in PDF. Saga non ti chiede le credenziali di accesso. Usa l'abbonamento del tuo studio per ottenere lo stesso contenuto (ad esempio un'esportazione in PDF dopo l'accesso) e caricalo.
+- **Siti che bloccano le richieste automatiche**: alcuni editori bloccano le richieste automatiche tramite Cloudflare o servizi simili. Il sito si carica nel tuo browser, ma la richiesta del lettore di pagine viene rifiutata. Per la giurisprudenza olandese di `rechtspraak.nl` è un problema noto. Se la fonte giuridica integrata Rechtspraak è attiva nel tuo spazio di lavoro, usa quella (interroga direttamente l'API ufficiale). Altrimenti scarica il PDF della sentenza e allegalo.
+- **Pagine che richiedono JavaScript**: il lettore di pagine legge l'HTML restituito dal server. Se il contenuto compare solo dopo che il browser esegue JavaScript, il lettore vede una pagina vuota. Allega invece una stampa in PDF della pagina.
+- **Link a PDF e altri file**: il lettore di pagine non legge file da un link. Scarica il file e allegalo alla chat.
+
+Se un sito che usi ha smesso di funzionare di recente, invia al supporto l'URL e un esempio di richiesta non riuscita: lo verificheremo.
+</Accordion>
+
 </AccordionGroup>
 
 ## Supporto
