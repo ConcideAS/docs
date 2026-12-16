@@ -94,7 +94,8 @@
                   "guides/workflows/building-and-running",
                   "guides/workflows/library"
                 ]
-              }
+              },
+              "guides/my-usage"
             ]
           },
           {
@@ -226,7 +227,8 @@
                   "no/guides/workflows/building-and-running",
                   "no/guides/workflows/library"
                 ]
-              }
+              },
+              "no/guides/my-usage"
             ]
           },
           {
@@ -356,7 +358,8 @@
                   "nl/guides/workflows/building-and-running",
                   "nl/guides/workflows/library"
                 ]
-              }
+              },
+              "nl/guides/my-usage"
             ]
           },
           {
@@ -486,7 +489,8 @@
                   "pl/guides/workflows/building-and-running",
                   "pl/guides/workflows/library"
                 ]
-              }
+              },
+              "pl/guides/my-usage"
             ]
           },
           {
@@ -616,7 +620,8 @@
                   "es/guides/workflows/building-and-running",
                   "es/guides/workflows/library"
                 ]
-              }
+              },
+              "es/guides/my-usage"
             ]
           },
           {
@@ -746,7 +751,8 @@
                   "de/guides/workflows/building-and-running",
                   "de/guides/workflows/library"
                 ]
-              }
+              },
+              "de/guides/my-usage"
             ]
           },
           {
@@ -876,7 +882,8 @@
                   "it/guides/workflows/building-and-running",
                   "it/guides/workflows/library"
                 ]
-              }
+              },
+              "it/guides/my-usage"
             ]
           },
           {
@@ -1006,7 +1013,8 @@
                   "pt/guides/workflows/building-and-running",
                   "pt/guides/workflows/library"
                 ]
-              }
+              },
+              "pt/guides/my-usage"
             ]
           },
           {
@@ -1136,7 +1144,8 @@
                   "tr/guides/workflows/building-and-running",
                   "tr/guides/workflows/library"
                 ]
-              }
+              },
+              "tr/guides/my-usage"
             ]
           },
           {
@@ -1266,7 +1275,8 @@
                   "fr/guides/workflows/building-and-running",
                   "fr/guides/workflows/library"
                 ]
-              }
+              },
+              "fr/guides/my-usage"
             ]
           },
           {
@@ -1396,7 +1406,8 @@
                   "sv/guides/workflows/building-and-running",
                   "sv/guides/workflows/library"
                 ]
-              }
+              },
+              "sv/guides/my-usage"
             ]
           },
           {
