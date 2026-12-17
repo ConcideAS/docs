@@ -131,7 +131,7 @@ If the recorder opens but never captures audio, your mic may be muted at the OS 
 </Accordion>
 
 <Accordion title="What happens when a chat gets very long?">
-In the current version of Saga (as of April 2026), there is no fixed "context full" cutoff. The AI fetches document content on demand through tool calls rather than holding everything in its prompt, so long conversations no longer hit a hard percentage threshold.
+Saga can read only so much of a chat at once, and the amount depends on the model. When the earlier messages no longer fit, Saga leaves out the oldest ones and answers from the rest. A notice appears above the message box with a **Start a New Chat** button. See [How long chats are handled](/guides/chat#how-long-chats-are-handled) for details.
 
 That said, very long chats can still feel slower because the AI has more history to read. If you're starting a new line of analysis or moving to a different document set, start a fresh chat — it's faster and keeps the focus tight. For ongoing work over days or weeks, upload your documents to a project's [knowledge base](/guides/projects/knowledge-base) instead of re-attaching them in each new chat.
 </Accordion>
