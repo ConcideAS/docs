@@ -44,7 +44,7 @@ Kvaliteten på AI:ns svar beror på vilken kontext den har och vilken modell du 
 </Accordion>
 
 <Accordion title="Röstinmatning transkriberar på fel språk (eller ger obegriplig text)">
-Rösttranskriberingen drivs av Deepgram. Språket den lyssnar efter bestäms av ditt gränssnittsspråk i Saga, **inte** av det språk du faktiskt talar. Om ditt gränssnitt är inställt på engelska men du dikterar på polska försöker Deepgram passa in polska ljud i engelska ord, och transkriptionen blir obegriplig.
+Rösttranskriberingen drivs av Azure AI Speech. Den lyssnar efter ditt gränssnittsspråk i Saga och efter engelska, och känner automatiskt av vilket av dem du talar. Den lyssnar **inte** efter andra språk. Om ditt gränssnitt är inställt på engelska men du dikterar på polska försöker Azure AI Speech passa in polska ljud i engelska ord, och transkriptionen blir obegriplig.
 
 Åtgärda det genom att byta gränssnittsspråk till det språk du vill diktera på. Öppna din kontomeny (din avatar i sidofältet), klicka på **Appens språk**, välj språket och uppdatera sedan sidan.
 

@@ -44,7 +44,7 @@ Kvaliteten på AI-ens svar avhenger av konteksten den har og modellen du bruker.
 </Accordion>
 
 <Accordion title="Taleinndata transkriberes på feil språk (eller blir uforståelig)">
-Taletranskripsjon drives av Deepgram. Språket den lytter etter, bestemmes av grensesnittspråket ditt i Saga, **ikke** av språket du faktisk snakker. Hvis grensesnittet er satt til engelsk og du dikterer på polsk, prøver Deepgram å tilpasse polske lyder til engelske ord, og transkripsjonen blir uforståelig.
+Taletranskripsjon drives av Azure AI Speech. Den lytter etter grensesnittspråket ditt i Saga og etter engelsk, og gjenkjenner automatisk hvilket av de to du snakker. Den lytter **ikke** etter andre språk. Hvis grensesnittet er satt til engelsk og du dikterer på polsk, prøver Azure AI Speech å tilpasse polske lyder til engelske ord, og transkripsjonen blir uforståelig.
 
 For å løse det bytter du grensesnittspråket til språket du vil diktere på. Åpne kontomenyen (avataren din i sidemenyen), klikk **Språk**, velg språket og last deretter inn siden på nytt.
 
