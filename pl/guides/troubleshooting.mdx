@@ -44,7 +44,7 @@ Jakość odpowiedzi AI zależy od kontekstu, który posiada, i używanego modelu
 </Accordion>
 
 <Accordion title="Wprowadzanie głosowe transkrybuje w złym języku (lub zwraca bełkot)">
-Transkrypcja mowy działa w oparciu o Deepgram. Język, którego nasłuchuje, zależy od języka interfejsu Saga, a **nie** od języka, którym faktycznie mówisz. Jeśli interfejs jest ustawiony na angielski, a dyktujesz po polsku, Deepgram próbuje dopasować polskie głoski do angielskich słów i transkrypcja wychodzi zniekształcona.
+Transkrypcja mowy działa w oparciu o Azure AI Speech. Nasłuchuje języka interfejsu Saga oraz języka angielskiego i automatycznie rozpoznaje, którym z nich mówisz. Innych języków **nie** nasłuchuje. Jeśli interfejs jest ustawiony na angielski, a dyktujesz po polsku, Azure AI Speech próbuje dopasować polskie głoski do angielskich słów i transkrypcja wychodzi zniekształcona.
 
 Aby to naprawić, zmień język interfejsu na język, w którym chcesz dyktować. Otwórz menu konta (Twój awatar na pasku bocznym), kliknij **Język Aplikacji**, wybierz język, a następnie odśwież stronę.
 

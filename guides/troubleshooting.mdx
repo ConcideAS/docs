@@ -115,7 +115,7 @@ The AI is a research accelerant, not an authority. Every cite goes through the l
 </Accordion>
 
 <Accordion title="Voice input transcribes the wrong language (or returns gibberish)">
-Voice transcription is powered by Deepgram. The language it listens for is determined by your Saga interface language — **not** by what you actually speak. If your UI is set to English but you dictate in Polish, Deepgram tries to fit Polish phonemes into English words and the transcript comes out garbled.
+Voice transcription is powered by Azure AI Speech. It listens for your Saga interface language and English, and automatically detects which of the two you are speaking. It does **not** listen for other languages. If your UI is set to English but you dictate in Polish, Azure AI Speech tries to fit Polish phonemes into English words and the transcript comes out garbled.
 
 To fix it, change your UI language to match the language you want to dictate in. Open your account menu (your avatar in the sidebar), click **App Language**, choose the language, and then refresh the page.
 

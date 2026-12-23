@@ -44,7 +44,7 @@ A qualidade da resposta da IA depende do contexto que tem e do modelo que está 
 </Accordion>
 
 <Accordion title="A entrada de voz transcreve no idioma errado (ou devolve texto sem sentido)">
-A transcrição de voz é feita pelo Deepgram. O idioma que ouve é determinado pelo idioma da interface do Saga, e **não** pelo idioma que realmente fala. Se a sua interface estiver em inglês mas ditar em polaco, o Deepgram tenta encaixar fonemas polacos em palavras inglesas e a transcrição fica ininteligível.
+A transcrição de voz é feita pelo Azure AI Speech. Ouve o idioma da interface do Saga e o inglês, e deteta automaticamente qual dos dois está a falar. **Não** ouve outros idiomas. Se a sua interface estiver em inglês mas ditar em polaco, o Azure AI Speech tenta encaixar fonemas polacos em palavras inglesas e a transcrição fica ininteligível.
 
 Para resolver, altere o idioma da interface para corresponder ao idioma em que quer ditar. Abra o menu da sua conta (o seu avatar na barra lateral), clique em **Idioma do Aplicativo**, escolha o idioma e, em seguida, atualize a página.
 
