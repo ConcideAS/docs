@@ -2,7 +2,7 @@
 title: iManage
 ---
 
-Integracja z iManage pozwala importować dokumenty z iManage Work do Saga. Łączysz własne konto iManage, przeglądasz swoje biblioteki i dodajesz potrzebne dokumenty bez pobierania ich i ponownego przesyłania. Możesz na przykład przenieść pisma procesowe w sprawie do bazy wiedzy projektu, zanim poprosisz Saga o ich podsumowanie.
+Integracja z iManage pozwala importować dokumenty z iManage Work do Saga. Gdy administrator na to pozwala, możesz też zapisywać wersje robocze z Saga bezpośrednio w folderze iManage. Łączysz własne konto iManage, przeglądasz swoje biblioteki i dodajesz potrzebne dokumenty bez pobierania ich i ponownego przesyłania. Możesz na przykład przenieść pisma procesowe w sprawie do bazy wiedzy projektu, zanim poprosisz Saga o ich podsumowanie. {/* pragma: allowlist secret */}
 
 ## Gdzie można tego użyć
 
@@ -22,9 +22,17 @@ Po połączeniu selektor pokazuje Twoje **Biblioteki** iManage. Wybierz bibliote
 
 Dokumenty, których Saga nie potrafi odczytać, mają oznaczenie **Nieobsługiwany typ pliku** i nie można ich zaznaczyć. Dokumenty zaznaczasz pojedynczo. Nie możesz zaznaczyć całego folderu.
 
-Dokumenty są kopiowane do Saga jako import jednokierunkowy. Zmiany wprowadzone w Saga nie synchronizują się z powrotem do iManage, a aktualizacje w iManage nie pojawiają się w Saga. Jeśli potrzebujesz nowszej wersji, zaimportuj ją ponownie.
+Dokumenty są kopiowane do Saga jako import jednokierunkowy. Zmiany wprowadzone w Saga nie synchronizują się z powrotem do iManage, a aktualizacje w iManage nie pojawiają się w Saga. Jeśli potrzebujesz nowszej wersji, zaimportuj ją ponownie. Aby zapisać wersję roboczą z Saga w iManage, użyj opcji **Zapisz w iManage**. {/* pragma: allowlist secret */}
 
 Jeśli niektórych dokumentów nie da się pobrać, Saga dodaje pozostałe i informuje, ile się nie powiodło. Zaznacz dokumenty, których nie udało się dodać, i spróbuj ponownie.
+
+## Zapisywanie wersji roboczych w iManage
+
+Gdy administrator pozwala na zapisywanie w iManage, opcja **Zapisz w iManage** pojawia się w menu **Eksportuj** karty dokumentu w czacie oraz w menu eksportu w Instruments. Na przykład gdy Saga przygotuje pismo do strony przeciwnej, możesz zapisać je w folderze sprawy bez pobierania go i ponownego przesyłania. {/* pragma: allowlist secret */}
+
+Kliknij **Zapisz w iManage**, aby otworzyć selektor iManage. Wybierz bibliotekę i folder sprawy, a następnie zapisz. Saga zapisuje wersję roboczą jako plik Word w tym folderze. Nie możesz wybrać folderów, do których nie masz uprawnień do dodawania plików. {/* pragma: allowlist secret */}
+
+Jeśli nie masz jeszcze połączenia z iManage, selektor najpierw prosi o zalogowanie. W czacie selektor otwiera się potem ponownie na kroku zapisywania. W Instruments po zalogowaniu kliknij ponownie **Zapisz w iManage**.
 
 ## Konfiguracja
 

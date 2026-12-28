@@ -2,7 +2,7 @@
 title: iManage
 ---
 
-The iManage integration lets you import files from iManage Work into Saga. You connect your own iManage account, browse your libraries, and add the files you need without downloading and uploading them again. For example, you can pull the pleadings for a matter into the project's knowledge base before you ask Saga to summarize them.
+The iManage integration lets you import files from iManage Work into Saga. When your admin allows it, you can also save drafts from Saga straight to an iManage folder. You connect your own iManage account, browse your libraries, and add the files you need without downloading and uploading them again. For example, you can pull the pleadings for a matter into the project's knowledge base before you ask Saga to summarize them. {/* pragma: allowlist secret */}
 
 ## Where you can use it
 
@@ -22,9 +22,17 @@ After you connect, the picker shows your iManage **Libraries**. Choose a library
 
 Files that Saga cannot read show **File type not supported** and you cannot select them. You select files one by one. You cannot select a whole folder.
 
-Files are copied into Saga as a one-way import. Changes you make in Saga do not sync back to iManage, and updates in iManage do not appear in Saga. If you need a newer version, import it again.
+Files are copied into Saga as a one-way import. Changes you make in Saga do not sync back to iManage, and updates in iManage do not appear in Saga. If you need a newer version, import it again. To file a draft from Saga back in iManage, use **Save to iManage**. {/* pragma: allowlist secret */}
 
 If some files cannot be downloaded, Saga adds the others and tells you how many failed. Select the failed files and try again.
+
+## Save drafts to iManage
+
+When your admin allows saving to iManage, **Save to iManage** appears in the **Export** menu of a document card in chat and in the export menu in Instruments. For example, after Saga drafts a letter to opposing counsel, you can file it in the matter folder without downloading it and uploading it again. {/* pragma: allowlist secret */}
+
+Click **Save to iManage** to open the iManage picker. Choose a library and a matter folder, then save. Saga saves the draft as a Word file in that folder. Folders that you do not have permission to add files to cannot be selected. {/* pragma: allowlist secret */}
+
+If you are not connected to iManage yet, the picker asks you to sign in first. In chat, the picker then opens again on the save step. In Instruments, click **Save to iManage** again after you sign in.
 
 ## Setup
 
