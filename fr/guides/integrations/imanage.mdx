@@ -2,7 +2,7 @@
 title: iManage
 ---
 
-L'intégration iManage vous permet d'importer des fichiers depuis iManage Work dans Saga. Vous connectez votre propre compte iManage, parcourez vos bibliothèques et ajoutez les fichiers dont vous avez besoin sans les télécharger puis les réimporter. Par exemple, vous pouvez récupérer les actes de procédure d'un dossier dans la base de connaissances du projet avant de demander à Saga de les résumer.
+L'intégration iManage vous permet d'importer des fichiers depuis iManage Work dans Saga. Lorsque votre administrateur l'autorise, vous pouvez aussi enregistrer des brouillons de Saga directement dans un dossier iManage. Vous connectez votre propre compte iManage, parcourez vos bibliothèques et ajoutez les fichiers dont vous avez besoin sans les télécharger puis les réimporter. Par exemple, vous pouvez récupérer les actes de procédure d'un dossier dans la base de connaissances du projet avant de demander à Saga de les résumer. {/* pragma: allowlist secret */}
 
 ## Où l'utiliser
 
@@ -22,9 +22,17 @@ Une fois connecté, le sélecteur affiche vos **Bibliothèques** iManage. Choisi
 
 Les fichiers que Saga ne peut pas lire affichent **Type de fichier non pris en charge** et vous ne pouvez pas les sélectionner. Vous sélectionnez les fichiers un par un. Vous ne pouvez pas sélectionner un dossier entier.
 
-Les fichiers sont copiés dans Saga en import unidirectionnel. Les modifications que vous apportez dans Saga ne sont pas synchronisées vers iManage, et les mises à jour dans iManage n'apparaissent pas dans Saga. Si vous avez besoin d'une version plus récente, importez-la à nouveau.
+Les fichiers sont copiés dans Saga en import unidirectionnel. Les modifications que vous apportez dans Saga ne sont pas synchronisées vers iManage, et les mises à jour dans iManage n'apparaissent pas dans Saga. Si vous avez besoin d'une version plus récente, importez-la à nouveau. Pour classer un brouillon de Saga dans iManage, utilisez **Enregistrer dans iManage**. {/* pragma: allowlist secret */}
 
 Si certains fichiers ne peuvent pas être téléchargés, Saga ajoute les autres et vous indique combien ont échoué. Sélectionnez les fichiers en échec et réessayez.
+
+## Enregistrer des brouillons dans iManage
+
+Lorsque votre administrateur autorise l'enregistrement dans iManage, **Enregistrer dans iManage** apparaît dans le menu **Exporter** d'une carte de document dans le chat et dans le menu d'export d'Instruments. Par exemple, une fois que Saga a rédigé une lettre à la partie adverse, vous pouvez la classer dans le dossier de l'affaire sans la télécharger puis la réimporter. {/* pragma: allowlist secret */}
+
+Cliquez sur **Enregistrer dans iManage** pour ouvrir le sélecteur iManage. Choisissez une bibliothèque et le dossier de l'affaire, puis enregistrez. Saga enregistre le brouillon sous forme de fichier Word dans ce dossier. Vous ne pouvez pas sélectionner les dossiers dans lesquels vous n'avez pas l'autorisation d'ajouter des fichiers. {/* pragma: allowlist secret */}
+
+Si vous n'êtes pas encore connecté à iManage, le sélecteur vous demande d'abord de vous connecter. Dans le chat, le sélecteur s'ouvre ensuite à nouveau sur l'étape d'enregistrement. Dans Instruments, cliquez à nouveau sur **Enregistrer dans iManage** après vous être connecté.
 
 ## Configuration
 

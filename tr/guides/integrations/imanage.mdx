@@ -2,7 +2,7 @@
 title: iManage
 ---
 
-iManage entegrasyonu, iManage Work'teki belgeleri Saga'ya aktarmanıza olanak tanır. Kendi iManage hesabınızı bağlar, kitaplıklarınıza göz atar ve ihtiyacınız olan belgeleri indirip yeniden yüklemeden eklersiniz. Örneğin, Saga'dan özetlemesini istemeden önce bir dosyanın dilekçelerini projenin bilgi tabanına çekebilirsiniz.
+iManage entegrasyonu, iManage Work'teki belgeleri Saga'ya aktarmanıza olanak tanır. Yöneticiniz izin verdiğinde, Saga'daki taslakları doğrudan bir iManage klasörüne de kaydedebilirsiniz. Kendi iManage hesabınızı bağlar, kitaplıklarınıza göz atar ve ihtiyacınız olan belgeleri indirip yeniden yüklemeden eklersiniz. Örneğin, Saga'dan özetlemesini istemeden önce bir dosyanın dilekçelerini projenin bilgi tabanına çekebilirsiniz. {/* pragma: allowlist secret */}
 
 ## Nerede kullanabilirsiniz
 
@@ -22,9 +22,17 @@ Bağlandıktan sonra seçici iManage **Kitaplıklar** listenizi gösterir. Dosya
 
 Saga'nın okuyamadığı belgelerde **Dosya türü desteklenmiyor** yazar ve bu belgeleri seçemezsiniz. Belgeleri tek tek seçersiniz. Bir klasörün tamamını seçemezsiniz.
 
-Belgeler tek yönlü bir içe aktarma olarak Saga'ya kopyalanır. Saga'da yaptığınız değişiklikler iManage'e geri senkronize edilmez ve iManage'teki güncellemeler Saga'da görünmez. Daha yeni bir sürüme ihtiyacınız varsa, tekrar içe aktarın.
+Belgeler tek yönlü bir içe aktarma olarak Saga'ya kopyalanır. Saga'da yaptığınız değişiklikler iManage'e geri senkronize edilmez ve iManage'teki güncellemeler Saga'da görünmez. Daha yeni bir sürüme ihtiyacınız varsa, tekrar içe aktarın. Saga'daki bir taslağı iManage'e kaydetmek için **iManage'e Kaydet**'i kullanın. {/* pragma: allowlist secret */}
 
 Bazı belgeler indirilemezse Saga diğerlerini ekler ve kaç tanesinin başarısız olduğunu size bildirir. Başarısız olan belgeleri seçin ve tekrar deneyin.
+
+## Taslakları iManage'e kaydetme
+
+Yöneticiniz iManage'e kaydetmeye izin verdiğinde **iManage'e Kaydet**, sohbetteki bir belge kartının **Aktar** menüsünde ve Instruments'taki dışa aktarma menüsünde görünür. Örneğin Saga karşı tarafa bir mektup taslağı hazırladıktan sonra, mektubu indirip yeniden yüklemeden dosyanın klasörüne kaydedebilirsiniz. {/* pragma: allowlist secret */}
+
+iManage seçiciyi açmak için **iManage'e Kaydet**'e tıklayın. Bir kitaplık ve dosya klasörü seçin, ardından kaydedin. Saga taslağı bu klasöre Word dosyası olarak kaydeder. Dosya ekleme izniniz olmayan klasörleri seçemezsiniz. {/* pragma: allowlist secret */}
+
+Henüz iManage'e bağlı değilseniz seçici önce oturum açmanızı ister. Sohbette seçici ardından kaydetme adımında yeniden açılır. Instruments'ta oturum açtıktan sonra **iManage'e Kaydet**'e yeniden tıklayın.
 
 ## Kurulum
 
